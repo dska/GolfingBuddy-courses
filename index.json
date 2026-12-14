@@ -5,7 +5,7 @@
    "id": "cz-austerlitz",
    "name": "Austerlitz Golf Resort",
    "file": "courses/cz-austerlitz.json",
-   "sha256": "5e39fd3b4f619b92dfac3c70e79449ef36953be9d6b1d54af8c8d09c732b6524",
+   "sha256": "59195cba3f848ac814b5b966aa7f3bad46c8cebcce913d04100f50c264f9198b",
    "elevation": {
     "file": "courses/cz-austerlitz.elevation",
     "sha256": "52101a8f8080b8894b24228d54bb36f938deabc14e98714b92f25106a3df2a0e"
@@ -25,7 +25,7 @@
    "id": "cz-kaskada-brno",
    "name": "Golf Club Kaskáda Brno",
    "file": "courses/cz-kaskada-brno.json",
-   "sha256": "01c0a60201c72b8d2537b9089c8dc549b7fa8a9094b0576a319d3e8f317ee91b",
+   "sha256": "850c82417ca9fd6fc0dcf6ef2de839accf6f1ec49a84066d68c97e8e21a1eae1",
    "elevation": {
     "file": "courses/cz-kaskada-brno.elevation",
     "sha256": "140c6153929ac3454bee12893915d68453a05a4107c30a4c2b7151b9087d54ec"
@@ -55,7 +55,7 @@
    "id": "cz-olomouc",
    "name": "Golf Resort Olomouc",
    "file": "courses/cz-olomouc.json",
-   "sha256": "ce9863bd8d567c8dfd573c436b1e90587ecff86c0a250701e807cabeab3787a8",
+   "sha256": "b2afbdf2c50ec46380b8bec6f4a58a1b9cd12a385ddace3754ec2ec559dda7e2",
    "elevation": {
     "file": "courses/cz-olomouc.elevation",
     "sha256": "cdf49c31dd643d99ad31c24f2eff3da9b7ccc25ec6d4156fdc8bfafd91c1e348"
@@ -65,7 +65,7 @@
    "id": "cz-ostravice",
    "name": "Ostravice Golf Resort",
    "file": "courses/cz-ostravice.json",
-   "sha256": "757b2faab73606c9cc547f586a00e91fb68705cb6a3434bd4455d4da30dfeff9",
+   "sha256": "fb66754305a31a0ecb04a68161942dc31c046b0d9b49b11578e29f4224d870f1",
    "elevation": {
     "file": "courses/cz-ostravice.elevation",
     "sha256": "6d438e60d57e0f79057d2031618be0a20ce4803f1d86acc8eb52ecd6acebec74"
@@ -85,7 +85,7 @@
    "id": "cz-ropice",
    "name": "Ropice Golf Resort",
    "file": "courses/cz-ropice.json",
-   "sha256": "a64a7be69ce75c914fbabad26ddd447a72ef9b621e2a84967f313e17e070c890",
+   "sha256": "47f1ab671a9075ec85ce9778de1d11dd0375bb10bbfe7a6d96962531e3cce15d",
    "elevation": {
     "file": "courses/cz-ropice.elevation",
     "sha256": "29282e61dd5a74d3c2bcd485b46fc041638f4335a4338744f376dfcd2cf55f38"
@@ -105,7 +105,7 @@
    "id": "sk-penati-heritage",
    "name": "Penati Golf Resort – Heritage",
    "file": "courses/sk-penati-heritage.json",
-   "sha256": "4236eccee918933fde9cb7d5cf1538895fe99f407c837bbfc5eacc9b31de47bd",
+   "sha256": "760f433a7a506a335a78b29b06f51845cd128c1749f46096dcfbc17a53858cea",
    "elevation": {
     "file": "courses/sk-penati-heritage.elevation",
     "sha256": "bd5943e8de6c6b9196b2095ad2a169fa37062a3289f73628934c1d1e9b6448ce"
