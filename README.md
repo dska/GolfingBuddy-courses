@@ -1,7 +1,7 @@
 # GolfingBuddy – hřiště
 
 Mapy golfových hřišť pro aplikaci GolfingBuddy (osy jamek, odpaliště, greeny, překážky, výšky terénu).
-Aplikace si je stahuje z `index.json`. Soubory se generují ze soukromého repa aplikace
+Aplikace používá `index-v2.json`, starší verze `index.json`. Soubory se generují ze soukromého repa aplikace
 (`Tools/publish_courses.py`), ruční změny tady by se při dalším zveřejnění přepsaly.
 
 Zdroje dat:

@@ -55,7 +55,7 @@
    "id": "cz-olomouc",
    "name": "Golf Resort Olomouc",
    "file": "courses/cz-olomouc.json",
-   "sha256": "b2afbdf2c50ec46380b8bec6f4a58a1b9cd12a385ddace3754ec2ec559dda7e2",
+   "sha256": "0334ac44c69321f07950c2130e4616b8561b0397dcb8aaea5081464eae8961f6",
    "elevation": {
     "file": "courses/cz-olomouc.elevation",
     "sha256": "cdf49c31dd643d99ad31c24f2eff3da9b7ccc25ec6d4156fdc8bfafd91c1e348"
