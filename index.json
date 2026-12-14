@@ -1,0 +1,135 @@
+{
+ "format": 1,
+ "courses": [
+  {
+   "id": "cz-austerlitz",
+   "name": "Austerlitz Golf Resort",
+   "file": "courses/cz-austerlitz.json",
+   "sha256": "5e39fd3b4f619b92dfac3c70e79449ef36953be9d6b1d54af8c8d09c732b6524",
+   "elevation": {
+    "file": "courses/cz-austerlitz.elevation",
+    "sha256": "52101a8f8080b8894b24228d54bb36f938deabc14e98714b92f25106a3df2a0e"
+   }
+  },
+  {
+   "id": "cz-kaskada-akademie",
+   "name": "Kaskáda Brno – Akademie",
+   "file": "courses/cz-kaskada-akademie.json",
+   "sha256": "09bc224985ea7d68270cd43ccc96faa2922ea0617cbb030f85a4a06ec87a17af",
+   "elevation": {
+    "file": "courses/cz-kaskada-akademie.elevation",
+    "sha256": "8ef0210c9f947dcc7256a4e88b593fe80b54588f23336e9638fc124edfbf0bb0"
+   }
+  },
+  {
+   "id": "cz-kaskada-brno",
+   "name": "Golf Club Kaskáda Brno",
+   "file": "courses/cz-kaskada-brno.json",
+   "sha256": "01c0a60201c72b8d2537b9089c8dc549b7fa8a9094b0576a319d3e8f317ee91b",
+   "elevation": {
+    "file": "courses/cz-kaskada-brno.elevation",
+    "sha256": "140c6153929ac3454bee12893915d68453a05a4107c30a4c2b7151b9087d54ec"
+   }
+  },
+  {
+   "id": "cz-korenec",
+   "name": "Kořenec Golf & Ski Resort",
+   "file": "courses/cz-korenec.json",
+   "sha256": "1bebafe3fed6982faafa52bbd9893df291e049292de25f6d9907bd156db61ae5",
+   "elevation": {
+    "file": "courses/cz-korenec.elevation",
+    "sha256": "f15b9eee8943973e4281fb3c2da83c32d16b7f66b0c4b57c1560f632c7afd5ae"
+   }
+  },
+  {
+   "id": "cz-lipiny",
+   "name": "Lipiny Karviná – veřejné hřiště",
+   "file": "courses/cz-lipiny.json",
+   "sha256": "8f1f347d77c56fdb2ad5cfa4b382bad0e6a2fc2cc1e0f5aeeed4058982ee41b5",
+   "elevation": {
+    "file": "courses/cz-lipiny.elevation",
+    "sha256": "97446b2a417c20cee304800b143c02d44d04ab1272d5c22236f809a18866e5e0"
+   }
+  },
+  {
+   "id": "cz-olomouc",
+   "name": "Golf Resort Olomouc",
+   "file": "courses/cz-olomouc.json",
+   "sha256": "ce9863bd8d567c8dfd573c436b1e90587ecff86c0a250701e807cabeab3787a8",
+   "elevation": {
+    "file": "courses/cz-olomouc.elevation",
+    "sha256": "cdf49c31dd643d99ad31c24f2eff3da9b7ccc25ec6d4156fdc8bfafd91c1e348"
+   }
+  },
+  {
+   "id": "cz-ostravice",
+   "name": "Ostravice Golf Resort",
+   "file": "courses/cz-ostravice.json",
+   "sha256": "757b2faab73606c9cc547f586a00e91fb68705cb6a3434bd4455d4da30dfeff9",
+   "elevation": {
+    "file": "courses/cz-ostravice.elevation",
+    "sha256": "6d438e60d57e0f79057d2031618be0a20ce4803f1d86acc8eb52ecd6acebec74"
+   }
+  },
+  {
+   "id": "cz-ropice-akademie",
+   "name": "Ropice – Akademie",
+   "file": "courses/cz-ropice-akademie.json",
+   "sha256": "b619de86ebbe926cd5a525480037f2d58c81a97a3d4479c2912790c1d5bb9585",
+   "elevation": {
+    "file": "courses/cz-ropice-akademie.elevation",
+    "sha256": "f77a6588e4844e21de12f6adb72f55da7ee6c42649124946f8aec5109dedd42d"
+   }
+  },
+  {
+   "id": "cz-ropice",
+   "name": "Ropice Golf Resort",
+   "file": "courses/cz-ropice.json",
+   "sha256": "a64a7be69ce75c914fbabad26ddd447a72ef9b621e2a84967f313e17e070c890",
+   "elevation": {
+    "file": "courses/cz-ropice.elevation",
+    "sha256": "29282e61dd5a74d3c2bcd485b46fc041638f4335a4338744f376dfcd2cf55f38"
+   }
+  },
+  {
+   "id": "sk-apex-bac",
+   "name": "APEX Golf Club Báč",
+   "file": "courses/sk-apex-bac.json",
+   "sha256": "db73f3a1ed487a30b2503bcd14bb13a501b1b3e3870489b775809f9f13a755a7",
+   "elevation": {
+    "file": "courses/sk-apex-bac.elevation",
+    "sha256": "6f2398443f9331f041f6b248726c892cf7644b4e4f344f93437e685c39740cac"
+   }
+  },
+  {
+   "id": "sk-penati-heritage",
+   "name": "Penati Golf Resort – Heritage",
+   "file": "courses/sk-penati-heritage.json",
+   "sha256": "4236eccee918933fde9cb7d5cf1538895fe99f407c837bbfc5eacc9b31de47bd",
+   "elevation": {
+    "file": "courses/sk-penati-heritage.elevation",
+    "sha256": "bd5943e8de6c6b9196b2095ad2a169fa37062a3289f73628934c1d1e9b6448ce"
+   }
+  },
+  {
+   "id": "sk-penati-legend-72",
+   "name": "Penati Golf Resort – Legend (par 72)",
+   "file": "courses/sk-penati-legend-72.json",
+   "sha256": "c5520feb34274ed522c92ff0f520d3ec4cc5f2cb9c41c26599bb7d73d0c565c5",
+   "elevation": {
+    "file": "courses/sk-penati-legend-72.elevation",
+    "sha256": "9a1d40d6e436ad085cc337a1222a6b2fc57cfc774688af5bab9975f7090671fa"
+   }
+  },
+  {
+   "id": "sk-penati-legend-73",
+   "name": "Penati Golf Resort – Legend (par 73)",
+   "file": "courses/sk-penati-legend-73.json",
+   "sha256": "f714628c17ae0103165e9515dec260a64f571e8af8e27fab8c8a6a021ab1382f",
+   "elevation": {
+    "file": "courses/sk-penati-legend-73.elevation",
+    "sha256": "9a1d40d6e436ad085cc337a1222a6b2fc57cfc774688af5bab9975f7090671fa"
+   }
+  }
+ ]
+}
