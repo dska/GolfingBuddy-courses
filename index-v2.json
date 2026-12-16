@@ -64,13 +64,13 @@
    "name": "Kořenec Golf & Ski Resort",
    "country": "CZ",
    "location": [
-    49.526319,
-    16.769548
+    49.526303,
+    16.769555
    ],
    "map": {
     "file": "courses/cz-korenec.json",
-    "sha256": "1bebafe3fed6982faafa52bbd9893df291e049292de25f6d9907bd156db61ae5",
-    "bytes": 50145
+    "sha256": "e91dcce79652fb8a9eb95fdcd440cc3db2722bf8be885eb6959122323ceab3df",
+    "bytes": 50232
    },
    "elevation": {
     "file": "courses/cz-korenec.elevation",
