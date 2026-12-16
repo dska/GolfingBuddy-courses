@@ -35,7 +35,7 @@
    "id": "cz-korenec",
    "name": "Kořenec Golf & Ski Resort",
    "file": "courses/cz-korenec.json",
-   "sha256": "e91dcce79652fb8a9eb95fdcd440cc3db2722bf8be885eb6959122323ceab3df",
+   "sha256": "29022b7276e10fdee3762a5a445f69cbf1ab477916ebd32bb25054e7ac1b1655",
    "elevation": {
     "file": "courses/cz-korenec.elevation",
     "sha256": "f15b9eee8943973e4281fb3c2da83c32d16b7f66b0c4b57c1560f632c7afd5ae"

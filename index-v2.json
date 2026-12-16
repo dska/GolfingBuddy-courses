@@ -69,8 +69,8 @@
    ],
    "map": {
     "file": "courses/cz-korenec.json",
-    "sha256": "e91dcce79652fb8a9eb95fdcd440cc3db2722bf8be885eb6959122323ceab3df",
-    "bytes": 50232
+    "sha256": "29022b7276e10fdee3762a5a445f69cbf1ab477916ebd32bb25054e7ac1b1655",
+    "bytes": 51276
    },
    "elevation": {
     "file": "courses/cz-korenec.elevation",
