@@ -392,6 +392,25 @@
    }
   },
   {
+   "id": "cz-telc",
+   "name": "Golf Resort Telč",
+   "country": "CZ",
+   "location": [
+    49.212561,
+    15.4243409
+   ],
+   "map": {
+    "file": "courses/cz-telc.json",
+    "sha256": "948a75c1ebdc23f9f814a2f40b97b720a71ca3f98d42430ab89b39187af44c26",
+    "bytes": 62077
+   },
+   "elevation": {
+    "file": "courses/cz-telc.elevation",
+    "sha256": "4d2729505843b8f0088c1908b6737de2405051d35517d79df6b6a301ea970787",
+    "bytes": 190818
+   }
+  },
+  {
    "id": "cz-tesetice",
    "name": "Golf ARES Těšetice",
    "country": "CZ",
