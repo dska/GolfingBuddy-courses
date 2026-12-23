@@ -401,6 +401,25 @@
    }
   },
   {
+   "id": "cz-beroun",
+   "name": "Royal Beroun Golf Club",
+   "country": "CZ",
+   "location": [
+    49.979362,
+    14.091589
+   ],
+   "map": {
+    "file": "courses/cz-beroun.json",
+    "sha256": "2f5c926a6997ff026fc4c9bba2d75cc930a57b3e141b53061e8ba20a555d4364",
+    "bytes": 120720
+   },
+   "elevation": {
+    "file": "courses/cz-beroun.elevation",
+    "sha256": "9c4be65abb3c36fe08f966a7c13af36b8b21ab0e06243a833f0d0d3f2c65aaf9",
+    "bytes": 116187
+   }
+  },
+  {
    "id": "cz-black-bridge",
    "name": "Black Bridge Golf Resort",
    "country": "CZ",
@@ -582,6 +601,25 @@
    }
   },
   {
+   "id": "cz-hluboka",
+   "name": "Golf Club Hluboká nad Vltavou",
+   "country": "CZ",
+   "location": [
+    49.042487,
+    14.43795
+   ],
+   "map": {
+    "file": "courses/cz-hluboka.json",
+    "sha256": "f21ade9039bbd364cd1474ff81c8ac7b925b64926be9bba37638a3a6dc95e22c",
+    "bytes": 108620
+   },
+   "elevation": {
+    "file": "courses/cz-hluboka.elevation",
+    "sha256": "3e2b8e6862e53f7bafc763bedba76f0b5157c420d3b3246684fba6fef648f52d",
+    "bytes": 147354
+   }
+  },
+  {
    "id": "cz-hodkovicky",
    "name": "Golf & Country Club Prague Hodkovičky",
    "country": "CZ",
@@ -636,6 +674,25 @@
     "file": "courses/cz-horehledy.elevation",
     "sha256": "06a0cf584dffed260b2ff97602f3bc5a8a55d11978eed3d2d7a14cf250f7b4f0",
     "bytes": 42871
+   }
+  },
+  {
+   "id": "cz-hostivar",
+   "name": "Galerie Golf Hostivař",
+   "country": "CZ",
+   "location": [
+    50.05155,
+    14.55555
+   ],
+   "map": {
+    "file": "courses/cz-hostivar.json",
+    "sha256": "cf58b4a2fada222668fd43e04aba6f8646b3dfa597a2957556f6cc0acb89e6fe",
+    "bytes": 58472
+   },
+   "elevation": {
+    "file": "courses/cz-hostivar.elevation",
+    "sha256": "75a8871f39e37f87480956a0a79f4b045e61d16f63794362b30b1fb130d87b69",
+    "bytes": 98107
    }
   },
   {
@@ -788,6 +845,25 @@
     "file": "courses/cz-luby.elevation",
     "sha256": "4d3c3f3a8eb0af54ceec19e8b6cbf174b4903ee3c66462278700a52913e70c3c",
     "bytes": 53500
+   }
+  },
+  {
+   "id": "cz-mlada-boleslav",
+   "name": "Golf Mladá Boleslav – Sand Martin’s Holes",
+   "country": "CZ",
+   "location": [
+    50.441169,
+    14.877763
+   ],
+   "map": {
+    "file": "courses/cz-mlada-boleslav.json",
+    "sha256": "e69c071a7fc2ad296bc3dd5242fac8c55edf223ab2ccc8e1e0ce103839720d3d",
+    "bytes": 84513
+   },
+   "elevation": {
+    "file": "courses/cz-mlada-boleslav.elevation",
+    "sha256": "3852cc3032f3bc576c05eca5e1502d9c4ca97ba7d45248490f7e62965d832c8c",
+    "bytes": 132570
    }
   },
   {
@@ -953,6 +1029,25 @@
    }
   },
   {
+   "id": "cz-sokolov",
+   "name": "Golf Club Sokolov",
+   "country": "CZ",
+   "location": [
+    50.158242,
+    12.658493
+   ],
+   "map": {
+    "file": "courses/cz-sokolov.json",
+    "sha256": "e335fd98297bbf60cd36d545aa5444b3902be3c352017f17a19f4a24e23d900e",
+    "bytes": 125770
+   },
+   "elevation": {
+    "file": "courses/cz-sokolov.elevation",
+    "sha256": "d90b0ee7d0287213c46fd38a239af46a8b2534285526302a4d179aceb1ccec8c",
+    "bytes": 133487
+   }
+  },
+  {
    "id": "cz-stara-boleslav",
    "name": "Golf Club Stará Boleslav",
    "country": "CZ",
@@ -1083,6 +1178,25 @@
     "file": "courses/cz-vinor.elevation",
     "sha256": "d14192f48341dacab3c2c639cf94377bd5eac4abab6d2ec16740dd5cb2e607ba",
     "bytes": 194525
+   }
+  },
+  {
+   "id": "cz-zbraslav",
+   "name": "Prague City Golf Zbraslav",
+   "country": "CZ",
+   "location": [
+    49.966337,
+    14.359911
+   ],
+   "map": {
+    "file": "courses/cz-zbraslav.json",
+    "sha256": "e836280fc0ea72204527ab7a78a7695d1f23512da7ab6c58b0387dd8c21744c5",
+    "bytes": 117471
+   },
+   "elevation": {
+    "file": "courses/cz-zbraslav.elevation",
+    "sha256": "cefffdbe10de851c6080261dbe3a6a304f1f181efbca00eff651b47a492b328c",
+    "bytes": 200853
    }
   }
  ]
