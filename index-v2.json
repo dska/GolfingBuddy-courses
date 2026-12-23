@@ -544,6 +544,25 @@
    }
   },
   {
+   "id": "cz-kacov",
+   "name": "Panorama Golf Resort Kácov",
+   "country": "CZ",
+   "location": [
+    49.769427,
+    15.023067
+   ],
+   "map": {
+    "file": "courses/cz-kacov.json",
+    "sha256": "c7a37650eca45558469ab7302d595b4ca0e9b04069f44ea5370cb16ac9661f31",
+    "bytes": 131044
+   },
+   "elevation": {
+    "file": "courses/cz-kacov.elevation",
+    "sha256": "3f51a1caa084342542df68559f8ff6b85667bcc2809df791b1a90536acd3992e",
+    "bytes": 406199
+   }
+  },
+  {
    "id": "cz-karlovy-vary",
    "name": "Golf Resort Karlovy Vary",
    "country": "CZ",
@@ -560,6 +579,25 @@
     "file": "courses/cz-karlovy-vary.elevation",
     "sha256": "08ebf7f3b2c36b877de099c3e3a32a94559267f38d8da8862ed77b97139e87aa",
     "bytes": 156585
+   }
+  },
+  {
+   "id": "cz-karlstejn",
+   "name": "Golf Resort Karlštejn",
+   "country": "CZ",
+   "location": [
+    49.921607,
+    14.173089
+   ],
+   "map": {
+    "file": "courses/cz-karlstejn.json",
+    "sha256": "730d879863c252bc6cfced6fc115693274f19dd0094ffd31c9e7a0ad0ee757f5",
+    "bytes": 197920
+   },
+   "elevation": {
+    "file": "courses/cz-karlstejn.elevation",
+    "sha256": "65a02d3c4cd25e1e282c38b503934b44e33a0586b8f5bc01fef1c741f57fb0e2",
+    "bytes": 230571
    }
   },
   {
