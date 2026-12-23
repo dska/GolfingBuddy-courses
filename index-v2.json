@@ -601,6 +601,25 @@
    }
   },
   {
+   "id": "cz-horal",
+   "name": "Golf Club Horal Velké Karlovice",
+   "country": "CZ",
+   "location": [
+    49.374245,
+    18.390364
+   ],
+   "map": {
+    "file": "courses/cz-horal.json",
+    "sha256": "157f909624d0ae90d8ecdae21123a1133ed5595b051cb3bd54d938c7af682669",
+    "bytes": 22036
+   },
+   "elevation": {
+    "file": "courses/cz-horal.elevation",
+    "sha256": "775e60f708dfc8a365bd6fd142414930ba12954cd925a483b54392febcdb3890",
+    "bytes": 50239
+   }
+  },
+  {
    "id": "cz-horehledy",
    "name": "Pilsner Golf Resort Hořehledy",
    "country": "CZ",
@@ -617,6 +636,25 @@
     "file": "courses/cz-horehledy.elevation",
     "sha256": "06a0cf584dffed260b2ff97602f3bc5a8a55d11978eed3d2d7a14cf250f7b4f0",
     "bytes": 42871
+   }
+  },
+  {
+   "id": "cz-jezera",
+   "name": "Golf Resort Jezera",
+   "country": "CZ",
+   "location": [
+    49.014827,
+    17.437825
+   ],
+   "map": {
+    "file": "courses/cz-jezera.json",
+    "sha256": "ac0ee1cf416596f8505567b6191a6f30ed72a4c7a1af48f3cbf79288c11b52d9",
+    "bytes": 46152
+   },
+   "elevation": {
+    "file": "courses/cz-jezera.elevation",
+    "sha256": "5f18ad4725bc7999061b27418884b603f6ab3061af644d12d52a5a9871e805cc",
+    "bytes": 59323
    }
   },
   {
@@ -839,6 +877,44 @@
    }
   },
   {
+   "id": "cz-radikov",
+   "name": "Golf Club Radíkov",
+   "country": "CZ",
+   "location": [
+    49.598499,
+    17.661525
+   ],
+   "map": {
+    "file": "courses/cz-radikov.json",
+    "sha256": "5afb0b24d0303fcb02515c2e997d100a59c8062e44713f588d70c1723078bc1e",
+    "bytes": 31409
+   },
+   "elevation": {
+    "file": "courses/cz-radikov.elevation",
+    "sha256": "02d9024aacb04c7aeff5fe92ff4447e4b6ab860c9b37e067cc1bde0aabca4390",
+    "bytes": 68345
+   }
+  },
+  {
+   "id": "cz-roznov",
+   "name": "Valašský golfový klub Rožnov",
+   "country": "CZ",
+   "location": [
+    49.466062,
+    18.176619
+   ],
+   "map": {
+    "file": "courses/cz-roznov.json",
+    "sha256": "630ee27b88d59b285d44305e6a291a9a378c0c5c23bb9b78be7dfdd07ca171a2",
+    "bytes": 37381
+   },
+   "elevation": {
+    "file": "courses/cz-roznov.elevation",
+    "sha256": "e485b44a49a9d42198355d0c89e2139f89a642570c9025f671e405f45599cbc4",
+    "bytes": 47811
+   }
+  },
+  {
    "id": "cz-silherovice",
    "name": "Park Golf Club Ostrava – Šilheřovice",
    "country": "CZ",
@@ -855,6 +931,25 @@
     "file": "courses/cz-silherovice.elevation",
     "sha256": "16d6912b5d163df15a849d110be3acbba0e8dcf1d9ce8783cf691c40319daa11",
     "bytes": 151283
+   }
+  },
+  {
+   "id": "cz-slusovice",
+   "name": "Derby Golf Club Slušovice",
+   "country": "CZ",
+   "location": [
+    49.256257,
+    17.798042
+   ],
+   "map": {
+    "file": "courses/cz-slusovice.json",
+    "sha256": "d559740d5137a2ba1efac42e8e6458243d22b043795da4b472df6a39c53c0ced",
+    "bytes": 29153
+   },
+   "elevation": {
+    "file": "courses/cz-slusovice.elevation",
+    "sha256": "02d19c69bd85f65b04093c02a554bab5dd0ca83203e08e0643929025fcb67f64",
+    "bytes": 22483
    }
   },
   {
