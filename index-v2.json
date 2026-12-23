@@ -268,6 +268,82 @@
    }
   },
   {
+   "id": "at-adamstal",
+   "name": "Golfclub Adamstal – Championship",
+   "country": "AT",
+   "location": [
+    47.965169,
+    15.80581
+   ],
+   "map": {
+    "file": "courses/at-adamstal.json",
+    "sha256": "35bf39045e3a8c8d9176796516ebe9e868448cb7994e2d13aa839c8c26c826ba",
+    "bytes": 97102
+   },
+   "elevation": {
+    "file": "courses/at-adamstal.elevation",
+    "sha256": "4298dd576f69649fa2ee6378f19b73502d4a8abf0d983b78bd9fe7c7079434fe",
+    "bytes": 212003
+   }
+  },
+  {
+   "id": "at-urslautal",
+   "name": "Golfclub Urslautal",
+   "country": "AT",
+   "location": [
+    47.413757,
+    12.886482
+   ],
+   "map": {
+    "file": "courses/at-urslautal.json",
+    "sha256": "3c69026a233cf86d8eb5e08306f4f312877026d6724e57efd0435ed80a60069b",
+    "bytes": 122108
+   },
+   "elevation": {
+    "file": "courses/at-urslautal.elevation",
+    "sha256": "d1827be6959eb056b3fcfc4e673907e6fc5b980665abcbe39a372e2443444ef8",
+    "bytes": 142919
+   }
+  },
+  {
+   "id": "at-zell-kitzsteinhorn",
+   "name": "Golfclub Zell am See-Kaprun – Kitzsteinhorn",
+   "country": "AT",
+   "location": [
+    47.288403,
+    12.772273
+   ],
+   "map": {
+    "file": "courses/at-zell-kitzsteinhorn.json",
+    "sha256": "fcc87b00f03f6984d0ff9562ae183b47b30cc0e2a3cb010e636cb1eee3eb9671",
+    "bytes": 65092
+   },
+   "elevation": {
+    "file": "courses/at-zell-kitzsteinhorn.elevation",
+    "sha256": "d7c8182bb467f45d5a069cd4409a577905576d5f704973264a9810f1b7049aaf",
+    "bytes": 109452
+   }
+  },
+  {
+   "id": "at-zell-schmittenhoehe",
+   "name": "Golfclub Zell am See-Kaprun – Schmittenhöhe",
+   "country": "AT",
+   "location": [
+    47.287821,
+    12.778794
+   ],
+   "map": {
+    "file": "courses/at-zell-schmittenhoehe.json",
+    "sha256": "56dcb3ed3f1c6d763af5e9194757be44c5549f92bc77c7842345bd2857b96540",
+    "bytes": 54203
+   },
+   "elevation": {
+    "file": "courses/at-zell-schmittenhoehe.elevation",
+    "sha256": "48de85bc1f391b2e5f52755dac1d82d58f91baac2d7b8c4eef6e6772f2d32e9c",
+    "bytes": 111919
+   }
+  },
+  {
    "id": "cz-albatross",
    "name": "Albatross Golf Resort",
    "country": "CZ",
@@ -639,6 +715,25 @@
    }
   },
   {
+   "id": "cz-lazne-bohdanec",
+   "name": "Golf Resort Lázně Bohdaneč",
+   "country": "CZ",
+   "location": [
+    50.089473,
+    15.697051
+   ],
+   "map": {
+    "file": "courses/cz-lazne-bohdanec.json",
+    "sha256": "aba0b8599c3c491731d95b498df4504da3399043a63604643b4b03394297ff89",
+    "bytes": 83176
+   },
+   "elevation": {
+    "file": "courses/cz-lazne-bohdanec.elevation",
+    "sha256": "625a80848cf400eecfada4ac90ec3d71d11518078d53a13b5d260ff8f394e8af",
+    "bytes": 144021
+   }
+  },
+  {
    "id": "cz-luby",
    "name": "Golf Areál Luby",
    "country": "CZ",
@@ -741,6 +836,25 @@
     "file": "courses/cz-podebrady.elevation",
     "sha256": "4938e136af565aa0d371877ec28bb2849e8e87da1713ccbae519781d02063a38",
     "bytes": 131132
+   }
+  },
+  {
+   "id": "cz-silherovice",
+   "name": "Park Golf Club Ostrava – Šilheřovice",
+   "country": "CZ",
+   "location": [
+    49.924424,
+    18.281044
+   ],
+   "map": {
+    "file": "courses/cz-silherovice.json",
+    "sha256": "91f4969a5ed4debe4a55010291af5e909274d39e0a7b8f83ad225d5cfeca96fc",
+    "bytes": 43340
+   },
+   "elevation": {
+    "file": "courses/cz-silherovice.elevation",
+    "sha256": "16d6912b5d163df15a849d110be3acbba0e8dcf1d9ce8783cf691c40319daa11",
+    "bytes": 151283
    }
   },
   {
