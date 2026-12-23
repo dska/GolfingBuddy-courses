@@ -277,8 +277,8 @@
    ],
    "map": {
     "file": "courses/at-adamstal.json",
-    "sha256": "35bf39045e3a8c8d9176796516ebe9e868448cb7994e2d13aa839c8c26c826ba",
-    "bytes": 97102
+    "sha256": "f401b18a8069f018f352d20cb689baf5deb5e0c784a5073d6ee5130e34e9920b",
+    "bytes": 97141
    },
    "elevation": {
     "file": "courses/at-adamstal.elevation",
@@ -296,8 +296,8 @@
    ],
    "map": {
     "file": "courses/at-urslautal.json",
-    "sha256": "3c69026a233cf86d8eb5e08306f4f312877026d6724e57efd0435ed80a60069b",
-    "bytes": 122108
+    "sha256": "ad34abf5cc53f39e91ae5f92c96077fefeb055da4a4cba33a56a5dd3d35e6d62",
+    "bytes": 122147
    },
    "elevation": {
     "file": "courses/at-urslautal.elevation",
@@ -315,8 +315,8 @@
    ],
    "map": {
     "file": "courses/at-zell-kitzsteinhorn.json",
-    "sha256": "fcc87b00f03f6984d0ff9562ae183b47b30cc0e2a3cb010e636cb1eee3eb9671",
-    "bytes": 65092
+    "sha256": "0131dff3d157fac3c06d50b429ca862da360be7373de1236c3931f80abe9beec",
+    "bytes": 65131
    },
    "elevation": {
     "file": "courses/at-zell-kitzsteinhorn.elevation",
@@ -334,8 +334,8 @@
    ],
    "map": {
     "file": "courses/at-zell-schmittenhoehe.json",
-    "sha256": "56dcb3ed3f1c6d763af5e9194757be44c5549f92bc77c7842345bd2857b96540",
-    "bytes": 54203
+    "sha256": "a1b7f6a9adfb3e3b9d9ff584eff317f7ad3ab7d8ca14f9bb97400f25892dd989",
+    "bytes": 54242
    },
    "elevation": {
     "file": "courses/at-zell-schmittenhoehe.elevation",
