@@ -586,17 +586,17 @@
    "name": "Golf Resort Karlštejn",
    "country": "CZ",
    "location": [
-    49.921607,
-    14.173089
+    49.921606,
+    14.173087
    ],
    "map": {
     "file": "courses/cz-karlstejn.json",
-    "sha256": "730d879863c252bc6cfced6fc115693274f19dd0094ffd31c9e7a0ad0ee757f5",
+    "sha256": "6f7cb6ba4ab706bdd6d3667087cbe5e39b9652cfec752bc04916a0920fe9fe7e",
     "bytes": 197920
    },
    "elevation": {
     "file": "courses/cz-karlstejn.elevation",
-    "sha256": "65a02d3c4cd25e1e282c38b503934b44e33a0586b8f5bc01fef1c741f57fb0e2",
+    "sha256": "11aef586fe907f7336ea8d715027e0e31d5879256bf7d83aad9cec044b3f4b40",
     "bytes": 230571
    }
   },
