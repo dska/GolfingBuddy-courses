@@ -563,6 +563,25 @@
    }
   },
   {
+   "id": "cz-kravare",
+   "name": "Silesia Golf Resort Kravaře",
+   "country": "CZ",
+   "location": [
+    49.926104,
+    17.992623
+   ],
+   "map": {
+    "file": "courses/cz-kravare.json",
+    "sha256": "82b0d8b46562cc69b5770115b17531750bbdade513379784b6edefe82a24ecab",
+    "bytes": 66091
+   },
+   "elevation": {
+    "file": "courses/cz-kravare.elevation",
+    "sha256": "6dc2fa9bbbfc0a538f2b6c2356063fc37e7edf9d0474486b35287343f952e6ac",
+    "bytes": 163707
+   }
+  },
+  {
    "id": "cz-kuneticka-hora",
    "name": "Golf Resort Kunětická Hora",
    "country": "CZ",
