@@ -420,6 +420,25 @@
    }
   },
   {
+   "id": "cz-berovice",
+   "name": "Golf Club Beřovice",
+   "country": "CZ",
+   "location": [
+    50.270183,
+    14.133429
+   ],
+   "map": {
+    "file": "courses/cz-berovice.json",
+    "sha256": "6a6c0eb4957eb08fcc382f77d2645f231007ba97eacb388bea1c584d6686379f",
+    "bytes": 125607
+   },
+   "elevation": {
+    "file": "courses/cz-berovice.elevation",
+    "sha256": "a0b0875ec627bfff6ae3f7c467f5db525fec4ef8e3094ad4b1d334ce5b6f13a5",
+    "bytes": 175494
+   }
+  },
+  {
    "id": "cz-black-bridge",
    "name": "Black Bridge Golf Resort",
    "country": "CZ",
@@ -579,6 +598,25 @@
     "file": "courses/cz-frantiskovy-lazne.elevation",
     "sha256": "b6d0b8c478bef0a90087260d58f0ec0d97f18ffcac8f3169f088c21ba6c8c5b0",
     "bytes": 186209
+   }
+  },
+  {
+   "id": "cz-grabstejn",
+   "name": "Golf Club Grabštejn",
+   "country": "CZ",
+   "location": [
+    50.838684,
+    14.884872
+   ],
+   "map": {
+    "file": "courses/cz-grabstejn.json",
+    "sha256": "22537bdd40437ced073a4c681e71ae3aedab557411fbeb05f9b3ec24361c633a",
+    "bytes": 69536
+   },
+   "elevation": {
+    "file": "courses/cz-grabstejn.elevation",
+    "sha256": "cb0397153e5e713cc2a9ff3e0b73e1ab76946cbff69cdaeabda324932c648f22",
+    "bytes": 174532
    }
   },
   {
@@ -772,6 +810,44 @@
    }
   },
   {
+   "id": "cz-konopiste-deste",
+   "name": "Golf Resort Konopiště – d’Este",
+   "country": "CZ",
+   "location": [
+    49.749216,
+    14.631419
+   ],
+   "map": {
+    "file": "courses/cz-konopiste-deste.json",
+    "sha256": "d6ad03f8a79e5c2be159c851f5be4f679c86c696a1cb5069c54f726e2017bca8",
+    "bytes": 74852
+   },
+   "elevation": {
+    "file": "courses/cz-konopiste-deste.elevation",
+    "sha256": "d6cc016bb0f492a8741d4b6745298deff3c2bd13ee7cf0f33ba3f5357c201dcc",
+    "bytes": 330051
+   }
+  },
+  {
+   "id": "cz-konopiste-radecky",
+   "name": "Golf Resort Konopiště – Radecký",
+   "country": "CZ",
+   "location": [
+    49.75394,
+    14.629557
+   ],
+   "map": {
+    "file": "courses/cz-konopiste-radecky.json",
+    "sha256": "636df8ec990ed857bca4d5f9c50dcbbe4a33fdec763c075cc8b8fa88c4bf8d7f",
+    "bytes": 96952
+   },
+   "elevation": {
+    "file": "courses/cz-konopiste-radecky.elevation",
+    "sha256": "925752cdd60a38c3ea8c62800650ef28b086a1a3ad9cfa5b97f55e951f685679",
+    "bytes": 194872
+   }
+  },
+  {
    "id": "cz-kravare",
    "name": "Silesia Golf Resort Kravaře",
    "country": "CZ",
@@ -915,6 +991,25 @@
    }
   },
   {
+   "id": "cz-mstetice",
+   "name": "Golf & Country Club Mstětice",
+   "country": "CZ",
+   "location": [
+    50.147584,
+    14.695551
+   ],
+   "map": {
+    "file": "courses/cz-mstetice.json",
+    "sha256": "60a8e26b4cfaffb6d42df18dad151887d9e3171dc19b343743d016d4632425ee",
+    "bytes": 105477
+   },
+   "elevation": {
+    "file": "courses/cz-mstetice.elevation",
+    "sha256": "4265bd3441ef42a55290a3891ad5c6a7930647cbd21560227efe4caafcd998a6",
+    "bytes": 134640
+   }
+  },
+  {
    "id": "cz-oaks",
    "name": "Oaks Prague",
    "country": "CZ",
@@ -950,6 +1045,25 @@
     "file": "courses/cz-podebrady.elevation",
     "sha256": "4938e136af565aa0d371877ec28bb2849e8e87da1713ccbae519781d02063a38",
     "bytes": 131132
+   }
+  },
+  {
+   "id": "cz-pysely",
+   "name": "Loreta Golf Club Pyšely",
+   "country": "CZ",
+   "location": [
+    49.864776,
+    14.673271
+   ],
+   "map": {
+    "file": "courses/cz-pysely.json",
+    "sha256": "f3fda40e7ec74f40beac8fc1f2521a03b83b2914aafd04fc967310145cf28f15",
+    "bytes": 76669
+   },
+   "elevation": {
+    "file": "courses/cz-pysely.elevation",
+    "sha256": "b18ac118e0715be8b2bd2de6f2f05b152731223d1ab97ff4681a5d2f70f1a740",
+    "bytes": 148505
    }
   },
   {
@@ -1178,6 +1292,25 @@
     "file": "courses/cz-vinor.elevation",
     "sha256": "d14192f48341dacab3c2c639cf94377bd5eac4abab6d2ec16740dd5cb2e607ba",
     "bytes": 194525
+   }
+  },
+  {
+   "id": "cz-ypsilon",
+   "name": "Ypsilon Golf Resort Liberec",
+   "country": "CZ",
+   "location": [
+    50.816832,
+    15.061279
+   ],
+   "map": {
+    "file": "courses/cz-ypsilon.json",
+    "sha256": "007759143757386aa4252a821f4add64a01c77ce24293cf2da262ef581ac87b0",
+    "bytes": 68211
+   },
+   "elevation": {
+    "file": "courses/cz-ypsilon.elevation",
+    "sha256": "93bb9f18879ec6049f0ac1ba0dfd2e9b041380789546ac3ee0a71899e875c540",
+    "bytes": 228337
    }
   },
   {
