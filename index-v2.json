@@ -287,6 +287,82 @@
    }
   },
   {
+   "id": "cz-alfredov",
+   "name": "Golf Club Alfrédov",
+   "country": "CZ",
+   "location": [
+    49.685245,
+    13.024483
+   ],
+   "map": {
+    "file": "courses/cz-alfredov.json",
+    "sha256": "89913541516f47fb65ee360c50ba72b7d736a7a887e21eeecd6b86f7b6f7dfa8",
+    "bytes": 49589
+   },
+   "elevation": {
+    "file": "courses/cz-alfredov.elevation",
+    "sha256": "ecf7f644e074de54f261a656d7da6ecfd82eec2ab4b99b1993b7c29bf523f90b",
+    "bytes": 157001
+   }
+  },
+  {
+   "id": "cz-benatky",
+   "name": "Golf Resort Paradise Benátky nad Jizerou",
+   "country": "CZ",
+   "location": [
+    50.276329,
+    14.868355
+   ],
+   "map": {
+    "file": "courses/cz-benatky.json",
+    "sha256": "c07f827a6248fcef8ed7f8eae7b10fc3dc69f49f6b6befcc05ad513c476fb076",
+    "bytes": 66917
+   },
+   "elevation": {
+    "file": "courses/cz-benatky.elevation",
+    "sha256": "9acefdbda73645bc8395e7cb78ad5bc70f486e5f646fa256ce4099dfbeb6f206",
+    "bytes": 146853
+   }
+  },
+  {
+   "id": "cz-black-bridge",
+   "name": "Black Bridge Golf Resort",
+   "country": "CZ",
+   "location": [
+    50.095454,
+    14.587177
+   ],
+   "map": {
+    "file": "courses/cz-black-bridge.json",
+    "sha256": "81a0386d0e8c3ff87dc92230a38fefe0fe6b75e9ce0522c54f60343cfb0475f2",
+    "bytes": 138006
+   },
+   "elevation": {
+    "file": "courses/cz-black-bridge.elevation",
+    "sha256": "b2b8b07ff3295d45c4e7b06d6d739e9c2851787142a2e152c8bb54604cd950cf",
+    "bytes": 151553
+   }
+  },
+  {
+   "id": "cz-botanika",
+   "name": "Golf Club Botanika",
+   "country": "CZ",
+   "location": [
+    50.08035,
+    14.086096
+   ],
+   "map": {
+    "file": "courses/cz-botanika.json",
+    "sha256": "a9b07d3d33a39a3f7002990cd440114fe91b754cc55dc044d67d17bf1b27ce70",
+    "bytes": 25044
+   },
+   "elevation": {
+    "file": "courses/cz-botanika.elevation",
+    "sha256": "274f548b54e705f252dd9f4c0de94eeb078e1d07ee6382c835a6187f5b576b5a",
+    "bytes": 63547
+   }
+  },
+  {
    "id": "cz-celadna-new",
    "name": "Prosper Golf Resort Čeladná – New Course",
    "country": "CZ",
@@ -335,6 +411,25 @@
    }
   },
   {
+   "id": "cz-cesky-krumlov",
+   "name": "Golf Club Český Krumlov",
+   "country": "CZ",
+   "location": [
+    48.828614,
+    14.365373
+   ],
+   "map": {
+    "file": "courses/cz-cesky-krumlov.json",
+    "sha256": "bf1a5b08b1c0dda44034c064de06792412ba3a4fae27cbb23baef4ee60f2e565",
+    "bytes": 64321
+   },
+   "elevation": {
+    "file": "courses/cz-cesky-krumlov.elevation",
+    "sha256": "2110d45b6ba9d435d4a9dcb5060421300ecaef876f78a8edee4ba04435d0fa21",
+    "bytes": 107627
+   }
+  },
+  {
    "id": "cz-cihelny",
    "name": "Cihelny Golf",
    "country": "CZ",
@@ -351,6 +446,25 @@
     "file": "courses/cz-cihelny.elevation",
     "sha256": "024222a39bea9006b765b457316ee8e8f0e0565442a24c2d74e6159b0b4080c2",
     "bytes": 176505
+   }
+  },
+  {
+   "id": "cz-darovansky-dvur",
+   "name": "Golf Resort Darovanský Dvůr",
+   "country": "CZ",
+   "location": [
+    49.835998,
+    13.524736
+   ],
+   "map": {
+    "file": "courses/cz-darovansky-dvur.json",
+    "sha256": "ebcfafe359849e2be696bd613900c10def35967d1effd57db80f41f14b7471f5",
+    "bytes": 136585
+   },
+   "elevation": {
+    "file": "courses/cz-darovansky-dvur.elevation",
+    "sha256": "5ae95bfafe11aee135e39fa2cc0d33a848a37cfaabaa81766c2b1b14a2fa10f9",
+    "bytes": 244793
    }
   },
   {
@@ -373,6 +487,63 @@
    }
   },
   {
+   "id": "cz-greensgate",
+   "name": "Greensgate Golf",
+   "country": "CZ",
+   "location": [
+    49.765189,
+    13.506782
+   ],
+   "map": {
+    "file": "courses/cz-greensgate.json",
+    "sha256": "32b8cf4e13849b472a42ba75012a4061099bea762d1dd4ad34b786b8758903b4",
+    "bytes": 79168
+   },
+   "elevation": {
+    "file": "courses/cz-greensgate.elevation",
+    "sha256": "d54c7a43e120ce053605fdee3390f34e806bbd5033d113d8f492c9c455bb7f8e",
+    "bytes": 222956
+   }
+  },
+  {
+   "id": "cz-hodkovicky",
+   "name": "Golf & Country Club Prague Hodkovičky",
+   "country": "CZ",
+   "location": [
+    50.02131,
+    14.398921
+   ],
+   "map": {
+    "file": "courses/cz-hodkovicky.json",
+    "sha256": "d546b6659fdbde53a6823e03d100c6718669bd44f4f590685611313e20f7d5d4",
+    "bytes": 39506
+   },
+   "elevation": {
+    "file": "courses/cz-hodkovicky.elevation",
+    "sha256": "b1b52eacfba5e30a7f159eadb31c71687eb51733aae31dd1e2532a84b34f4dbe",
+    "bytes": 64940
+   }
+  },
+  {
+   "id": "cz-horehledy",
+   "name": "Pilsner Golf Resort Hořehledy",
+   "country": "CZ",
+   "location": [
+    49.610981,
+    13.652941
+   ],
+   "map": {
+    "file": "courses/cz-horehledy.json",
+    "sha256": "7649a32edb30c8435d9241e96fdf025a1a779fbb38aa0668c8b048488e30a9bc",
+    "bytes": 22553
+   },
+   "elevation": {
+    "file": "courses/cz-horehledy.elevation",
+    "sha256": "06a0cf584dffed260b2ff97602f3bc5a8a55d11978eed3d2d7a14cf250f7b4f0",
+    "bytes": 42871
+   }
+  },
+  {
    "id": "cz-karlovy-vary",
    "name": "Golf Resort Karlovy Vary",
    "country": "CZ",
@@ -392,6 +563,168 @@
    }
   },
   {
+   "id": "cz-kuneticka-hora",
+   "name": "Golf Resort Kunětická Hora",
+   "country": "CZ",
+   "location": [
+    50.106718,
+    15.82833
+   ],
+   "map": {
+    "file": "courses/cz-kuneticka-hora.json",
+    "sha256": "a2799bc5b6a49705931e00877fb32a93135404de12c56098a303702a8a481f45",
+    "bytes": 92793
+   },
+   "elevation": {
+    "file": "courses/cz-kuneticka-hora.elevation",
+    "sha256": "9c912271e1aa58bb176d6daee979cd15b9e40281185696b98f57778d081fcc25",
+    "bytes": 173147
+   }
+  },
+  {
+   "id": "cz-luby",
+   "name": "Golf Areál Luby",
+   "country": "CZ",
+   "location": [
+    50.260585,
+    12.392847
+   ],
+   "map": {
+    "file": "courses/cz-luby.json",
+    "sha256": "6dd13902c5f48a3e23245573200afd5cceb367a2dc6f6a343b03cd74f5e7af88",
+    "bytes": 29140
+   },
+   "elevation": {
+    "file": "courses/cz-luby.elevation",
+    "sha256": "4d3c3f3a8eb0af54ceec19e8b6cbf174b4903ee3c66462278700a52913e70c3c",
+    "bytes": 53500
+   }
+  },
+  {
+   "id": "cz-monachus-mnich",
+   "name": "Golf Resort Monachus – Mnich",
+   "country": "CZ",
+   "location": [
+    49.010089,
+    15.088237
+   ],
+   "venue": {
+    "id": "cz-monachus",
+    "name": "Golf Resort Monachus",
+    "courseName": "Mnich"
+   },
+   "map": {
+    "file": "courses/cz-monachus-mnich.json",
+    "sha256": "d75f3944cb8b481c88b69a9075ade7930590c17e2702fe94ca5c2f5587d097d4",
+    "bytes": 114818
+   },
+   "elevation": {
+    "file": "courses/cz-monachus-mnich.elevation",
+    "sha256": "f610d9f5026f04b78b68ad6b7702babf097da5551c9e3824e8547ea45f23e9b3",
+    "bytes": 212185
+   }
+  },
+  {
+   "id": "cz-monachus-nova-bystrice",
+   "name": "Golf Resort Monachus – Nová Bystřice",
+   "country": "CZ",
+   "location": [
+    49.01458,
+    15.0879
+   ],
+   "venue": {
+    "id": "cz-monachus",
+    "name": "Golf Resort Monachus",
+    "courseName": "Nová Bystřice"
+   },
+   "map": {
+    "file": "courses/cz-monachus-nova-bystrice.json",
+    "sha256": "a9b47626033f65366083a0da6f0c8be88d484c9403ae53fde2729cd1dba76b91",
+    "bytes": 28847
+   },
+   "elevation": {
+    "file": "courses/cz-monachus-nova-bystrice.elevation",
+    "sha256": "4c4088ed5361429470f04ee653af62b979b436cc9821d675d6131bf4325f4423",
+    "bytes": 43128
+   }
+  },
+  {
+   "id": "cz-oaks",
+   "name": "Oaks Prague",
+   "country": "CZ",
+   "location": [
+    49.942148,
+    14.605666
+   ],
+   "map": {
+    "file": "courses/cz-oaks.json",
+    "sha256": "bfd10ca9b5a30f378ec0ffbd51ae0d5a20dc5c38a1a4446bb19481a97746b415",
+    "bytes": 31965
+   },
+   "elevation": {
+    "file": "courses/cz-oaks.elevation",
+    "sha256": "d5aedcedf9617648420f4f2cb510efd281f730a847880778ad32bb8e568f9467",
+    "bytes": 292105
+   }
+  },
+  {
+   "id": "cz-podebrady",
+   "name": "Golf Club Poděbrady",
+   "country": "CZ",
+   "location": [
+    50.133259,
+    15.146862
+   ],
+   "map": {
+    "file": "courses/cz-podebrady.json",
+    "sha256": "e938eb0124cff52e9ad87ad127262581b500aac71176ecb16d35ba564fb5a6f9",
+    "bytes": 44027
+   },
+   "elevation": {
+    "file": "courses/cz-podebrady.elevation",
+    "sha256": "4938e136af565aa0d371877ec28bb2849e8e87da1713ccbae519781d02063a38",
+    "bytes": 131132
+   }
+  },
+  {
+   "id": "cz-stara-boleslav",
+   "name": "Golf Club Stará Boleslav",
+   "country": "CZ",
+   "location": [
+    50.20692,
+    14.654491
+   ],
+   "map": {
+    "file": "courses/cz-stara-boleslav.json",
+    "sha256": "9438ad486ad945687a85fd0791a85719849268839ee168d22bc0899ca4456477",
+    "bytes": 36825
+   },
+   "elevation": {
+    "file": "courses/cz-stara-boleslav.elevation",
+    "sha256": "deedd1d13d76d1574598ab79ed9ebbdf97691c8ec8bb35e3fe5ab02b489540eb",
+    "bytes": 56505
+   }
+  },
+  {
+   "id": "cz-svratka",
+   "name": "Golf Club Svratka 1932",
+   "country": "CZ",
+   "location": [
+    49.715891,
+    16.048623
+   ],
+   "map": {
+    "file": "courses/cz-svratka.json",
+    "sha256": "3ea69690f8a7cd0d17f871eb4ba42128adc1f8be00447cdf4590115dbfd53ade",
+    "bytes": 54799
+   },
+   "elevation": {
+    "file": "courses/cz-svratka.elevation",
+    "sha256": "a59b3cfc60629fb851870b2a97d88459f32c935548417f31f5c3799b7a5cfa71",
+    "bytes": 31274
+   }
+  },
+  {
    "id": "cz-telc",
    "name": "Golf Resort Telč",
    "country": "CZ",
@@ -408,6 +741,25 @@
     "file": "courses/cz-telc.elevation",
     "sha256": "4d2729505843b8f0088c1908b6737de2405051d35517d79df6b6a301ea970787",
     "bytes": 190818
+   }
+  },
+  {
+   "id": "cz-teplice",
+   "name": "Golf Club Teplice",
+   "country": "CZ",
+   "location": [
+    50.727672,
+    13.755518
+   ],
+   "map": {
+    "file": "courses/cz-teplice.json",
+    "sha256": "b753196881bd75cadd74c163413e78109a441d3da83d2725cd62d9f9ce7b95fc",
+    "bytes": 40128
+   },
+   "elevation": {
+    "file": "courses/cz-teplice.elevation",
+    "sha256": "800b5962e00e37008afcfb1172dc408bcde7ffc6ebb6b56f445095992f4e3f6b",
+    "bytes": 51463
    }
   },
   {
@@ -446,6 +798,25 @@
     "file": "courses/cz-usti-nad-labem.elevation",
     "sha256": "2669c266e8cb5543458a5c961dda00fbe10d52ee047b89cbb0f977d6fd16eb7c",
     "bytes": 209515
+   }
+  },
+  {
+   "id": "cz-vinor",
+   "name": "Prague City Golf Vinoř",
+   "country": "CZ",
+   "location": [
+    50.140208,
+    14.562383
+   ],
+   "map": {
+    "file": "courses/cz-vinor.json",
+    "sha256": "bd5d1e3210eeae4ca9864570b24a9b25799694a194ddc9c81468a1d05754196b",
+    "bytes": 141146
+   },
+   "elevation": {
+    "file": "courses/cz-vinor.elevation",
+    "sha256": "d14192f48341dacab3c2c639cf94377bd5eac4abab6d2ec16740dd5cb2e607ba",
+    "bytes": 194525
    }
   }
  ]
