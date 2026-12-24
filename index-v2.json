@@ -981,6 +981,25 @@
    }
   },
   {
+   "id": "cz-liberec-machnin",
+   "name": "Golf Club Liberec",
+   "country": "CZ",
+   "location": [
+    50.784541,
+    15.011002
+   ],
+   "map": {
+    "file": "courses/cz-liberec-machnin.json",
+    "sha256": "eb817b11b3831e1eeaa9cbbcf4f55652cfffb4c476064664e7a5e44a91732335",
+    "bytes": 50601
+   },
+   "elevation": {
+    "file": "courses/cz-liberec-machnin.elevation",
+    "sha256": "bdfd06d03dc1bac49f4ff3da82098a312fe09172c67879784439150aa1915bd6",
+    "bytes": 94035
+   }
+  },
+  {
    "id": "cz-luby",
    "name": "Golf Areál Luby",
    "country": "CZ",
@@ -1295,6 +1314,25 @@
    }
   },
   {
+   "id": "cz-slapy",
+   "name": "Golf Park Slapy",
+   "country": "CZ",
+   "location": [
+    49.808754,
+    14.412339
+   ],
+   "map": {
+    "file": "courses/cz-slapy.json",
+    "sha256": "8174322a81a2618242002f85b8d9aafd337bd7c2d5b81a38cf5c3c5b67a193ce",
+    "bytes": 73692
+   },
+   "elevation": {
+    "file": "courses/cz-slapy.elevation",
+    "sha256": "e4485c9eef5cc329b13a193c319311e32ba4fcae1e6accc7c7f83c54d4d1f886",
+    "bytes": 140155
+   }
+  },
+  {
    "id": "cz-slusovice",
    "name": "Derby Golf Club Slušovice",
    "country": "CZ",
@@ -1349,6 +1387,25 @@
     "file": "courses/cz-stara-boleslav.elevation",
     "sha256": "deedd1d13d76d1574598ab79ed9ebbdf97691c8ec8bb35e3fe5ab02b489540eb",
     "bytes": 56505
+   }
+  },
+  {
+   "id": "cz-svobodne-hamry",
+   "name": "Golf & Country Club Svobodné Hamry",
+   "country": "CZ",
+   "location": [
+    49.77235,
+    15.825004
+   ],
+   "map": {
+    "file": "courses/cz-svobodne-hamry.json",
+    "sha256": "41e6c652f691320121f069af88f4ef0604ee54a78ef0c9a8edb013f911f3c089",
+    "bytes": 28370
+   },
+   "elevation": {
+    "file": "courses/cz-svobodne-hamry.elevation",
+    "sha256": "5cc707cd4e8946027bca85f3cce8303253d3ea49ee5781dd12fe7b852891075a",
+    "bytes": 78004
    }
   },
   {
