@@ -439,6 +439,25 @@
    }
   },
   {
+   "id": "at-brand",
+   "name": "Golf Club Brand",
+   "country": "AT",
+   "location": [
+    47.114609,
+    9.753738
+   ],
+   "map": {
+    "file": "courses/at-brand.json",
+    "sha256": "ade9830dc6520a14f24a0d30949b95757c89b1ea72af623530bcafe571ed5610",
+    "bytes": 47588
+   },
+   "elevation": {
+    "file": "courses/at-brand.elevation",
+    "sha256": "6a99f5c7361acb9f66aceca98d3b55ea316c43e89472e68ab184cc6bf2463892",
+    "bytes": 147182
+   }
+  },
+  {
    "id": "at-breitenfurt",
    "name": "Golfclub Breitenfurt",
    "country": "AT",
@@ -572,6 +591,25 @@
    }
   },
   {
+   "id": "at-ernegg",
+   "name": "Golfclub Schloss Ernegg",
+   "country": "AT",
+   "location": [
+    48.068439,
+    15.062284
+   ],
+   "map": {
+    "file": "courses/at-ernegg.json",
+    "sha256": "3faed5ad13e3bef4840980333d319fb4b0fd27736f15ee60100162df295d5246",
+    "bytes": 66230
+   },
+   "elevation": {
+    "file": "courses/at-ernegg.elevation",
+    "sha256": "a886922f9820bc4c061247a2a8dc8d0a8f6598e33c8954154167b983c76cdb70",
+    "bytes": 123523
+   }
+  },
+  {
    "id": "at-eugendorf",
    "name": "Golfclub Salzburg-Eugendorf",
    "country": "AT",
@@ -591,6 +629,25 @@
    }
   },
   {
+   "id": "at-finkenstein",
+   "name": "Golfanlage Schloss Finkenstein",
+   "country": "AT",
+   "location": [
+    46.562944,
+    13.857817
+   ],
+   "map": {
+    "file": "courses/at-finkenstein.json",
+    "sha256": "7603f8a9559122a457795f45d8b31cecab12bc7375cd6e37ce183a2f41907436",
+    "bytes": 72922
+   },
+   "elevation": {
+    "file": "courses/at-finkenstein.elevation",
+    "sha256": "2d21efd8a01822fc04d5c90a378be5a89517195429c9aa1b99bf19192049126f",
+    "bytes": 154027
+   }
+  },
+  {
    "id": "at-foehrenwald",
    "name": "Golfclub Föhrenwald",
    "country": "AT",
@@ -607,6 +664,25 @@
     "file": "courses/at-foehrenwald.elevation",
     "sha256": "956e4ddf307a728805340be6c06ff982fbd6355204a9d31ae3cb955065e74fd9",
     "bytes": 111999
+   }
+  },
+  {
+   "id": "at-frauenthal",
+   "name": "Golfclub Schloß Frauenthal",
+   "country": "AT",
+   "location": [
+    46.812893,
+    15.245549
+   ],
+   "map": {
+    "file": "courses/at-frauenthal.json",
+    "sha256": "109c377b9ee5646228b21f51a2c6f02a7e7502b616dbaa701cf606a386aa06da",
+    "bytes": 35758
+   },
+   "elevation": {
+    "file": "courses/at-frauenthal.elevation",
+    "sha256": "dfc38fa0b7ff9e3d6bbdc110cdf03c85f3796c4b3e65102ff4ba7d81569ca90c",
+    "bytes": 156372
    }
   },
   {
@@ -740,6 +816,25 @@
     "file": "courses/at-klockerhof.elevation",
     "sha256": "e50f352709b9007348674483a509dad6e4e8f3300cd92330df8665fcf2aae9e8",
     "bytes": 33493
+   }
+  },
+  {
+   "id": "at-klopein",
+   "name": "Golfpark Klopeinersee-Südkärnten",
+   "country": "AT",
+   "location": [
+    46.588139,
+    14.590361
+   ],
+   "map": {
+    "file": "courses/at-klopein.json",
+    "sha256": "c148ba62c7d36bd43630a200bb31f1a6d8e9eac91713fbc2d552666acbe2cb0f",
+    "bytes": 56364
+   },
+   "elevation": {
+    "file": "courses/at-klopein.elevation",
+    "sha256": "ea07d95b9500246ca0ac036e0f431938e65bec017adc1dd0e4d70cf57ec893a4",
+    "bytes": 89583
    }
   },
   {
@@ -990,6 +1085,44 @@
    }
   },
   {
+   "id": "at-murau",
+   "name": "Golfclub Murau-Kreischberg",
+   "country": "AT",
+   "location": [
+    47.102527,
+    14.11389
+   ],
+   "map": {
+    "file": "courses/at-murau.json",
+    "sha256": "99a64152d3b2d4b9a65e4bcafdbac192360b9a0f50510f1eb5b82f3aae7f3661",
+    "bytes": 55849
+   },
+   "elevation": {
+    "file": "courses/at-murau.elevation",
+    "sha256": "3d0f94b1c9b6f9ae41e143e7fcb45795d32a21fa789afffe9119fc2f387075d7",
+    "bytes": 88960
+   }
+  },
+  {
+   "id": "at-nassfeld",
+   "name": "Nassfeld Golf",
+   "country": "AT",
+   "location": [
+    46.635091,
+    13.21653
+   ],
+   "map": {
+    "file": "courses/at-nassfeld.json",
+    "sha256": "9f580c5a7caf1019c77da880ad7d2868dc99a09304361615bd77669187088d60",
+    "bytes": 105711
+   },
+   "elevation": {
+    "file": "courses/at-nassfeld.elevation",
+    "sha256": "f87107ba41187460a8dfee09dc73e9db3a153134b2ea941713b730f8634105c1",
+    "bytes": 123860
+   }
+  },
+  {
    "id": "at-poelten",
    "name": "Golfclub St. Pölten (Park Kurs)",
    "country": "AT",
@@ -1139,6 +1272,25 @@
     "file": "courses/at-spillern.elevation",
     "sha256": "62ad38062bf61efe17c0e656d1503def976ec34363b294333198fd7cfbbeefa8",
     "bytes": 131392
+   }
+  },
+  {
+   "id": "at-stveit",
+   "name": "Jacques Lemans Golfclub St. Veit-Längsee",
+   "country": "AT",
+   "location": [
+    46.791076,
+    14.41113
+   ],
+   "map": {
+    "file": "courses/at-stveit.json",
+    "sha256": "8b9176931165e180b316cf2306b4ba833103ba9c90274d68531293c94e59e93b",
+    "bytes": 56072
+   },
+   "elevation": {
+    "file": "courses/at-stveit.elevation",
+    "sha256": "c24d2d0ecd1e492519ab208a9bf4269b5ac5f806948de59bacbfd641398ba76f",
+    "bytes": 236956
    }
   },
   {
