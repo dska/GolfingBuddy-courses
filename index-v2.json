@@ -563,6 +563,25 @@
    }
   },
   {
+   "id": "cz-certovo-bremeno",
+   "name": "Golf Čertovo Břemeno",
+   "country": "CZ",
+   "location": [
+    49.527742,
+    14.513924
+   ],
+   "map": {
+    "file": "courses/cz-certovo-bremeno.json",
+    "sha256": "9bda55a89e564b377833fdf97adb18540d6f0c93e338708d0dd222281a600a17",
+    "bytes": 73736
+   },
+   "elevation": {
+    "file": "courses/cz-certovo-bremeno.elevation",
+    "sha256": "d497982476032886c3a69c8ff431d87a6b3f94edd85919d64c16f510bbdd943e",
+    "bytes": 134587
+   }
+  },
+  {
    "id": "cz-ceska-lipa",
    "name": "Golf Resort Česká Lípa",
    "country": "CZ",
@@ -981,6 +1000,44 @@
    }
   },
   {
+   "id": "cz-malevil",
+   "name": "Královský Golf Club Malevil",
+   "country": "CZ",
+   "location": [
+    50.799768,
+    14.713683
+   ],
+   "map": {
+    "file": "courses/cz-malevil.json",
+    "sha256": "dca5d8f0474ae3849f7aed88afa2bea08c938bb6add7eca9a6cfa8ec76ab51e2",
+    "bytes": 49440
+   },
+   "elevation": {
+    "file": "courses/cz-malevil.elevation",
+    "sha256": "0577c51416a241db80752f5314209942d56cb0c5e84a84f8da9d7a20d0c5d71f",
+    "bytes": 148779
+   }
+  },
+  {
+   "id": "cz-marianske-lazne",
+   "name": "Royal Golf Club Mariánské Lázně",
+   "country": "CZ",
+   "location": [
+    49.98011,
+    12.737676
+   ],
+   "map": {
+    "file": "courses/cz-marianske-lazne.json",
+    "sha256": "9dbf3ad2a0f71eeca7f7d6bc81fe07b11274b1b29ed34bad610d50646fa91b2c",
+    "bytes": 69945
+   },
+   "elevation": {
+    "file": "courses/cz-marianske-lazne.elevation",
+    "sha256": "bb0976408debe9a7bbdfe8d07429acb953dd69d64bde7456bd7810877911ea89",
+    "bytes": 141809
+   }
+  },
+  {
    "id": "cz-mlada-boleslav",
    "name": "Golf Mladá Boleslav – Sand Martin’s Holes",
    "country": "CZ",
@@ -1121,6 +1178,25 @@
     "file": "courses/cz-oaks.elevation",
     "sha256": "d5aedcedf9617648420f4f2cb510efd281f730a847880778ad32bb8e568f9467",
     "bytes": 292105
+   }
+  },
+  {
+   "id": "cz-pisek-kestrany",
+   "name": "Golf Resort Písek (Kestřany)",
+   "country": "CZ",
+   "location": [
+    49.280907,
+    14.07826
+   ],
+   "map": {
+    "file": "courses/cz-pisek-kestrany.json",
+    "sha256": "93cd0a1419cf4a61567cae3c45fd91e17cd9dac450e9d2b7be4b99e52ef2914e",
+    "bytes": 68493
+   },
+   "elevation": {
+    "file": "courses/cz-pisek-kestrany.elevation",
+    "sha256": "04bfab24b4efae3b73029bfac2e1ce5e987da1622da8cc396ae81e06fbc8aaab",
+    "bytes": 225616
    }
   },
   {
