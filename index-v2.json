@@ -306,6 +306,234 @@
    }
   },
   {
+   "id": "at-almenland",
+   "name": "Golfclub Almenland",
+   "country": "AT",
+   "location": [
+    47.276459,
+    15.492151
+   ],
+   "map": {
+    "file": "courses/at-almenland.json",
+    "sha256": "f61ef5a89e370dafdc7553500f27b99c58fcae7ac34883f4a271fc8dd60e4192",
+    "bytes": 89873
+   },
+   "elevation": {
+    "file": "courses/at-almenland.elevation",
+    "sha256": "2beadf1917f838c643521acf4c78c4f1f40fe97bbd4fe52d55ff835722b8b529",
+    "bytes": 224887
+   }
+  },
+  {
+   "id": "at-bockfliess",
+   "name": "GolfRange Bockfließ",
+   "country": "AT",
+   "location": [
+    48.327833,
+    16.577429
+   ],
+   "map": {
+    "file": "courses/at-bockfliess.json",
+    "sha256": "1be5f7192d1b68bccbf9cfb92213cb444a178c0976d73d345021218160a9e505",
+    "bytes": 69647
+   },
+   "elevation": {
+    "file": "courses/at-bockfliess.elevation",
+    "sha256": "2be7a77d07e1d89d078a89ebcb84e7c21b2be4d70ca6034e074b6fb6026fff97",
+    "bytes": 129029
+   }
+  },
+  {
+   "id": "at-dellach",
+   "name": "Kärntner Golfclub Dellach",
+   "country": "AT",
+   "location": [
+    46.619031,
+    14.119734
+   ],
+   "map": {
+    "file": "courses/at-dellach.json",
+    "sha256": "b79122654c16912d7aa0e7dcbdd5ee52a10a986391a93300a14bd3053d4fcc0d",
+    "bytes": 58311
+   },
+   "elevation": {
+    "file": "courses/at-dellach.elevation",
+    "sha256": "37a5c6577129070dead3ce56b0509612016c583f1deefa8112398d82aae926fc",
+    "bytes": 182732
+   }
+  },
+  {
+   "id": "at-diamond",
+   "name": "Diamond Country Club (Diamond Course)",
+   "country": "AT",
+   "location": [
+    48.316132,
+    15.912993
+   ],
+   "map": {
+    "file": "courses/at-diamond.json",
+    "sha256": "acf28f46d2c0e3667a463aeca7a2270444dcd4fb8a4a9a774af1a411fb6ae97e",
+    "bytes": 317239
+   },
+   "elevation": {
+    "file": "courses/at-diamond.elevation",
+    "sha256": "a04884f6a4372e12835f153e3a8b71a48b5b5859572ac05b5a42e29da1968425",
+    "bytes": 156035
+   }
+  },
+  {
+   "id": "at-dolomitengolf",
+   "name": "Dolomitengolf Osttirol",
+   "country": "AT",
+   "location": [
+    46.807252,
+    12.833713
+   ],
+   "map": {
+    "file": "courses/at-dolomitengolf.json",
+    "sha256": "d5f3a4b47daf6e8c958a6d064279a32e6d5a3e4f9a73b6c1843c6003969ca56f",
+    "bytes": 153367
+   },
+   "elevation": {
+    "file": "courses/at-dolomitengolf.elevation",
+    "sha256": "0ef4cc03f582259629f61c8f1b6760072f794951853d5746bfa80c05e89d3a38",
+    "bytes": 267551
+   }
+  },
+  {
+   "id": "at-drachenwand",
+   "name": "Golfclub Drachenwand Mondsee",
+   "country": "AT",
+   "location": [
+    47.842275,
+    13.32606
+   ],
+   "map": {
+    "file": "courses/at-drachenwand.json",
+    "sha256": "038c333d4c134c625ef5983ce2fc045d6d4bd4f542e59d8a7a1b1562c0fb5ff2",
+    "bytes": 54006
+   },
+   "elevation": {
+    "file": "courses/at-drachenwand.elevation",
+    "sha256": "71348cd6e26308b1fea3c75d15c2ea11fa9dd2c00f9e79bc7eb51f2de24e85ae",
+    "bytes": 62037
+   }
+  },
+  {
+   "id": "at-kremstal",
+   "name": "Golf Resort Kremstal",
+   "country": "AT",
+   "location": [
+    48.107239,
+    14.179123
+   ],
+   "map": {
+    "file": "courses/at-kremstal.json",
+    "sha256": "94a507937d459b74464faeb2ce012e95ae589485cb86c434a2d60747376976d5",
+    "bytes": 220099
+   },
+   "elevation": {
+    "file": "courses/at-kremstal.elevation",
+    "sha256": "48c4c3aa1eae783dfeeb1d6abdf16a876778910d96d5f7e6c9834d0033b3077d",
+    "bytes": 346508
+   }
+  },
+  {
+   "id": "at-lengenfeld-donauland",
+   "name": "Golfclub Lengenfeld (Donauland)",
+   "country": "AT",
+   "location": [
+    48.470111,
+    15.615231
+   ],
+   "map": {
+    "file": "courses/at-lengenfeld-donauland.json",
+    "sha256": "073088aeec8f3a90785639a501e1fc2286567d681358a451e80db2ec3ba5c5d2",
+    "bytes": 66439
+   },
+   "elevation": {
+    "file": "courses/at-lengenfeld-donauland.elevation",
+    "sha256": "491bcd349df4adeaef2258c81df786afefed1e86020c50653044f26d99366195",
+    "bytes": 166572
+   }
+  },
+  {
+   "id": "at-lengenfeld-kamptal",
+   "name": "Golfclub Lengenfeld (Kamptal)",
+   "country": "AT",
+   "location": [
+    48.474522,
+    15.625809
+   ],
+   "map": {
+    "file": "courses/at-lengenfeld-kamptal.json",
+    "sha256": "f2d03eef96b44c32603474ba252ea48c6360683defcec92b205fb2e4c1808ae4",
+    "bytes": 67842
+   },
+   "elevation": {
+    "file": "courses/at-lengenfeld-kamptal.elevation",
+    "sha256": "4989037b70eda6b23169644deb9455a94a1fb3692bf49eacef1a5332a8af62d3",
+    "bytes": 121711
+   }
+  },
+  {
+   "id": "at-leopoldsdorf",
+   "name": "Golfclub Leopoldsdorf",
+   "country": "AT",
+   "location": [
+    48.101106,
+    16.399452
+   ],
+   "map": {
+    "file": "courses/at-leopoldsdorf.json",
+    "sha256": "294e7f2a1bac401a1e128c9d91e0d680cf5e2de0ae4df4f18a9b610591539351",
+    "bytes": 22035
+   },
+   "elevation": {
+    "file": "courses/at-leopoldsdorf.elevation",
+    "sha256": "ed21ce529acf230b1fe3d44f889a21182d83b95a39685d5054bf569ad8ecc94a",
+    "bytes": 35013
+   }
+  },
+  {
+   "id": "at-maria-taferl",
+   "name": "Golfclub Maria Taferl Wachau",
+   "country": "AT",
+   "location": [
+    48.230134,
+    15.162528
+   ],
+   "map": {
+    "file": "courses/at-maria-taferl.json",
+    "sha256": "db13d982217d5e85c1a1fea6a5b52e813c6cc6024a09731ed63c4b889cb69f77",
+    "bytes": 28684
+   },
+   "elevation": {
+    "file": "courses/at-maria-taferl.elevation",
+    "sha256": "f9940c891ecf56bfa09840152ffd8ddb4a4702842ac4de77858ee764747f7a09",
+    "bytes": 63140
+   }
+  },
+  {
+   "id": "at-millstatt",
+   "name": "Golfclub Millstätter See",
+   "country": "AT",
+   "location": [
+    46.819269,
+    13.547796
+   ],
+   "map": {
+    "file": "courses/at-millstatt.json",
+    "sha256": "34635494585586b5f77648fe3ac5a0dbf7e0cd73f259b73cf53103b3ead5751e",
+    "bytes": 54887
+   },
+   "elevation": {
+    "file": "courses/at-millstatt.elevation",
+    "sha256": "994a2139017c257f6c8a021125b1fd793fc5f05283a119f0696502bcc568e58a",
+    "bytes": 142679
+   }
+  },
+  {
    "id": "at-mondsee",
    "name": "Golfclub am Mondsee",
    "country": "AT",
@@ -322,6 +550,25 @@
     "file": "courses/at-mondsee.elevation",
     "sha256": "26ec09c1dbd8ca0fad4185d3faae58ebfec9df925a59041ea0e3224b5e838ea0",
     "bytes": 125206
+   }
+  },
+  {
+   "id": "at-poelten",
+   "name": "Golfclub St. Pölten (Park Kurs)",
+   "country": "AT",
+   "location": [
+    48.232054,
+    15.52966
+   ],
+   "map": {
+    "file": "courses/at-poelten.json",
+    "sha256": "ede1be3e76909d22ec73372484c0405c71727594dc6762b91e02a6f899768be1",
+    "bytes": 60056
+   },
+   "elevation": {
+    "file": "courses/at-poelten.elevation",
+    "sha256": "30f1c32b57ff629d57646fc4f40e894a3d515c6fcd82cc86bb1c5f55ea91f87b",
+    "bytes": 123479
    }
   },
   {
