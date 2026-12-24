@@ -382,6 +382,25 @@
    }
   },
   {
+   "id": "cz-barbora",
+   "name": "Golf Resort Barbora",
+   "country": "CZ",
+   "location": [
+    50.634944,
+    13.738655
+   ],
+   "map": {
+    "file": "courses/cz-barbora.json",
+    "sha256": "6f96180bbf5c4b628aca637adc4f35a019eac22f7d45848e13f0bd81e66ca0bb",
+    "bytes": 73965
+   },
+   "elevation": {
+    "file": "courses/cz-barbora.elevation",
+    "sha256": "4fccbdde931548bdccfecea9e493712821f621d5dac98512cdaece05894d4f4f",
+    "bytes": 205036
+   }
+  },
+  {
    "id": "cz-benatky",
    "name": "Golf Resort Paradise Benátky nad Jizerou",
    "country": "CZ",
@@ -477,6 +496,25 @@
    }
   },
   {
+   "id": "cz-casa-serena",
+   "name": "Casa Serena Golf",
+   "country": "CZ",
+   "location": [
+    49.910634,
+    15.194628
+   ],
+   "map": {
+    "file": "courses/cz-casa-serena.json",
+    "sha256": "a3812a249d85349e29d21887078639ae0e81845c78ec448e301459199252e738",
+    "bytes": 102791
+   },
+   "elevation": {
+    "file": "courses/cz-casa-serena.elevation",
+    "sha256": "0abf94d1b8792fe33b4dc012f2853253c879224a227a1e6b800202355d1a1c89",
+    "bytes": 197179
+   }
+  },
+  {
    "id": "cz-celadna-new",
    "name": "Prosper Golf Resort Čeladná – New Course",
    "country": "CZ",
@@ -522,6 +560,25 @@
     "file": "courses/cz-celadna-old.elevation",
     "sha256": "8080f1f476d527a2f9c76c05bb4ccf652b8edd55cf8787ce13b62ee4ac7ae3e3",
     "bytes": 247297
+   }
+  },
+  {
+   "id": "cz-ceska-lipa",
+   "name": "Golf Resort Česká Lípa",
+   "country": "CZ",
+   "location": [
+    50.714615,
+    14.561074
+   ],
+   "map": {
+    "file": "courses/cz-ceska-lipa.json",
+    "sha256": "d35fa18dac2a075fe083c132822bef37af74cdf4e2f19f3bc504fdf489eab74a",
+    "bytes": 61787
+   },
+   "elevation": {
+    "file": "courses/cz-ceska-lipa.elevation",
+    "sha256": "e6a7f27568ff4679572b7f1bc09c876b026f1305961678b16e54f365ada221ff",
+    "bytes": 151225
    }
   },
   {
@@ -943,6 +1000,25 @@
    }
   },
   {
+   "id": "cz-mlade-buky",
+   "name": "Golf Club Mladé Buky",
+   "country": "CZ",
+   "location": [
+    50.594688,
+    15.836886
+   ],
+   "map": {
+    "file": "courses/cz-mlade-buky.json",
+    "sha256": "89f3a6b0671fdfd0b50077b1e4c14ea71b45b6bb6762abd2aa418e126eaff319",
+    "bytes": 73028
+   },
+   "elevation": {
+    "file": "courses/cz-mlade-buky.elevation",
+    "sha256": "c15680be22364a3e025a35b0441c9cd96c4d7f49b3d38b27d3b0af9500921cd9",
+    "bytes": 178288
+   }
+  },
+  {
    "id": "cz-monachus-mnich",
    "name": "Golf Resort Monachus – Mnich",
    "country": "CZ",
@@ -1007,6 +1083,25 @@
     "file": "courses/cz-mstetice.elevation",
     "sha256": "4265bd3441ef42a55290a3891ad5c6a7930647cbd21560227efe4caafcd998a6",
     "bytes": 134640
+   }
+  },
+  {
+   "id": "cz-mysteves",
+   "name": "Queen’s Park Golf Club Myštěves",
+   "country": "CZ",
+   "location": [
+    50.309915,
+    15.558016
+   ],
+   "map": {
+    "file": "courses/cz-mysteves.json",
+    "sha256": "bf8df71f4741c0e393e396868142d26c358dd6ac6d42205d656ed2f65ca19d95",
+    "bytes": 72472
+   },
+   "elevation": {
+    "file": "courses/cz-mysteves.elevation",
+    "sha256": "ac0e242976b9306b9bfab0e7b20ebe7db3db1d68f2676f697f3e6e3c5923960b",
+    "bytes": 188868
    }
   },
   {
