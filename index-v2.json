@@ -924,6 +924,25 @@
    }
   },
   {
+   "id": "cz-jested",
+   "name": "Golf Ještěd",
+   "country": "CZ",
+   "location": [
+    50.701746,
+    14.979456
+   ],
+   "map": {
+    "file": "courses/cz-jested.json",
+    "sha256": "5ea2e4152fef7f8ecc184a5995352c5fb008b2efff4503c361454691bb604826",
+    "bytes": 22099
+   },
+   "elevation": {
+    "file": "courses/cz-jested.elevation",
+    "sha256": "ec8c814542547aa6bac1843f0ca975285c29b2136bf1911325d755ccab0785f1",
+    "bytes": 91388
+   }
+  },
+  {
    "id": "cz-jezera",
    "name": "Golf Resort Jezera",
    "country": "CZ",
