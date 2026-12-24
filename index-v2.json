@@ -591,6 +591,25 @@
    }
   },
   {
+   "id": "at-ennstal",
+   "name": "Golf- & Landclub Ennstal Weißenbach",
+   "country": "AT",
+   "location": [
+    47.559651,
+    14.202583
+   ],
+   "map": {
+    "file": "courses/at-ennstal.json",
+    "sha256": "a8454be6d917b5d749e3554f691ad18609a38e46f62c4b1324db68f21068354c",
+    "bytes": 47279
+   },
+   "elevation": {
+    "file": "courses/at-ennstal.elevation",
+    "sha256": "53d43ee999d696ef7b6a590dc8123990a805a19852b4813cda264d6a350f92a7",
+    "bytes": 100262
+   }
+  },
+  {
    "id": "at-ernegg",
    "name": "Golfclub Schloss Ernegg",
    "country": "AT",
@@ -990,6 +1009,25 @@
    }
   },
   {
+   "id": "at-mariahof",
+   "name": "Styrian Mountain Golf Mariahof",
+   "country": "AT",
+   "location": [
+    47.10688,
+    14.364109
+   ],
+   "map": {
+    "file": "courses/at-mariahof.json",
+    "sha256": "f0d270ebbd55fddff7ab3f377b3d69ab9c7b66c9e874babb18eb7a226e558d25",
+    "bytes": 45895
+   },
+   "elevation": {
+    "file": "courses/at-mariahof.elevation",
+    "sha256": "1c832f17720316e8b70dba3f81a9b9a1073e2703571d7f0a88c0ed759cb177dd",
+    "bytes": 167217
+   }
+  },
+  {
    "id": "at-mieming",
    "name": "Golfpark Mieminger Plateau",
    "country": "AT",
@@ -1329,6 +1367,25 @@
     "file": "courses/at-urslautal.elevation",
     "sha256": "d1827be6959eb056b3fcfc4e673907e6fc5b980665abcbe39a372e2443444ef8",
     "bytes": 142919
+   }
+  },
+  {
+   "id": "at-weitra",
+   "name": "Golfclub Weitra",
+   "country": "AT",
+   "location": [
+    48.690987,
+    14.88996
+   ],
+   "map": {
+    "file": "courses/at-weitra.json",
+    "sha256": "cc08d55d64ae7bf602d61101bb331b4d3b2b0d3154657b3e6f70c09d7f9ed081",
+    "bytes": 49276
+   },
+   "elevation": {
+    "file": "courses/at-weitra.elevation",
+    "sha256": "654d4b1e3f062a683de9bceb31d24f1b8f22fdfe4bfc70aa2becb7f546eca5a1",
+    "bytes": 223763
    }
   },
   {
