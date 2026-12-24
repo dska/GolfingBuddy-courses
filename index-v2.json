@@ -1190,6 +1190,25 @@
    }
   },
   {
+   "id": "cz-molitorov",
+   "name": "Golf Club Molitorov",
+   "country": "CZ",
+   "location": [
+    49.999081,
+    14.950465
+   ],
+   "map": {
+    "file": "courses/cz-molitorov.json",
+    "sha256": "bbc7427237a1c712cb09bb39daac402e1e668be9fd4fafe21d589f02fa43db07",
+    "bytes": 65236
+   },
+   "elevation": {
+    "file": "courses/cz-molitorov.elevation",
+    "sha256": "957618c2a71cfff2ff2fd4bd1d04be564ebfd91196f9f98a26444477f5bc9722",
+    "bytes": 96977
+   }
+  },
+  {
    "id": "cz-monachus-mnich",
    "name": "Golf Resort Monachus – Mnich",
    "country": "CZ",
