@@ -268,6 +268,25 @@
    }
   },
   {
+   "id": "at-achau",
+   "name": "Golfclub Achau",
+   "country": "AT",
+   "location": [
+    48.079604,
+    16.368247
+   ],
+   "map": {
+    "file": "courses/at-achau.json",
+    "sha256": "155dfe91bdf11906badfe4f7df70cc21728df10e5045071a5cfc4283b1a41fde",
+    "bytes": 25104
+   },
+   "elevation": {
+    "file": "courses/at-achau.elevation",
+    "sha256": "1caede376cd552860aa548b9442cfe9cb8d2b21e76330b122bd9c1cc586ff649",
+    "bytes": 27285
+   }
+  },
+  {
    "id": "at-achensee",
    "name": "Golf- und Landclub Achensee",
    "country": "AT",
@@ -322,6 +341,25 @@
     "file": "courses/at-almenland.elevation",
     "sha256": "2beadf1917f838c643521acf4c78c4f1f40fe97bbd4fe52d55ff835722b8b529",
     "bytes": 224887
+   }
+  },
+  {
+   "id": "at-altentann",
+   "name": "Golf & Country Club Gut Altentann",
+   "country": "AT",
+   "location": [
+    47.891407,
+    13.200955
+   ],
+   "map": {
+    "file": "courses/at-altentann.json",
+    "sha256": "010f5937d56177d169af1e0cf68d0468fe8cdcb825dfeebf07b802a7d294ef78",
+    "bytes": 112097
+   },
+   "elevation": {
+    "file": "courses/at-altentann.elevation",
+    "sha256": "dbc416a92f6e86e1e0b229a872133abd69cdd4afbb8f76c4b4e767a5ddcca5c4",
+    "bytes": 198887
    }
   },
   {
@@ -496,6 +534,25 @@
    }
   },
   {
+   "id": "at-freiberg",
+   "name": "Golfclub Gut Freiberg",
+   "country": "AT",
+   "location": [
+    47.125894,
+    15.666337
+   ],
+   "map": {
+    "file": "courses/at-freiberg.json",
+    "sha256": "f2f6ebe72169d7939af70e4907e350bab00d4d4dbcff02f42c13e000155f8241",
+    "bytes": 45159
+   },
+   "elevation": {
+    "file": "courses/at-freiberg.elevation",
+    "sha256": "78059eeed9b98698e79baff3a4e9ea9e0c9c493d362fac21aaeb2d1860fee7e3",
+    "bytes": 268535
+   }
+  },
+  {
    "id": "at-graz-steinfeld",
    "name": "Grazer Golfclub Thalersee (Steinfeld)",
    "country": "AT",
@@ -588,6 +645,25 @@
     "file": "courses/at-kremstal.elevation",
     "sha256": "48c4c3aa1eae783dfeeb1d6abdf16a876778910d96d5f7e6c9834d0033b3077d",
     "bytes": 346508
+   }
+  },
+  {
+   "id": "at-lans",
+   "name": "Golfclub Innsbruck-Igls – Lans",
+   "country": "AT",
+   "location": [
+    47.245141,
+    11.42635
+   ],
+   "map": {
+    "file": "courses/at-lans.json",
+    "sha256": "b5a9d7fb130f7420e5683410426774a28b1ecf434f40ef5496c24867ae87b87d",
+    "bytes": 24802
+   },
+   "elevation": {
+    "file": "courses/at-lans.elevation",
+    "sha256": "ed3bc1131177aec93ebe8ead89389dc52a8f67e86dfc01717c9b4db5087a96ae",
+    "bytes": 34359
    }
   },
   {
@@ -686,6 +762,25 @@
    }
   },
   {
+   "id": "at-mieming",
+   "name": "Golfpark Mieminger Plateau",
+   "country": "AT",
+   "location": [
+    47.316443,
+    10.988816
+   ],
+   "map": {
+    "file": "courses/at-mieming.json",
+    "sha256": "dfbdebc6dfb16622e9811798bd2888afb741a2922638b5463286abacce6596ab",
+    "bytes": 92478
+   },
+   "elevation": {
+    "file": "courses/at-mieming.elevation",
+    "sha256": "4eb61f02f460ce7800b6f4c67609c932c99221737453653b636b8e7834f0f04d",
+    "bytes": 109889
+   }
+  },
+  {
    "id": "at-millstatt",
    "name": "Golfclub Millstätter See",
    "country": "AT",
@@ -781,6 +876,44 @@
    }
   },
   {
+   "id": "at-schwarzsee",
+   "name": "Golfplatz Kitzbühel-Schwarzsee-Reith",
+   "country": "AT",
+   "location": [
+    47.460397,
+    12.346531
+   ],
+   "map": {
+    "file": "courses/at-schwarzsee.json",
+    "sha256": "a16ee17d5f29ff6f74b7d3b01e23708e408b3329ebf05d42aa3f88412f532d45",
+    "bytes": 65159
+   },
+   "elevation": {
+    "file": "courses/at-schwarzsee.elevation",
+    "sha256": "9bc4bd1736b5aaa1bf37a023573bbed0046f6cb4d7b57e8b8e151e15f56ecc99",
+    "bytes": 197878
+   }
+  },
+  {
+   "id": "at-seefeld",
+   "name": "Golfclub Seefeld-Reith",
+   "country": "AT",
+   "location": [
+    47.322419,
+    11.195056
+   ],
+   "map": {
+    "file": "courses/at-seefeld.json",
+    "sha256": "6b01b26f3de6dab7349691638d016187c6f1d599f71ee9f883d47194f69713ad",
+    "bytes": 33307
+   },
+   "elevation": {
+    "file": "courses/at-seefeld.elevation",
+    "sha256": "d77e54d596c9321c5daf09d66e95869ed024dd76eb1f1e13aaf213e2e68a93b3",
+    "bytes": 74998
+   }
+  },
+  {
    "id": "at-seltenheim",
    "name": "Golfclub Klagenfurt-Seltenheim (Championship)",
    "country": "AT",
@@ -819,6 +952,25 @@
    }
   },
   {
+   "id": "at-suessenbrunn",
+   "name": "Golfclub Wien-Süßenbrunn",
+   "country": "AT",
+   "location": [
+    48.283968,
+    16.504054
+   ],
+   "map": {
+    "file": "courses/at-suessenbrunn.json",
+    "sha256": "881e773e8e0309ecf71ac658721cce38e0b95c27c6a285d4a10358eaa49c8e19",
+    "bytes": 57022
+   },
+   "elevation": {
+    "file": "courses/at-suessenbrunn.elevation",
+    "sha256": "bb4f82192aacc4364d5992bcfb4a209e64381d633bce7cb00dc349b47c84c071",
+    "bytes": 130283
+   }
+  },
+  {
    "id": "at-urslautal",
    "name": "Golfclub Urslautal",
    "country": "AT",
@@ -835,6 +987,25 @@
     "file": "courses/at-urslautal.elevation",
     "sha256": "d1827be6959eb056b3fcfc4e673907e6fc5b980665abcbe39a372e2443444ef8",
     "bytes": 142919
+   }
+  },
+  {
+   "id": "at-wels",
+   "name": "Golfclub Wels",
+   "country": "AT",
+   "location": [
+    48.135517,
+    14.101044
+   ],
+   "map": {
+    "file": "courses/at-wels.json",
+    "sha256": "a9f268ee84a690fb52eff9051142cb0737bd7db07844bd1dd434f765696d9bd1",
+    "bytes": 151761
+   },
+   "elevation": {
+    "file": "courses/at-wels.elevation",
+    "sha256": "967a8d39cdf0c2ff7c133dc5fc865c43b67ddc5395cd836fad2745665900adbb",
+    "bytes": 130180
    }
   },
   {
