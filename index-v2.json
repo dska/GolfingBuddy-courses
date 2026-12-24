@@ -2889,6 +2889,20 @@
     "sha256": "cefffdbe10de851c6080261dbe3a6a304f1f181efbca00eff651b47a492b328c",
     "bytes": 200853
    }
+  },
+  {
+   "id": "sk-skalica",
+   "name": "Golf Resort Skalica",
+   "country": "SK",
+   "location": [
+    48.825211,
+    17.210921
+   ],
+   "map": {
+    "file": "courses/sk-skalica.json",
+    "sha256": "fdf2080267e98c2ffe59a8f39485ee8c7c018fbd7d88cf2fabf2731e9179c263",
+    "bytes": 92059
+   }
   }
  ]
 }
