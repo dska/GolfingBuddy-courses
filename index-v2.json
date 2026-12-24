@@ -401,6 +401,25 @@
    }
   },
   {
+   "id": "at-attersee",
+   "name": "Golf Regau Attersee-Traunsee",
+   "country": "AT",
+   "location": [
+    47.956929,
+    13.696746
+   ],
+   "map": {
+    "file": "courses/at-attersee.json",
+    "sha256": "a31ecdd10b9c515fa7328ac079d3a825e784f6417516f28ed500772ad179aac5",
+    "bytes": 90085
+   },
+   "elevation": {
+    "file": "courses/at-attersee.elevation",
+    "sha256": "9976d4537aebe0b75a4058f05097f8467e4636634b8540787ac6e87fb9b54c45",
+    "bytes": 198511
+   }
+  },
+  {
    "id": "at-ausseerland",
    "name": "Golfclub Ausseerland",
    "country": "AT",
@@ -417,6 +436,25 @@
     "file": "courses/at-ausseerland.elevation",
     "sha256": "388139d429ace39747480bdf2a13281276cd2c3f4c85617c6a85ff83eb51c320",
     "bytes": 115900
+   }
+  },
+  {
+   "id": "at-bkk",
+   "name": "Golfarena Bad Kleinkirchheim",
+   "country": "AT",
+   "location": [
+    46.814037,
+    13.84422
+   ],
+   "map": {
+    "file": "courses/at-bkk.json",
+    "sha256": "04567dcb3259b5db5fb04d3acdebe8590157276d10f64e17cf50168a04b34b6a",
+    "bytes": 38646
+   },
+   "elevation": {
+    "file": "courses/at-bkk.elevation",
+    "sha256": "cdd9e8ebbc137978fcaf9277f6107a1935e9157ca3d9bf363f727c998328c456",
+    "bytes": 255032
    }
   },
   {
@@ -797,6 +835,25 @@
     "file": "courses/at-gutenhof-west.elevation",
     "sha256": "897c8f714d3570e07a3b2036e96bd1001d264ae2ba5859385ab1d09f5d6b0287",
     "bytes": 212880
+   }
+  },
+  {
+   "id": "at-igls",
+   "name": "Olympia Golf Igls",
+   "country": "AT",
+   "location": [
+    47.225129,
+    11.423995
+   ],
+   "map": {
+    "file": "courses/at-igls.json",
+    "sha256": "8dd8f50488ac64141ca1438ceb5599af6fffdbafa8899e2556b81486de33b88c",
+    "bytes": 26513
+   },
+   "elevation": {
+    "file": "courses/at-igls.elevation",
+    "sha256": "5cd30423c66069e75489b7669b44ca77fee1cb95818908581ce82f95f22a238c",
+    "bytes": 33287
    }
   },
   {
@@ -1367,6 +1424,25 @@
     "file": "courses/at-urslautal.elevation",
     "sha256": "d1827be6959eb056b3fcfc4e673907e6fc5b980665abcbe39a372e2443444ef8",
     "bytes": 142919
+   }
+  },
+  {
+   "id": "at-waldhof",
+   "name": "Golfclub Waldhof",
+   "country": "AT",
+   "location": [
+    47.805604,
+    13.298822
+   ],
+   "map": {
+    "file": "courses/at-waldhof.json",
+    "sha256": "3321d8c3cab03e919a1db1ae0cf9edf5bc26ab6fb42bf8f18f328852ef71566b",
+    "bytes": 13526
+   },
+   "elevation": {
+    "file": "courses/at-waldhof.elevation",
+    "sha256": "5c1efe00d2cf9289af93a4a5bccaaadd5bca054ca0fb017cf02314cd82e28428",
+    "bytes": 40566
    }
   },
   {
