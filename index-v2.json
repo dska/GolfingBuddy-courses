@@ -401,6 +401,25 @@
    }
   },
   {
+   "id": "at-ausseerland",
+   "name": "Golfclub Ausseerland",
+   "country": "AT",
+   "location": [
+    47.607937,
+    13.762897
+   ],
+   "map": {
+    "file": "courses/at-ausseerland.json",
+    "sha256": "b04324d1d1863bd506f6c5d708a451e10310df0a0aec3ea06c4e22f81ec0226d",
+    "bytes": 34587
+   },
+   "elevation": {
+    "file": "courses/at-ausseerland.elevation",
+    "sha256": "388139d429ace39747480bdf2a13281276cd2c3f4c85617c6a85ff83eb51c320",
+    "bytes": 115900
+   }
+  },
+  {
    "id": "at-bockfliess",
    "name": "GolfRange Bockfließ",
    "country": "AT",
