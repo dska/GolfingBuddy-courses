@@ -800,6 +800,25 @@
    }
   },
   {
+   "id": "at-guntramsdorf",
+   "name": "Golfclub Guntramsdorf",
+   "country": "AT",
+   "location": [
+    48.036246,
+    16.361252
+   ],
+   "map": {
+    "file": "courses/at-guntramsdorf.json",
+    "sha256": "6c41987fa51e1e3df703d0c88dc3a7eb37de711c77200ea2bc363d4b772ddf8d",
+    "bytes": 13567
+   },
+   "elevation": {
+    "file": "courses/at-guntramsdorf.elevation",
+    "sha256": "166b4f8d2b438051db61f3bdd0375c442e6810b60a93d07bb3793e158aeb1f47",
+    "bytes": 29652
+   }
+  },
+  {
    "id": "at-gutenhof-ost",
    "name": "Colony Club Gutenhof (Ost)",
    "country": "AT",
@@ -949,6 +968,25 @@
     "file": "courses/at-lans.elevation",
     "sha256": "ed3bc1131177aec93ebe8ead89389dc52a8f67e86dfc01717c9b4db5087a96ae",
     "bytes": 34359
+   }
+  },
+  {
+   "id": "at-lech",
+   "name": "Golfclub Lech",
+   "country": "AT",
+   "location": [
+    47.197947,
+    10.104545
+   ],
+   "map": {
+    "file": "courses/at-lech.json",
+    "sha256": "35660955d260365cfb3de0dde4d23b83ed4a354209664ef33334cb26d535b396",
+    "bytes": 29922
+   },
+   "elevation": {
+    "file": "courses/at-lech.elevation",
+    "sha256": "be0031cc3e4230127b80a7a24bcee4adc0997c059bb52e1e5963a0272e5b636e",
+    "bytes": 60710
    }
   },
   {
@@ -1215,6 +1253,25 @@
     "file": "courses/at-nassfeld.elevation",
     "sha256": "f87107ba41187460a8dfee09dc73e9db3a153134b2ea941713b730f8634105c1",
     "bytes": 123860
+   }
+  },
+  {
+   "id": "at-neulengbach",
+   "name": "Golfclub Neulengbach",
+   "country": "AT",
+   "location": [
+    48.224411,
+    15.871044
+   ],
+   "map": {
+    "file": "courses/at-neulengbach.json",
+    "sha256": "4c54031d2101692cd439a564be2dd6004a7889bdf33078e8303c708e5da410e5",
+    "bytes": 11625
+   },
+   "elevation": {
+    "file": "courses/at-neulengbach.elevation",
+    "sha256": "cd0033f383ee0a377eb5755e8a6310d49570cf97c45c68a23247908945763d88",
+    "bytes": 33155
    }
   },
   {
