@@ -753,6 +753,25 @@
    }
   },
   {
+   "id": "cz-dobrouc",
+   "name": "Golf Dobrouč",
+   "country": "CZ",
+   "location": [
+    50.002309,
+    16.508869
+   ],
+   "map": {
+    "file": "courses/cz-dobrouc.json",
+    "sha256": "e208a3a2df2ea0138942987be4232d8274a402d41d778a95a5aa01069e567041",
+    "bytes": 68639
+   },
+   "elevation": {
+    "file": "courses/cz-dobrouc.elevation",
+    "sha256": "2e8a84ea8e255f74147a292efd18972d6807dd6f34abc86cab86c1ff59484c7f",
+    "bytes": 109351
+   }
+  },
+  {
    "id": "cz-frantiskovy-lazne",
    "name": "Golf Resort Františkovy Lázně",
    "country": "CZ",
@@ -1095,6 +1114,25 @@
    }
   },
   {
+   "id": "cz-lisnice",
+   "name": "Golfový klub Líšnice",
+   "country": "CZ",
+   "location": [
+    49.896342,
+    14.327037
+   ],
+   "map": {
+    "file": "courses/cz-lisnice.json",
+    "sha256": "a8f9e3b3202fc6322f9920121046deee2547d2a181c53628eb9cf909c747c623",
+    "bytes": 25224
+   },
+   "elevation": {
+    "file": "courses/cz-lisnice.elevation",
+    "sha256": "e5258f062341eefc88a8fae346697933c827d4efe4c8114ef8a683a21847f141",
+    "bytes": 36923
+   }
+  },
+  {
    "id": "cz-luby",
    "name": "Golf Areál Luby",
    "country": "CZ",
@@ -1330,6 +1368,25 @@
     "file": "courses/cz-pisek-kestrany.elevation",
     "sha256": "04bfab24b4efae3b73029bfac2e1ce5e987da1622da8cc396ae81e06fbc8aaab",
     "bytes": 225616
+   }
+  },
+  {
+   "id": "cz-podboranky",
+   "name": "GolfPark Podbořánky",
+   "country": "CZ",
+   "location": [
+    50.049875,
+    13.441853
+   ],
+   "map": {
+    "file": "courses/cz-podboranky.json",
+    "sha256": "cfe3168cc7461e9fffde3edce674388669cf8c761b9b248c5a6e9eb44425304c",
+    "bytes": 28715
+   },
+   "elevation": {
+    "file": "courses/cz-podboranky.elevation",
+    "sha256": "2d040d0cc6ed7c7b0a95f38a2d49c97a56b1a75401a231ba9f3aa79c5ee6b6e9",
+    "bytes": 76596
    }
   },
   {
