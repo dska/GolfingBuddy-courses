@@ -382,6 +382,25 @@
    }
   },
   {
+   "id": "at-andritz",
+   "name": "Golfclub Graz-Andritz",
+   "country": "AT",
+   "location": [
+    47.110791,
+    15.407924
+   ],
+   "map": {
+    "file": "courses/at-andritz.json",
+    "sha256": "ae66851343bcf3ac86b24aa451f99002ef9bd8575cc1b7fe0c06ae5abeb57efd",
+    "bytes": 19742
+   },
+   "elevation": {
+    "file": "courses/at-andritz.elevation",
+    "sha256": "222c949bf9f7cc1eb2471f7134eac18ae5d3d184c5fb9973e827b9ad9f5d369c",
+    "bytes": 23598
+   }
+  },
+  {
    "id": "at-bockfliess",
    "name": "GolfRange Bockfließ",
    "country": "AT",
@@ -401,6 +420,25 @@
    }
   },
   {
+   "id": "at-breitenfurt",
+   "name": "Golfclub Breitenfurt",
+   "country": "AT",
+   "location": [
+    48.132111,
+    16.176509
+   ],
+   "map": {
+    "file": "courses/at-breitenfurt.json",
+    "sha256": "fe23065f7aff5eac204749bf985fa2e71d4dac1461a40b3fe543c7e057effb1f",
+    "bytes": 40790
+   },
+   "elevation": {
+    "file": "courses/at-breitenfurt.elevation",
+    "sha256": "aa2c48e1b4050ee16175978eabb559f6d51ca47073c4345b53adb4fed3e6fcf9",
+    "bytes": 59911
+   }
+  },
+  {
    "id": "at-brunn",
    "name": "Golf & Country Club Brunn",
    "country": "AT",
@@ -417,6 +455,25 @@
     "file": "courses/at-brunn.elevation",
     "sha256": "eebc89ab9640544643d9da852edbab793fa7b157304715575703f5462af305ad",
     "bytes": 78399
+   }
+  },
+  {
+   "id": "at-citygolf",
+   "name": "Citygolf Vienna",
+   "country": "AT",
+   "location": [
+    48.286223,
+    16.496045
+   ],
+   "map": {
+    "file": "courses/at-citygolf.json",
+    "sha256": "096fd2b5e89224d8035843d71f33bdf753d126d3c24e3fa154afba1076e859af",
+    "bytes": 13378
+   },
+   "elevation": {
+    "file": "courses/at-citygolf.elevation",
+    "sha256": "ec044c9ee3dca0ea39f2766aafd7823d5aca548549f0c4b3e9d98fa8d6793f26",
+    "bytes": 32181
    }
   },
   {
@@ -629,6 +686,44 @@
    }
   },
   {
+   "id": "at-klessheim",
+   "name": "Golf & Country Club Salzburg-Klessheim",
+   "country": "AT",
+   "location": [
+    47.822946,
+    12.995472
+   ],
+   "map": {
+    "file": "courses/at-klessheim.json",
+    "sha256": "6db4e3eb7c28f75310d56f83f4610440f2ac0aa235e6307cdb225b9015c1700a",
+    "bytes": 38986
+   },
+   "elevation": {
+    "file": "courses/at-klessheim.elevation",
+    "sha256": "7a1ecc56b2cddce9bb1468c40f94c9483868474bc69d41cc00927f1c22833a5b",
+    "bytes": 57367
+   }
+  },
+  {
+   "id": "at-klockerhof",
+   "name": "Modern Golf Klockerhof",
+   "country": "AT",
+   "location": [
+    47.053832,
+    15.524885
+   ],
+   "map": {
+    "file": "courses/at-klockerhof.json",
+    "sha256": "05fd260e3d094020ea0a285af30895d2144bac5efc262a3e72f2dfd707e897d7",
+    "bytes": 17712
+   },
+   "elevation": {
+    "file": "courses/at-klockerhof.elevation",
+    "sha256": "e50f352709b9007348674483a509dad6e4e8f3300cd92330df8665fcf2aae9e8",
+    "bytes": 33493
+   }
+  },
+  {
    "id": "at-kremstal",
    "name": "Golf Resort Kremstal",
    "country": "AT",
@@ -743,6 +838,25 @@
    }
   },
   {
+   "id": "at-marcopolo",
+   "name": "Golfclub Marco Polo",
+   "country": "AT",
+   "location": [
+    48.281508,
+    16.430362
+   ],
+   "map": {
+    "file": "courses/at-marcopolo.json",
+    "sha256": "466884a587bdd8ec2f628352d45617c2daf5dd59ed42c0875d7f7207aa585465",
+    "bytes": 20897
+   },
+   "elevation": {
+    "file": "courses/at-marcopolo.elevation",
+    "sha256": "cb21df4293caabd276ab074b7b35d9792ff46662aa7f5a1433b1ff3b4188eb0c",
+    "bytes": 20974
+   }
+  },
+  {
    "id": "at-maria-taferl",
    "name": "Golfclub Maria Taferl Wachau",
    "country": "AT",
@@ -819,6 +933,44 @@
    }
   },
   {
+   "id": "at-moosburg18",
+   "name": "Golfanlage Moosburg-Pörtschach – 18 jamek",
+   "country": "AT",
+   "location": [
+    46.666692,
+    14.155297
+   ],
+   "map": {
+    "file": "courses/at-moosburg18.json",
+    "sha256": "eaab787b208dc3d75bd67d03b00387a363fa8069a00bbe57389eaaf0a5eec1da",
+    "bytes": 55406
+   },
+   "elevation": {
+    "file": "courses/at-moosburg18.elevation",
+    "sha256": "7a2ea4ecd0984ca4170c05f23b57b4e65fcb2d2b3189a568f77af3159a174d57",
+    "bytes": 143871
+   }
+  },
+  {
+   "id": "at-moosburg9",
+   "name": "Golfanlage Moosburg-Pörtschach – Akademiekurs",
+   "country": "AT",
+   "location": [
+    46.665804,
+    14.163356
+   ],
+   "map": {
+    "file": "courses/at-moosburg9.json",
+    "sha256": "b0a2f4ce202af245d01c40b8362b687c81993043603feced46ce51ae4ad5e6d3",
+    "bytes": 21028
+   },
+   "elevation": {
+    "file": "courses/at-moosburg9.elevation",
+    "sha256": "3710a6ba22656fd8dc23974397ca14245258bdb35d04ab490581ee09c6cd08ee",
+    "bytes": 55114
+   }
+  },
+  {
    "id": "at-poelten",
    "name": "Golfclub St. Pölten (Park Kurs)",
    "country": "AT",
@@ -835,6 +987,25 @@
     "file": "courses/at-poelten.elevation",
     "sha256": "30f1c32b57ff629d57646fc4f40e894a3d515c6fcd82cc86bb1c5f55ea91f87b",
     "bytes": 123479
+   }
+  },
+  {
+   "id": "at-rif",
+   "name": "Golfclub Salzburg-Rif",
+   "country": "AT",
+   "location": [
+    47.718222,
+    13.062959
+   ],
+   "map": {
+    "file": "courses/at-rif.json",
+    "sha256": "d7dbe28268fbe8a4a01fd24c6476caac7d8d792c0803592ae3e8e18dca47eefe",
+    "bytes": 24139
+   },
+   "elevation": {
+    "file": "courses/at-rif.elevation",
+    "sha256": "222685e9ebe211b0c2fcc5f63e131b13f2f51be637d6b3510ae3bd4104cbd508",
+    "bytes": 17683
    }
   },
   {
@@ -1044,6 +1215,25 @@
     "file": "courses/at-wien.elevation",
     "sha256": "ab6d1bd8de060c4dc1c8b6853d4379a9f1fc000877f7296e11a9845e3914f756",
     "bytes": 163543
+   }
+  },
+  {
+   "id": "at-wienerberg",
+   "name": "City & Country Golf Club am Wienerberg",
+   "country": "AT",
+   "location": [
+    48.163717,
+    16.342733
+   ],
+   "map": {
+    "file": "courses/at-wienerberg.json",
+    "sha256": "ea2ef90fe4e451d6dc7e7aff64ec1ead2c15ed6784391650ca3831d51edb46a0",
+    "bytes": 77850
+   },
+   "elevation": {
+    "file": "courses/at-wienerberg.elevation",
+    "sha256": "902ed8e5965a4763146132e139d6c0885089167e73f37e9a1631eae5b9b6e298",
+    "bytes": 57939
    }
   },
   {
