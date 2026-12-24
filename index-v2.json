@@ -496,6 +496,25 @@
    }
   },
   {
+   "id": "at-gutenhof-west",
+   "name": "Colony Club Gutenhof (West)",
+   "country": "AT",
+   "location": [
+    48.059148,
+    16.436097
+   ],
+   "map": {
+    "file": "courses/at-gutenhof-west.json",
+    "sha256": "575b29d446fd2829331e384f8a3b2563bf7caa4617f9ed17317681b897085f5c",
+    "bytes": 70223
+   },
+   "elevation": {
+    "file": "courses/at-gutenhof-west.elevation",
+    "sha256": "897c8f714d3570e07a3b2036e96bd1001d264ae2ba5859385ab1d09f5d6b0287",
+    "bytes": 212880
+   }
+  },
+  {
    "id": "at-kremstal",
    "name": "Golf Resort Kremstal",
    "country": "AT",
@@ -664,6 +683,25 @@
     "file": "courses/at-poelten.elevation",
     "sha256": "30f1c32b57ff629d57646fc4f40e894a3d515c6fcd82cc86bb1c5f55ea91f87b",
     "bytes": 123479
+   }
+  },
+  {
+   "id": "at-rinn",
+   "name": "Golfclub Innsbruck-Igls (Rinn)",
+   "country": "AT",
+   "location": [
+    47.245862,
+    11.491234
+   ],
+   "map": {
+    "file": "courses/at-rinn.json",
+    "sha256": "be5664e327796705e07880b134c9b6329c9d03aa1b633ffdeb2f28db681325cf",
+    "bytes": 74044
+   },
+   "elevation": {
+    "file": "courses/at-rinn.elevation",
+    "sha256": "a41127b5e5d76c652714b61b310b37f930b7ed4333a8cc4854cc860a744f8495",
+    "bytes": 109376
    }
   },
   {
