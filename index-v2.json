@@ -363,6 +363,25 @@
    }
   },
   {
+   "id": "at-brunn",
+   "name": "Golf & Country Club Brunn",
+   "country": "AT",
+   "location": [
+    48.104387,
+    16.304108
+   ],
+   "map": {
+    "file": "courses/at-brunn.json",
+    "sha256": "cb1b658e63af4e0ee3bc5660c32f3ed06db30ddff9ee4decfcc17e1610f0b511",
+    "bytes": 56392
+   },
+   "elevation": {
+    "file": "courses/at-brunn.elevation",
+    "sha256": "eebc89ab9640544643d9da852edbab793fa7b157304715575703f5462af305ad",
+    "bytes": 78399
+   }
+  },
+  {
    "id": "at-dellach",
    "name": "Kärntner Golfclub Dellach",
    "country": "AT",
@@ -474,6 +493,44 @@
     "file": "courses/at-foehrenwald.elevation",
     "sha256": "956e4ddf307a728805340be6c06ff982fbd6355204a9d31ae3cb955065e74fd9",
     "bytes": 111999
+   }
+  },
+  {
+   "id": "at-graz-steinfeld",
+   "name": "Grazer Golfclub Thalersee (Steinfeld)",
+   "country": "AT",
+   "location": [
+    47.055973,
+    15.362016
+   ],
+   "map": {
+    "file": "courses/at-graz-steinfeld.json",
+    "sha256": "54a4818c600ddcf2b1f6c25515aac5d1a16adc15b5c2bba4f3637518cb23bb44",
+    "bytes": 16591
+   },
+   "elevation": {
+    "file": "courses/at-graz-steinfeld.elevation",
+    "sha256": "fad7cb2f767e6fc269d6a28c1e6ee1bbd8e0eaaf575a40e1f6dc6b0df4ba55dd",
+    "bytes": 69020
+   }
+  },
+  {
+   "id": "at-graz-windhof",
+   "name": "Grazer Golfclub Thalersee (Windhof)",
+   "country": "AT",
+   "location": [
+    47.064394,
+    15.360302
+   ],
+   "map": {
+    "file": "courses/at-graz-windhof.json",
+    "sha256": "c46283c2b0aac4842b1d27f56cbbcc404f0fbbb20f8e7cb9c9188f44db412908",
+    "bytes": 41975
+   },
+   "elevation": {
+    "file": "courses/at-graz-windhof.elevation",
+    "sha256": "5f176ea3acd93ccfb6b069c2ff6155dee82ed303a0390bea224943a9d152a4d0",
+    "bytes": 214215
    }
   },
   {
@@ -797,6 +854,25 @@
     "file": "courses/at-westendorf.elevation",
     "sha256": "d0f8428c0b7562897ba08fb02670c47262f0468d86288a38354edd2cf4e4a097",
     "bytes": 159599
+   }
+  },
+  {
+   "id": "at-wien",
+   "name": "Golf Club Wien (Freudenau)",
+   "country": "AT",
+   "location": [
+    48.186074,
+    16.44976
+   ],
+   "map": {
+    "file": "courses/at-wien.json",
+    "sha256": "7419b1f760a84dae1898d13c8a0242524bc01bf4b0c8669390824b9a957cb1b3",
+    "bytes": 74644
+   },
+   "elevation": {
+    "file": "courses/at-wien.elevation",
+    "sha256": "ab6d1bd8de060c4dc1c8b6853d4379a9f1fc000877f7296e11a9845e3914f756",
+    "bytes": 163543
    }
   },
   {
