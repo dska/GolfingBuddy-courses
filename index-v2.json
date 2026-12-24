@@ -1066,6 +1066,25 @@
    }
   },
   {
+   "id": "at-loipersdorf",
+   "name": "Thermengolf Loipersdorf",
+   "country": "AT",
+   "location": [
+    47.006027,
+    16.139899
+   ],
+   "map": {
+    "file": "courses/at-loipersdorf.json",
+    "sha256": "a8d91bdce8a9efadb10cd8e2003e35d2a8cbe7f31a31b447e02d935047062484",
+    "bytes": 83886
+   },
+   "elevation": {
+    "file": "courses/at-loipersdorf.elevation",
+    "sha256": "ee50366ba8a9ccae77e7aa96e846b951ed5c9f7322716a67ca0a4764065bf90f",
+    "bytes": 282755
+   }
+  },
+  {
    "id": "at-marcopolo",
    "name": "Golfclub Marco Polo",
    "country": "AT",
@@ -1234,6 +1253,25 @@
     "file": "courses/at-murau.elevation",
     "sha256": "3d0f94b1c9b6f9ae41e143e7fcb45795d32a21fa789afffe9119fc2f387075d7",
     "bytes": 88960
+   }
+  },
+  {
+   "id": "at-murhof",
+   "name": "Golfclub Murhof",
+   "country": "AT",
+   "location": [
+    47.231277,
+    15.32918
+   ],
+   "map": {
+    "file": "courses/at-murhof.json",
+    "sha256": "ddd561c25d537ceff258037e2942600b0c4db400ce09d8c6eb5d5635729b3f90",
+    "bytes": 40952
+   },
+   "elevation": {
+    "file": "courses/at-murhof.elevation",
+    "sha256": "3e3bbcafffe4b14ce6408bddfb37c9795ac308fd1ef7cadd02c2c46fc91c31dd",
+    "bytes": 112575
    }
   },
   {
