@@ -724,6 +724,25 @@
    }
   },
   {
+   "id": "at-fontana",
+   "name": "Golfclub Fontana",
+   "country": "AT",
+   "location": [
+    47.978663,
+    16.307896
+   ],
+   "map": {
+    "file": "courses/at-fontana.json",
+    "sha256": "8d386a0ede998b1441eb554592da18b45591615571176f6d4fb235b111aaa83c",
+    "bytes": 136954
+   },
+   "elevation": {
+    "file": "courses/at-fontana.elevation",
+    "sha256": "07e394ec0529a8225364276f1e15913b52cd76f6db88e4f84befd43a5fec2225",
+    "bytes": 139886
+   }
+  },
+  {
    "id": "at-frauenthal",
    "name": "Golfclub Schloß Frauenthal",
    "country": "AT",
@@ -854,6 +873,25 @@
     "file": "courses/at-gutenhof-west.elevation",
     "sha256": "897c8f714d3570e07a3b2036e96bd1001d264ae2ba5859385ab1d09f5d6b0287",
     "bytes": 212880
+   }
+  },
+  {
+   "id": "at-hohetauern",
+   "name": "Golfclub Nationalpark Hohe Tauern",
+   "country": "AT",
+   "location": [
+    47.281971,
+    12.505717
+   ],
+   "map": {
+    "file": "courses/at-hohetauern.json",
+    "sha256": "c852df98c1a3e46ab115db983cc5ecf1b946cd9085ad7a50039481930eb9af61",
+    "bytes": 34220
+   },
+   "elevation": {
+    "file": "courses/at-hohetauern.elevation",
+    "sha256": "2302a57371154951c7b62836622751a3bd2db4779d0658e81d100f3812dded49",
+    "bytes": 144578
    }
   },
   {
@@ -1386,6 +1424,25 @@
     "file": "courses/at-roemergolf.elevation",
     "sha256": "1d05cf56cca0f366caa39c656d502a3d3fd0d4c21e3f3e300e606b327fddcaf2",
     "bytes": 139375
+   }
+  },
+  {
+   "id": "at-schaerding",
+   "name": "Celtic Golf Course Schärding",
+   "country": "AT",
+   "location": [
+    48.380886,
+    13.520469
+   ],
+   "map": {
+    "file": "courses/at-schaerding.json",
+    "sha256": "d6532fbc68b6b1539fa9344548d9aa23f46eaff0043b6992dee58e751ea28da2",
+    "bytes": 39709
+   },
+   "elevation": {
+    "file": "courses/at-schaerding.elevation",
+    "sha256": "759cbc5e32881bc5ccfd2eee856b6c1c595d55f8b7a9f09b82811510409a58be",
+    "bytes": 163693
    }
   },
   {
