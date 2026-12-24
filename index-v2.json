@@ -268,6 +268,25 @@
    }
   },
   {
+   "id": "at-achensee",
+   "name": "Golf- und Landclub Achensee",
+   "country": "AT",
+   "location": [
+    47.436096,
+    11.685129
+   ],
+   "map": {
+    "file": "courses/at-achensee.json",
+    "sha256": "68f83d9c510e62261bf02f22ce3c2c4c74d882feefc5b79ff2c3c179374143bf",
+    "bytes": 90123
+   },
+   "elevation": {
+    "file": "courses/at-achensee.elevation",
+    "sha256": "67b992f298582d471e048e8e59db0e5fe869f963152840d9b6158a1141d4eeda",
+    "bytes": 135454
+   }
+  },
+  {
    "id": "at-adamstal",
    "name": "Golfclub Adamstal – Championship",
    "country": "AT",
@@ -287,6 +306,63 @@
    }
   },
   {
+   "id": "at-mondsee",
+   "name": "Golfclub am Mondsee",
+   "country": "AT",
+   "location": [
+    47.831772,
+    13.35914
+   ],
+   "map": {
+    "file": "courses/at-mondsee.json",
+    "sha256": "52ea50c3764cef7207511e992f5dd7d2072a0bc15185260dd8f596e77b28e3bf",
+    "bytes": 93911
+   },
+   "elevation": {
+    "file": "courses/at-mondsee.elevation",
+    "sha256": "26ec09c1dbd8ca0fad4185d3faae58ebfec9df925a59041ea0e3224b5e838ea0",
+    "bytes": 125206
+   }
+  },
+  {
+   "id": "at-seltenheim",
+   "name": "Golfclub Klagenfurt-Seltenheim (Championship)",
+   "country": "AT",
+   "location": [
+    46.653791,
+    14.256194
+   ],
+   "map": {
+    "file": "courses/at-seltenheim.json",
+    "sha256": "769e04ee3be7df80c36a019cb2484dfe842fd3c6caa93f13a51abc536b8bc18f",
+    "bytes": 68325
+   },
+   "elevation": {
+    "file": "courses/at-seltenheim.elevation",
+    "sha256": "ec1cdaec52eeb430cace1435596f8483051bbcc36b867033bb7784fed3f2751a",
+    "bytes": 121170
+   }
+  },
+  {
+   "id": "at-spillern",
+   "name": "Golfclub Spillern",
+   "country": "AT",
+   "location": [
+    48.396401,
+    16.253239
+   ],
+   "map": {
+    "file": "courses/at-spillern.json",
+    "sha256": "152e7181e12bbb8781ab2188d073fd313d962be67c5f206991c4ff11abd7ed62",
+    "bytes": 94577
+   },
+   "elevation": {
+    "file": "courses/at-spillern.elevation",
+    "sha256": "62ad38062bf61efe17c0e656d1503def976ec34363b294333198fd7cfbbeefa8",
+    "bytes": 131392
+   }
+  },
+  {
    "id": "at-urslautal",
    "name": "Golfclub Urslautal",
    "country": "AT",
@@ -303,6 +379,25 @@
     "file": "courses/at-urslautal.elevation",
     "sha256": "d1827be6959eb056b3fcfc4e673907e6fc5b980665abcbe39a372e2443444ef8",
     "bytes": 142919
+   }
+  },
+  {
+   "id": "at-westendorf",
+   "name": "Golfclub Kitzbüheler Alpen Westendorf",
+   "country": "AT",
+   "location": [
+    47.426484,
+    12.192974
+   ],
+   "map": {
+    "file": "courses/at-westendorf.json",
+    "sha256": "c25f70a21fed401be61f9c1d6d89a6ae83eea6208278abcadcea36808cf2a69d",
+    "bytes": 85134
+   },
+   "elevation": {
+    "file": "courses/at-westendorf.elevation",
+    "sha256": "d0f8428c0b7562897ba08fb02670c47262f0468d86288a38354edd2cf4e4a097",
+    "bytes": 159599
    }
   },
   {
