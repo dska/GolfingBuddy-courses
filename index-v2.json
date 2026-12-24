@@ -325,6 +325,25 @@
    }
   },
   {
+   "id": "at-amstetten",
+   "name": "Golfclub Amstetten-Ferschnitz",
+   "country": "AT",
+   "location": [
+    48.085237,
+    14.974315
+   ],
+   "map": {
+    "file": "courses/at-amstetten.json",
+    "sha256": "164b414c1847d7ea33e10fe10b4d7516531a2f484af1ebbd79982cf3fc79ed73",
+    "bytes": 81575
+   },
+   "elevation": {
+    "file": "courses/at-amstetten.elevation",
+    "sha256": "666eb0024b55bf32c9ea16012171dbcb051dcb5ddf56a1858e9a8951552f0856",
+    "bytes": 161136
+   }
+  },
+  {
    "id": "at-bockfliess",
    "name": "GolfRange Bockfließ",
    "country": "AT",
@@ -420,6 +439,63 @@
    }
   },
   {
+   "id": "at-eugendorf",
+   "name": "Golfclub Salzburg-Eugendorf",
+   "country": "AT",
+   "location": [
+    47.868085,
+    13.155315
+   ],
+   "map": {
+    "file": "courses/at-eugendorf.json",
+    "sha256": "7486e538c6a2aea57552c4d5b6d1ffdfab4cca4e09fb461a353d41bd80b876de",
+    "bytes": 57983
+   },
+   "elevation": {
+    "file": "courses/at-eugendorf.elevation",
+    "sha256": "7a61fa647e8c86dbe3e1e8da97fc8a8646a63c332c746e8fc94b41d3583d0703",
+    "bytes": 259654
+   }
+  },
+  {
+   "id": "at-foehrenwald",
+   "name": "Golfclub Föhrenwald",
+   "country": "AT",
+   "location": [
+    47.769067,
+    16.229697
+   ],
+   "map": {
+    "file": "courses/at-foehrenwald.json",
+    "sha256": "1e64ea787c91cade79222b9372bfb8582818db9ddb20236e024785e26a8d689f",
+    "bytes": 97867
+   },
+   "elevation": {
+    "file": "courses/at-foehrenwald.elevation",
+    "sha256": "956e4ddf307a728805340be6c06ff982fbd6355204a9d31ae3cb955065e74fd9",
+    "bytes": 111999
+   }
+  },
+  {
+   "id": "at-gutenhof-ost",
+   "name": "Colony Club Gutenhof (Ost)",
+   "country": "AT",
+   "location": [
+    48.05631,
+    16.446066
+   ],
+   "map": {
+    "file": "courses/at-gutenhof-ost.json",
+    "sha256": "411bf81003269d3e1e2b7dec8411d016513d031eb107b5c8776c7b0875d04673",
+    "bytes": 70749
+   },
+   "elevation": {
+    "file": "courses/at-gutenhof-ost.elevation",
+    "sha256": "87be720c983e480f69d6999a4a5414a2e74ce91692915175677ee152d3dc5137",
+    "bytes": 202196
+   }
+  },
+  {
    "id": "at-kremstal",
    "name": "Golf Resort Kremstal",
    "country": "AT",
@@ -496,6 +572,25 @@
    }
   },
   {
+   "id": "at-linsberg",
+   "name": "Golfclub Linsberg",
+   "country": "AT",
+   "location": [
+    47.744024,
+    16.209565
+   ],
+   "map": {
+    "file": "courses/at-linsberg.json",
+    "sha256": "e2696e63098739530f2a1dc961f6e0dc6d008de4f691d22ffecaffb0a04b41e2",
+    "bytes": 62611
+   },
+   "elevation": {
+    "file": "courses/at-linsberg.elevation",
+    "sha256": "b5655a711039b9262e8a3f912dff39e5db97384df5ce8031a0dbb1414d1576ca",
+    "bytes": 130004
+   }
+  },
+  {
    "id": "at-maria-taferl",
    "name": "Golfclub Maria Taferl Wachau",
    "country": "AT",
@@ -569,6 +664,25 @@
     "file": "courses/at-poelten.elevation",
     "sha256": "30f1c32b57ff629d57646fc4f40e894a3d515c6fcd82cc86bb1c5f55ea91f87b",
     "bytes": 123479
+   }
+  },
+  {
+   "id": "at-roemergolf",
+   "name": "Römergolf (Panorama Kurs)",
+   "country": "AT",
+   "location": [
+    47.865496,
+    13.197194
+   ],
+   "map": {
+    "file": "courses/at-roemergolf.json",
+    "sha256": "2414f6ad748081c379d3d309702ebbc9adc5f1a6b623326a07da7b4bac478ce5",
+    "bytes": 45384
+   },
+   "elevation": {
+    "file": "courses/at-roemergolf.elevation",
+    "sha256": "1d05cf56cca0f366caa39c656d502a3d3fd0d4c21e3f3e300e606b327fddcaf2",
+    "bytes": 139375
    }
   },
   {
