@@ -1446,6 +1446,25 @@
    }
   },
   {
+   "id": "at-pichling",
+   "name": "Golfclub Stärk Linz Pichling",
+   "country": "AT",
+   "location": [
+    48.258456,
+    14.372404
+   ],
+   "map": {
+    "file": "courses/at-pichling.json",
+    "sha256": "9ec0346873e6a97b92bbdbddee8e096c0102b32e7e8fb3ef1da33cc43c3e3830",
+    "bytes": 27207
+   },
+   "elevation": {
+    "file": "courses/at-pichling.elevation",
+    "sha256": "74a8883dadb665a0af0381b09841276df35ded8c9880cb21a81553f084aea81c",
+    "bytes": 34053
+   }
+  },
+  {
    "id": "at-poelten",
    "name": "Golfclub St. Pölten (Park Kurs)",
    "country": "AT",
