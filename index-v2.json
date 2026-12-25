@@ -990,6 +990,25 @@
    }
   },
   {
+   "id": "at-kloech",
+   "name": "Traminer Golf Klöch",
+   "country": "AT",
+   "location": [
+    46.749876,
+    15.968239
+   ],
+   "map": {
+    "file": "courses/at-kloech.json",
+    "sha256": "0379b608753e133b9632cc7615d5450ea6993762061bdd3764185740630956dc",
+    "bytes": 31460
+   },
+   "elevation": {
+    "file": "courses/at-kloech.elevation",
+    "sha256": "057c852f13e300239bb6955905deddf34620adefb26eb019311e774fe2786cdb",
+    "bytes": 126508
+   }
+  },
+  {
    "id": "at-klopein",
    "name": "Golfpark Klopeinersee-Südkärnten",
    "country": "AT",
@@ -1538,6 +1557,25 @@
     "file": "courses/at-schaerding.elevation",
     "sha256": "759cbc5e32881bc5ccfd2eee856b6c1c595d55f8b7a9f09b82811510409a58be",
     "bytes": 163693
+   }
+  },
+  {
+   "id": "at-schoenborn",
+   "name": "Golfclub Schloss Schönborn",
+   "country": "AT",
+   "location": [
+    48.472548,
+    16.14206
+   ],
+   "map": {
+    "file": "courses/at-schoenborn.json",
+    "sha256": "c311841a15bed6679314fd1da9056ff3c1577bc4c1c8c2b6bfc89c1a9038f3ef",
+    "bytes": 73149
+   },
+   "elevation": {
+    "file": "courses/at-schoenborn.elevation",
+    "sha256": "036ed4b11be08083412a6aab29407e46bbf26e4aa821b1096ae1885306272b58",
+    "bytes": 229959
    }
   },
   {
