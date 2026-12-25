@@ -1408,6 +1408,25 @@
    }
   },
   {
+   "id": "at-ottenstein",
+   "name": "Diamond Club Ottenstein",
+   "country": "AT",
+   "location": [
+    48.539515,
+    15.357845
+   ],
+   "map": {
+    "file": "courses/at-ottenstein.json",
+    "sha256": "0dc8a2e34b1c2104cd93c10051a47da035b8dca4187bf960918068895e190a96",
+    "bytes": 47109
+   },
+   "elevation": {
+    "file": "courses/at-ottenstein.elevation",
+    "sha256": "d28fbe1b81f865727bee229d8390740d79449afac840feb487c8105bdc95d1d8",
+    "bytes": 152319
+   }
+  },
+  {
    "id": "at-poelten",
    "name": "Golfclub St. Pölten (Park Kurs)",
    "country": "AT",
