@@ -705,6 +705,25 @@
    }
   },
   {
+   "id": "at-florian",
+   "name": "Golfclub Linz St. Florian",
+   "country": "AT",
+   "location": [
+    48.194771,
+    14.418597
+   ],
+   "map": {
+    "file": "courses/at-florian.json",
+    "sha256": "6742dbb93a8cca7ab6ef3bf91e6aca953a21d8ed5b26581aead82de633a148cb",
+    "bytes": 51231
+   },
+   "elevation": {
+    "file": "courses/at-florian.elevation",
+    "sha256": "c3dde15d03cad05f777feae95f6414b7fcddad71b4a09ae39f218ab76ca7e206",
+    "bytes": 126246
+   }
+  },
+  {
    "id": "at-foehrenwald",
    "name": "Golfclub Föhrenwald",
    "country": "AT",
@@ -1370,6 +1389,25 @@
    }
   },
   {
+   "id": "at-poysdorf",
+   "name": "Golfclub Veltlinerland Poysdorf",
+   "country": "AT",
+   "location": [
+    48.682718,
+    16.622889
+   ],
+   "map": {
+    "file": "courses/at-poysdorf.json",
+    "sha256": "8d763cde03c494d839b48441a4879abc5a5d931243a13440ffd3cb0e523be517",
+    "bytes": 40750
+   },
+   "elevation": {
+    "file": "courses/at-poysdorf.elevation",
+    "sha256": "d1dcf7d014a49aa788436a1e8786ac405225e3a06426d8523c2b43ddf075e104",
+    "bytes": 218335
+   }
+  },
+  {
    "id": "at-rif",
    "name": "Golfclub Salzburg-Rif",
    "country": "AT",
@@ -1557,6 +1595,25 @@
     "file": "courses/at-suessenbrunn.elevation",
     "sha256": "bb4f82192aacc4364d5992bcfb4a209e64381d633bce7cb00dc349b47c84c071",
     "bytes": 130283
+   }
+  },
+  {
+   "id": "at-tassilo",
+   "name": "Golfclub Herzog Tassilo",
+   "country": "AT",
+   "location": [
+    48.035418,
+    14.189587
+   ],
+   "map": {
+    "file": "courses/at-tassilo.json",
+    "sha256": "e9bcc2053db95d967d564f296dd192337ba4c6eb3b2350e1b137bfe763b0e5a9",
+    "bytes": 50227
+   },
+   "elevation": {
+    "file": "courses/at-tassilo.elevation",
+    "sha256": "a7cb9c34a950fd403e52e23ffd8b5cb95d757c23adbdadc7af4da3b185181909",
+    "bytes": 199426
    }
   },
   {
