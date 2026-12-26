@@ -401,6 +401,25 @@
    }
   },
   {
+   "id": "at-ansfelden",
+   "name": "Golfclub Stärk Ansfelden",
+   "country": "AT",
+   "location": [
+    48.189819,
+    14.299392
+   ],
+   "map": {
+    "file": "courses/at-ansfelden.json",
+    "sha256": "cc0b6cff3c463d079f8addd0c5729972dd295ae60f711eee1422376113b0fed1",
+    "bytes": 38974
+   },
+   "elevation": {
+    "file": "courses/at-ansfelden.elevation",
+    "sha256": "75825f9ab142cd6cd700aaaec29a7d1618ec96afaf9735ef4c37a28e95b8bbe4",
+    "bytes": 114903
+   }
+  },
+  {
    "id": "at-attersee",
    "name": "Golf Regau Attersee-Traunsee",
    "country": "AT",
@@ -607,6 +626,25 @@
     "file": "courses/at-dolomitengolf.elevation",
     "sha256": "0ef4cc03f582259629f61c8f1b6760072f794951853d5746bfa80c05e89d3a38",
     "bytes": 267551
+   }
+  },
+  {
+   "id": "at-donau",
+   "name": "Golfclub Donau – Championship",
+   "country": "AT",
+   "location": [
+    48.334943,
+    14.074977
+   ],
+   "map": {
+    "file": "courses/at-donau.json",
+    "sha256": "a7c7fdd989c6984977ff23cb14d4ca12ca9aa6addeb08db0daebf56b36cce681",
+    "bytes": 49205
+   },
+   "elevation": {
+    "file": "courses/at-donau.elevation",
+    "sha256": "1991f48e2d290127c08af749d4585ff1bef52262ed5de4a7ad56990ebbf9fecd",
+    "bytes": 224162
    }
   },
   {
@@ -1310,6 +1348,25 @@
     "file": "courses/at-mondsee.elevation",
     "sha256": "26ec09c1dbd8ca0fad4185d3faae58ebfec9df925a59041ea0e3224b5e838ea0",
     "bytes": 125206
+   }
+  },
+  {
+   "id": "at-montfort",
+   "name": "Golfclub Montfort Rankweil",
+   "country": "AT",
+   "location": [
+    47.287383,
+    9.613483
+   ],
+   "map": {
+    "file": "courses/at-montfort.json",
+    "sha256": "31dfa1638bac3d3f46f4711878b233419d1d411f44c855b2590db0282b007bb2",
+    "bytes": 65159
+   },
+   "elevation": {
+    "file": "courses/at-montfort.elevation",
+    "sha256": "aeeb7d45d3f8c14400c0f4e6ff454e1eeb833b269fae7dc2d8b5b740d82f84f4",
+    "bytes": 171293
    }
   },
   {
