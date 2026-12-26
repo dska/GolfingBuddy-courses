@@ -902,10 +902,15 @@
     47.055973,
     15.362016
    ],
+   "venue": {
+    "id": "at-graz-thalersee",
+    "name": "Grazer Golfclub Thalersee",
+    "courseName": "Steinfeld"
+   },
    "map": {
     "file": "courses/at-graz-steinfeld.json",
-    "sha256": "54a4818c600ddcf2b1f6c25515aac5d1a16adc15b5c2bba4f3637518cb23bb44",
-    "bytes": 16591
+    "sha256": "b1c6b1751dd7bacf379d723cd4b3ee369effc266bff74ab3fb8abdeb3b25f47d",
+    "bytes": 16686
    },
    "elevation": {
     "file": "courses/at-graz-steinfeld.elevation",
@@ -921,10 +926,15 @@
     47.064394,
     15.360302
    ],
+   "venue": {
+    "id": "at-graz-thalersee",
+    "name": "Grazer Golfclub Thalersee",
+    "courseName": "Windhof"
+   },
    "map": {
     "file": "courses/at-graz-windhof.json",
-    "sha256": "c46283c2b0aac4842b1d27f56cbbcc404f0fbbb20f8e7cb9c9188f44db412908",
-    "bytes": 41975
+    "sha256": "bf3bfa46ea9fd2a5dec9ec9756281264b640c38d1aab10c099808aeb6f2f1718",
+    "bytes": 42068
    },
    "elevation": {
     "file": "courses/at-graz-windhof.elevation",
@@ -959,10 +969,15 @@
     48.05631,
     16.446066
    ],
+   "venue": {
+    "id": "at-gutenhof",
+    "name": "Colony Club Gutenhof",
+    "courseName": "Ost"
+   },
    "map": {
     "file": "courses/at-gutenhof-ost.json",
-    "sha256": "411bf81003269d3e1e2b7dec8411d016513d031eb107b5c8776c7b0875d04673",
-    "bytes": 70749
+    "sha256": "939f9d69974e24828c0ca808f9a011e56b2e9092cde95448ef393f7d7a81cbfd",
+    "bytes": 70827
    },
    "elevation": {
     "file": "courses/at-gutenhof-ost.elevation",
@@ -978,10 +993,15 @@
     48.059148,
     16.436097
    ],
+   "venue": {
+    "id": "at-gutenhof",
+    "name": "Colony Club Gutenhof",
+    "courseName": "West"
+   },
    "map": {
     "file": "courses/at-gutenhof-west.json",
-    "sha256": "575b29d446fd2829331e384f8a3b2563bf7caa4617f9ed17317681b897085f5c",
-    "bytes": 70223
+    "sha256": "b1c5a45ae246b0d2c7c727d375fda6e9a50046acaff4247fb1ac6fef2abb0603",
+    "bytes": 70302
    },
    "elevation": {
     "file": "courses/at-gutenhof-west.elevation",
@@ -1187,10 +1207,15 @@
     48.470111,
     15.615231
    ],
+   "venue": {
+    "id": "at-lengenfeld",
+    "name": "Golfclub Lengenfeld",
+    "courseName": "Donauland"
+   },
    "map": {
     "file": "courses/at-lengenfeld-donauland.json",
-    "sha256": "073088aeec8f3a90785639a501e1fc2286567d681358a451e80db2ec3ba5c5d2",
-    "bytes": 66439
+    "sha256": "e1363a7eaffbe26b5b8b62cc574544bef4cf2826f1a9c5e5a49707042c2a9996",
+    "bytes": 66524
    },
    "elevation": {
     "file": "courses/at-lengenfeld-donauland.elevation",
@@ -1206,10 +1231,15 @@
     48.474522,
     15.625809
    ],
+   "venue": {
+    "id": "at-lengenfeld",
+    "name": "Golfclub Lengenfeld",
+    "courseName": "Kamptal"
+   },
    "map": {
     "file": "courses/at-lengenfeld-kamptal.json",
-    "sha256": "f2d03eef96b44c32603474ba252ea48c6360683defcec92b205fb2e4c1808ae4",
-    "bytes": 67842
+    "sha256": "4000ab97aa78630aaf4c660ad658d7ffede870a0206193d20149ee2b449f31c7",
+    "bytes": 67925
    },
    "elevation": {
     "file": "courses/at-lengenfeld-kamptal.elevation",
@@ -1434,10 +1464,15 @@
     46.666692,
     14.155297
    ],
+   "venue": {
+    "id": "at-moosburg",
+    "name": "Golfanlage Moosburg-Pörtschach",
+    "courseName": "18 jamek"
+   },
    "map": {
     "file": "courses/at-moosburg18.json",
-    "sha256": "eaab787b208dc3d75bd67d03b00387a363fa8069a00bbe57389eaaf0a5eec1da",
-    "bytes": 55406
+    "sha256": "f7fe0bab837c86d5ce35e33cae5cb1f61d9c9dd54c7561a35f9598c4cf564aba",
+    "bytes": 55500
    },
    "elevation": {
     "file": "courses/at-moosburg18.elevation",
@@ -1453,10 +1488,15 @@
     46.665804,
     14.163356
    ],
+   "venue": {
+    "id": "at-moosburg",
+    "name": "Golfanlage Moosburg-Pörtschach",
+    "courseName": "Akademiekurs"
+   },
    "map": {
     "file": "courses/at-moosburg9.json",
-    "sha256": "b0a2f4ce202af245d01c40b8362b687c81993043603feced46ce51ae4ad5e6d3",
-    "bytes": 21028
+    "sha256": "a759ef59901e061cf0e4ad9472645dc2287d672c97e9fd78d126139b479ff69a",
+    "bytes": 21126
    },
    "elevation": {
     "file": "courses/at-moosburg9.elevation",
@@ -2632,10 +2672,15 @@
     49.749216,
     14.631419
    ],
+   "venue": {
+    "id": "cz-konopiste",
+    "name": "Golf Resort Konopiště",
+    "courseName": "d’Este"
+   },
    "map": {
     "file": "courses/cz-konopiste-deste.json",
-    "sha256": "d6ad03f8a79e5c2be159c851f5be4f679c86c696a1cb5069c54f726e2017bca8",
-    "bytes": 74852
+    "sha256": "31f815612a4f2939d8e7ae8463852df04be0db115dcbc9374cd3e2cbc80b8208",
+    "bytes": 74939
    },
    "elevation": {
     "file": "courses/cz-konopiste-deste.elevation",
@@ -2651,10 +2696,15 @@
     49.75394,
     14.629557
    ],
+   "venue": {
+    "id": "cz-konopiste",
+    "name": "Golf Resort Konopiště",
+    "courseName": "Radecký"
+   },
    "map": {
     "file": "courses/cz-konopiste-radecky.json",
-    "sha256": "636df8ec990ed857bca4d5f9c50dcbbe4a33fdec763c075cc8b8fa88c4bf8d7f",
-    "bytes": 96952
+    "sha256": "244c256968ff648579b7dd5ade6f69bc8292a2c52d29b7d20126b1edabe624d8",
+    "bytes": 97039
    },
    "elevation": {
     "file": "courses/cz-konopiste-radecky.elevation",
