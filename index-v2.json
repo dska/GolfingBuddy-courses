@@ -1695,6 +1695,25 @@
    }
   },
   {
+   "id": "at-pichlarn",
+   "name": "Golf & Country Club Schloss Pichlarn",
+   "country": "AT",
+   "location": [
+    47.501471,
+    14.121553
+   ],
+   "map": {
+    "file": "courses/at-pichlarn.json",
+    "sha256": "25293aad1868307d874710abf58e3bd58870688bd59fbfdde451c494df1320f1",
+    "bytes": 34958
+   },
+   "elevation": {
+    "file": "courses/at-pichlarn.elevation",
+    "sha256": "a547c4b154a67a922749b5836e276a40ccc6baea5ce075fcc36a3a6108d2013b",
+    "bytes": 123767
+   }
+  },
+  {
    "id": "at-pichling",
    "name": "Golfclub Stärk Linz Pichling",
    "country": "AT",
@@ -1749,6 +1768,25 @@
     "file": "courses/at-poysdorf.elevation",
     "sha256": "d1dcf7d014a49aa788436a1e8786ac405225e3a06426d8523c2b43ddf075e104",
     "bytes": 218335
+   }
+  },
+  {
+   "id": "at-radstadt",
+   "name": "Golfclub Radstadt",
+   "country": "AT",
+   "location": [
+    47.372036,
+    13.474605
+   ],
+   "map": {
+    "file": "courses/at-radstadt.json",
+    "sha256": "92bea66b88c275ce61159fe342d4f783b532c8254450837deeb0c9d876b275da",
+    "bytes": 41945
+   },
+   "elevation": {
+    "file": "courses/at-radstadt.elevation",
+    "sha256": "31823d05a898b960ac8aa55f0746f608e3fbf383918b62396d2847db547d3569",
+    "bytes": 139575
    }
   },
   {
@@ -2034,6 +2072,25 @@
     "file": "courses/at-urslautal.elevation",
     "sha256": "d1827be6959eb056b3fcfc4e673907e6fc5b980665abcbe39a372e2443444ef8",
     "bytes": 142919
+   }
+  },
+  {
+   "id": "at-velden",
+   "name": "Golf Velden Wörthersee (Köstenberg)",
+   "country": "AT",
+   "location": [
+    46.648668,
+    13.996038
+   ],
+   "map": {
+    "file": "courses/at-velden.json",
+    "sha256": "b2f5014240077fa93348eb0e4f90f324934bcf8713fa1575a946467075d7efd6",
+    "bytes": 49123
+   },
+   "elevation": {
+    "file": "courses/at-velden.elevation",
+    "sha256": "0af3b6ec74ad2b8e485161a02109edb34161cf23acf3ff265428ac0980a45b7d",
+    "bytes": 123219
    }
   },
   {
