@@ -287,6 +287,25 @@
    }
   },
   {
+   "id": "at-achenkirch",
+   "name": "Golfclub Achenkirch (Posthotel Alpengolf)",
+   "country": "AT",
+   "location": [
+    47.52809,
+    11.700296
+   ],
+   "map": {
+    "file": "courses/at-achenkirch.json",
+    "sha256": "57d3b5ebff2981f0feb9abe15acc63aaa59b5365ea9850db40f81e3f34ea62c4",
+    "bytes": 16274
+   },
+   "elevation": {
+    "file": "courses/at-achenkirch.elevation",
+    "sha256": "394d955e41db9f95dd6a18c4c16a1be51eb97562968e3d72f269333aa17f2fef",
+    "bytes": 35951
+   }
+  },
+  {
    "id": "at-achensee",
    "name": "Golf- und Landclub Achensee",
    "country": "AT",
@@ -512,6 +531,25 @@
     "file": "courses/at-brand.elevation",
     "sha256": "6a99f5c7361acb9f66aceca98d3b55ea316c43e89472e68ab184cc6bf2463892",
     "bytes": 147182
+   }
+  },
+  {
+   "id": "at-bregenzerwald",
+   "name": "Golfpark Bregenzerwald (Riefensberg-Sulzberg)",
+   "country": "AT",
+   "location": [
+    47.517275,
+    9.956034
+   ],
+   "map": {
+    "file": "courses/at-bregenzerwald.json",
+    "sha256": "1c3430795f09a5235d153dd2217cb684d53bd685e3fab3c12bc22dfc0620012d",
+    "bytes": 45902
+   },
+   "elevation": {
+    "file": "courses/at-bregenzerwald.elevation",
+    "sha256": "114032b1ef69b5b04f7f1427dac949a68691e0211f38f82123d14719ec156b6b",
+    "bytes": 115492
    }
   },
   {
@@ -1064,6 +1102,25 @@
     "file": "courses/at-ischl.elevation",
     "sha256": "3ea3d105802abc8082daf17e6028399927ea2f67a196bf9c6dacd8f3965efd57",
     "bytes": 192775
+   }
+  },
+  {
+   "id": "at-kitzbuehel",
+   "name": "Golfclub Kitzbühel (Kaps)",
+   "country": "AT",
+   "location": [
+    47.441278,
+    12.403866
+   ],
+   "map": {
+    "file": "courses/at-kitzbuehel.json",
+    "sha256": "8baa2c2c9bafeeaee9cf6c6ba482e3ece00ae66b60efd9375a5cad02b5f784ea",
+    "bytes": 31233
+   },
+   "elevation": {
+    "file": "courses/at-kitzbuehel.elevation",
+    "sha256": "c2f07c726a1fb83b382fbb9d940d180e3c98967635722b8649dfca706102f081",
+    "bytes": 47318
    }
   },
   {
