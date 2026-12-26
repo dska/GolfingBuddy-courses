@@ -1543,6 +1543,25 @@
    }
   },
   {
+   "id": "at-maria-theresia",
+   "name": "Golfclub Maria Theresia Haag am Hausruck",
+   "country": "AT",
+   "location": [
+    48.173761,
+    13.642844
+   ],
+   "map": {
+    "file": "courses/at-maria-theresia.json",
+    "sha256": "c642fbd25f2e610c57dd25224b473bb6b322819382e57e43de5307e8bd71ff53",
+    "bytes": 49161
+   },
+   "elevation": {
+    "file": "courses/at-maria-theresia.elevation",
+    "sha256": "9e643772516064661070b59eeafd8b4c5b5ab14d11d06f77cecdaf7c18919685",
+    "bytes": 119990
+   }
+  },
+  {
    "id": "at-mariahof",
    "name": "Styrian Mountain Golf Mariahof",
    "country": "AT",
@@ -2200,6 +2219,25 @@
    }
   },
   {
+   "id": "at-st-oswald",
+   "name": "Golfclub Mühlviertel St. Oswald-Freistadt",
+   "country": "AT",
+   "location": [
+    48.502132,
+    14.599913
+   ],
+   "map": {
+    "file": "courses/at-st-oswald.json",
+    "sha256": "033e07f7d95ec59872e553e3bffefa8ff32d8e69034ccc5f9569dc07cdfa1a7c",
+    "bytes": 44269
+   },
+   "elevation": {
+    "file": "courses/at-st-oswald.elevation",
+    "sha256": "3342eeea05da9e134b7d9f3746d2dcaebf3629984f5ec27b76bcf0b8f8085192",
+    "bytes": 222692
+   }
+  },
+  {
    "id": "at-stegersbach-panorama",
    "name": "Golfschaukel Stegersbach-Lafnitztal – Panorama",
    "country": "AT",
@@ -2245,6 +2283,25 @@
     "file": "courses/at-stegersbach-suedburgenland.elevation",
     "sha256": "d813db06ae29e9473f8ad1d37c4fbde69def1f02cb6cca522ad9280098d534ba",
     "bytes": 220266
+   }
+  },
+  {
+   "id": "at-sterngartl",
+   "name": "Golfclub SternGartl",
+   "country": "AT",
+   "location": [
+    48.486052,
+    14.250822
+   ],
+   "map": {
+    "file": "courses/at-sterngartl.json",
+    "sha256": "914f935ea7996e465ef691e1fde51866c78224557290e29b8475dd5097c4048d",
+    "bytes": 44137
+   },
+   "elevation": {
+    "file": "courses/at-sterngartl.elevation",
+    "sha256": "613cb5176f8371eaaa3dd9829b4fd91d2efaaf8f6f49da073bde8d0bd41672ec",
+    "bytes": 278996
    }
   },
   {
