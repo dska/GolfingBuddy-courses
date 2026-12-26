@@ -753,6 +753,25 @@
    }
   },
   {
+   "id": "at-ebreichsdorf",
+   "name": "Golfclub Schloss Ebreichsdorf",
+   "country": "AT",
+   "location": [
+    47.96848,
+    16.388081
+   ],
+   "map": {
+    "file": "courses/at-ebreichsdorf.json",
+    "sha256": "99e1e8579596a3d1ce211cbdfb964264f189783ccb5f0e6ee14a14714f3e3f26",
+    "bytes": 53866
+   },
+   "elevation": {
+    "file": "courses/at-ebreichsdorf.elevation",
+    "sha256": "3c7ef9096fd300f3f66daa7eacf9e0786d0fac8a361ed9f0f92c2b965b62197c",
+    "bytes": 232622
+   }
+  },
+  {
    "id": "at-eichenheim",
    "name": "Golf Eichenheim Kitzbühel-Aurach",
    "country": "AT",
@@ -1686,6 +1705,54 @@
    }
   },
   {
+   "id": "at-murstaetten-sued",
+   "name": "Golfclub Gut Murstätten – Süd",
+   "country": "AT",
+   "location": [
+    46.854041,
+    15.54598
+   ],
+   "venue": {
+    "id": "at-gut-murstaetten",
+    "name": "Golfclub Gut Murstätten",
+    "courseName": "Süd"
+   },
+   "map": {
+    "file": "courses/at-murstaetten-sued.json",
+    "sha256": "d6b59161b312fc5210f7234b121d4b36864b3fa26c3f80a60433b792ff7b0fc2",
+    "bytes": 33906
+   },
+   "elevation": {
+    "file": "courses/at-murstaetten-sued.elevation",
+    "sha256": "f22cfbc59770b9ef981abb46a60b71c11191624d721631f12147e22c911064cb",
+    "bytes": 83500
+   }
+  },
+  {
+   "id": "at-murstaetten",
+   "name": "Golfclub Gut Murstätten – Championship",
+   "country": "AT",
+   "location": [
+    46.858875,
+    15.547439
+   ],
+   "venue": {
+    "id": "at-gut-murstaetten",
+    "name": "Golfclub Gut Murstätten",
+    "courseName": "Championship"
+   },
+   "map": {
+    "file": "courses/at-murstaetten.json",
+    "sha256": "936acee72b5252ce6acd652e9f81ff410757304d312673e31561f8d7823ef8dc",
+    "bytes": 65716
+   },
+   "elevation": {
+    "file": "courses/at-murstaetten.elevation",
+    "sha256": "61519de082c48c609c6b8b6c2737c9ebdfb58d1c5bc63fc9af505a92c714569f",
+    "bytes": 132260
+   }
+  },
+  {
    "id": "at-nassfeld",
    "name": "Nassfeld Golf",
    "country": "AT",
@@ -1949,6 +2016,54 @@
     "file": "courses/at-schoenborn.elevation",
     "sha256": "036ed4b11be08083412a6aab29407e46bbf26e4aa821b1096ae1885306272b58",
     "bytes": 229959
+   }
+  },
+  {
+   "id": "at-schoenfeld-neun",
+   "name": "Golfclub Schönfeld – Neun",
+   "country": "AT",
+   "location": [
+    48.273827,
+    16.792027
+   ],
+   "venue": {
+    "id": "at-golfclub-schoenfeld",
+    "name": "Golfclub Schönfeld",
+    "courseName": "Neun"
+   },
+   "map": {
+    "file": "courses/at-schoenfeld-neun.json",
+    "sha256": "892b88b0e9d8b1a327f62fa520a98b00b365230da2503e36f439b2aa262bb983",
+    "bytes": 17475
+   },
+   "elevation": {
+    "file": "courses/at-schoenfeld-neun.elevation",
+    "sha256": "5fad0c08273e7679dba7ebfdf9d4eb893affa63f8da1abad15c988bc78c721ee",
+    "bytes": 27965
+   }
+  },
+  {
+   "id": "at-schoenfeld",
+   "name": "Golfclub Schönfeld – Championship Course",
+   "country": "AT",
+   "location": [
+    48.272444,
+    16.788444
+   ],
+   "venue": {
+    "id": "at-golfclub-schoenfeld",
+    "name": "Golfclub Schönfeld",
+    "courseName": "Championship Course"
+   },
+   "map": {
+    "file": "courses/at-schoenfeld.json",
+    "sha256": "a3f9568bfad3a2fb639fa74bf5de9d4465f2a6d23c824105d184ebb6eb2ec07d",
+    "bytes": 62312
+   },
+   "elevation": {
+    "file": "courses/at-schoenfeld.elevation",
+    "sha256": "8138ceeab27c7aa50f84351864cf5941efdd912b9d7c0d56bf0f953a12dde6b0",
+    "bytes": 108190
    }
   },
   {
