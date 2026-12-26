@@ -325,6 +325,30 @@
    }
   },
   {
+   "id": "at-adamstal-wallerbach",
+   "name": "Golfclub Adamstal – Wallerbach",
+   "country": "AT",
+   "location": [
+    47.964639,
+    15.819907
+   ],
+   "venue": {
+    "id": "at-golfclub-adamstal",
+    "name": "Golfclub Adamstal",
+    "courseName": "Wallerbach"
+   },
+   "map": {
+    "file": "courses/at-adamstal-wallerbach.json",
+    "sha256": "374ec0dee05c33af0e25e506080d097cee718db238f5d192fd018392767fd877",
+    "bytes": 18171
+   },
+   "elevation": {
+    "file": "courses/at-adamstal-wallerbach.elevation",
+    "sha256": "cb6e29b2c9605145feb86592af551e52e999f19a45c7df6557f6908cad7f86e7",
+    "bytes": 86015
+   }
+  },
+  {
    "id": "at-adamstal",
    "name": "Golfclub Adamstal – Championship",
    "country": "AT",
@@ -332,15 +356,20 @@
     47.965169,
     15.80581
    ],
+   "venue": {
+    "id": "at-golfclub-adamstal",
+    "name": "Golfclub Adamstal",
+    "courseName": "Championship"
+   },
    "map": {
     "file": "courses/at-adamstal.json",
-    "sha256": "f401b18a8069f018f352d20cb689baf5deb5e0c784a5073d6ee5130e34e9920b",
-    "bytes": 97141
+    "sha256": "8eb41f70de204c3a209c31613f7eae2a0d8baa0e7f5ce8654b869aa6db3b6aa2",
+    "bytes": 99482
    },
    "elevation": {
     "file": "courses/at-adamstal.elevation",
-    "sha256": "4298dd576f69649fa2ee6378f19b73502d4a8abf0d983b78bd9fe7c7079434fe",
-    "bytes": 212003
+    "sha256": "f3944cc73c576bf481d373dbd6051b6c9af09758525618cd6a804a07b35d0708",
+    "bytes": 212004
    }
   },
   {
@@ -512,6 +541,25 @@
     "file": "courses/at-bockfliess.elevation",
     "sha256": "2be7a77d07e1d89d078a89ebcb84e7c21b2be4d70ca6034e074b6fb6026fff97",
     "bytes": 129029
+   }
+  },
+  {
+   "id": "at-boehmerwald",
+   "name": "Golfpark Böhmerwald – Hochwald",
+   "country": "AT",
+   "location": [
+    48.679854,
+    13.856283
+   ],
+   "map": {
+    "file": "courses/at-boehmerwald.json",
+    "sha256": "2e550dad364a065a1c23d4e5dc077000709d9663805c739b395919d63ae6dbcc",
+    "bytes": 29419
+   },
+   "elevation": {
+    "file": "courses/at-boehmerwald.elevation",
+    "sha256": "0e7f1813896fb7ff67a6623c95a106b4e40dde930f9a7a5593b0d5615f6efadd",
+    "bytes": 168686
    }
   },
   {
@@ -1980,6 +2028,54 @@
    }
   },
   {
+   "id": "at-stegersbach-panorama",
+   "name": "Golfschaukel Stegersbach-Lafnitztal – Panorama",
+   "country": "AT",
+   "location": [
+    47.168159,
+    16.139987
+   ],
+   "venue": {
+    "id": "at-stegersbach",
+    "name": "Golfschaukel Stegersbach-Lafnitztal",
+    "courseName": "Panorama"
+   },
+   "map": {
+    "file": "courses/at-stegersbach-panorama.json",
+    "sha256": "ec10084030998da0debb77a3f653b3a1ed3cb24187c2989dfc0596a768d030ee",
+    "bytes": 33218
+   },
+   "elevation": {
+    "file": "courses/at-stegersbach-panorama.elevation",
+    "sha256": "39b274755b0c9cf4b6f6f4cf34769624b8d3d10a6e9cff7fd03436011a9aaa5b",
+    "bytes": 294534
+   }
+  },
+  {
+   "id": "at-stegersbach-suedburgenland",
+   "name": "Golfschaukel Stegersbach-Lafnitztal – Südburgenland",
+   "country": "AT",
+   "location": [
+    47.175128,
+    16.141738
+   ],
+   "venue": {
+    "id": "at-stegersbach",
+    "name": "Golfschaukel Stegersbach-Lafnitztal",
+    "courseName": "Südburgenland"
+   },
+   "map": {
+    "file": "courses/at-stegersbach-suedburgenland.json",
+    "sha256": "2e3aa05c64954044fe1c850a5a660e3d6645112062871d4610899342db60af43",
+    "bytes": 32777
+   },
+   "elevation": {
+    "file": "courses/at-stegersbach-suedburgenland.elevation",
+    "sha256": "d813db06ae29e9473f8ad1d37c4fbde69def1f02cb6cca522ad9280098d534ba",
+    "bytes": 220266
+   }
+  },
+  {
    "id": "at-stveit",
    "name": "Jacques Lemans Golfclub St. Veit-Längsee",
    "country": "AT",
@@ -2034,6 +2130,54 @@
     "file": "courses/at-tassilo.elevation",
     "sha256": "a7cb9c34a950fd403e52e23ffd8b5cb95d757c23adbdadc7af4da3b185181909",
     "bytes": 199426
+   }
+  },
+  {
+   "id": "at-tatzmannsdorf-lichtenwald",
+   "name": "Reiters Golf & Country Club Bad Tatzmannsdorf – Lichtenwald",
+   "country": "AT",
+   "location": [
+    47.318663,
+    16.235971
+   ],
+   "venue": {
+    "id": "at-reiters",
+    "name": "Reiters Golf & Country Club Bad Tatzmannsdorf",
+    "courseName": "Lichtenwald"
+   },
+   "map": {
+    "file": "courses/at-tatzmannsdorf-lichtenwald.json",
+    "sha256": "97feec63e598a741c90ebb78e5086024527dcbe5ea891857e8cd9375b3fff0ff",
+    "bytes": 15407
+   },
+   "elevation": {
+    "file": "courses/at-tatzmannsdorf-lichtenwald.elevation",
+    "sha256": "6e741760fb043b3ac0ccbf9978754f2a8f1d4efe208733f0e77361f30a8c931f",
+    "bytes": 43165
+   }
+  },
+  {
+   "id": "at-tatzmannsdorf",
+   "name": "Reiters Golf & Country Club Bad Tatzmannsdorf – Championship",
+   "country": "AT",
+   "location": [
+    47.321464,
+    16.229648
+   ],
+   "venue": {
+    "id": "at-reiters",
+    "name": "Reiters Golf & Country Club Bad Tatzmannsdorf",
+    "courseName": "Championship"
+   },
+   "map": {
+    "file": "courses/at-tatzmannsdorf.json",
+    "sha256": "ec03a934778cfd57a1edfb384484e35c2c734102407a81382026cae2f0678ccb",
+    "bytes": 47762
+   },
+   "elevation": {
+    "file": "courses/at-tatzmannsdorf.elevation",
+    "sha256": "53db295da984536fac493b536325e260f7a5f17928ffd2c93ceb56550d35d636",
+    "bytes": 146616
    }
   },
   {
