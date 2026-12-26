@@ -667,6 +667,25 @@
    }
   },
   {
+   "id": "at-eichenheim",
+   "name": "Golf Eichenheim Kitzbühel-Aurach",
+   "country": "AT",
+   "location": [
+    47.427198,
+    12.419858
+   ],
+   "map": {
+    "file": "courses/at-eichenheim.json",
+    "sha256": "ba5d85c027b8de373d988fc4326c89e720c1fc0d992d5f217e4cad60927d5120",
+    "bytes": 45527
+   },
+   "elevation": {
+    "file": "courses/at-eichenheim.elevation",
+    "sha256": "9347c954c3bdf7d388813863df44a991050508d99349114329cdfb2c1516d200",
+    "bytes": 212431
+   }
+  },
+  {
    "id": "at-ennstal",
    "name": "Golf- & Landclub Ennstal Weißenbach",
    "country": "AT",
@@ -866,12 +885,12 @@
    ],
    "map": {
     "file": "courses/at-gastein.json",
-    "sha256": "062f68361fb7ad2bdf5a3a78980770013ee70065d0f7af006d7f9109c95c6c8c",
-    "bytes": 35235
+    "sha256": "64de83ee1d32bb8a2b7473ca09861eb42220764c84333b7a2586ebe5753c4e74",
+    "bytes": 35233
    },
    "elevation": {
     "file": "courses/at-gastein.elevation",
-    "sha256": "c411826f199a80d6c6ac55096d92dcc899249c6a671401a7958c3b5ce2c7157a",
+    "sha256": "2720bae74c65a48fec257bafe91bbb5f56f8507caa5a0f7203b3657e7b6a2227",
     "bytes": 364436
    }
   },
