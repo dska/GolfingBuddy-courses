@@ -506,6 +506,25 @@
    }
   },
   {
+   "id": "at-bad-waltersdorf",
+   "name": "Golfclub Bad Waltersdorf",
+   "country": "AT",
+   "location": [
+    47.153386,
+    16.014637
+   ],
+   "map": {
+    "file": "courses/at-bad-waltersdorf.json",
+    "sha256": "7e15a995eaa5b77fbf1143ec9a77a1c87f6249d06973856a3680714058dfd3a4",
+    "bytes": 46631
+   },
+   "elevation": {
+    "file": "courses/at-bad-waltersdorf.elevation",
+    "sha256": "531ef931b467f75df0045d0f82b99d8880b32b05ba2851f73f9c1b5bd4b9e983",
+    "bytes": 107683
+   }
+  },
+  {
    "id": "at-bkk",
    "name": "Golfarena Bad Kleinkirchheim",
    "country": "AT",
@@ -731,6 +750,25 @@
     "file": "courses/at-donau.elevation",
     "sha256": "1991f48e2d290127c08af749d4585ff1bef52262ed5de4a7ad56990ebbf9fecd",
     "bytes": 224162
+   }
+  },
+  {
+   "id": "at-donnerskirchen",
+   "name": "Golfclub Neusiedlersee-Donnerskirchen",
+   "country": "AT",
+   "location": [
+    47.880236,
+    16.665836
+   ],
+   "map": {
+    "file": "courses/at-donnerskirchen.json",
+    "sha256": "ee4840def7158a3e9aa1a582d06033141557bf579e2f1a4d505a824ac5d18fd7",
+    "bytes": 56312
+   },
+   "elevation": {
+    "file": "courses/at-donnerskirchen.elevation",
+    "sha256": "14bb0d402f3b54e50927c6d20d3347c922241c9ef902f3b992e7caeeaab2352e",
+    "bytes": 134903
    }
   },
   {
@@ -1445,6 +1483,25 @@
     "file": "courses/at-loipersdorf.elevation",
     "sha256": "ee50366ba8a9ccae77e7aa96e846b951ed5c9f7322716a67ca0a4764065bf90f",
     "bytes": 282755
+   }
+  },
+  {
+   "id": "at-lungau",
+   "name": "Golfclub Lungau/Katschberg",
+   "country": "AT",
+   "location": [
+    47.089322,
+    13.676966
+   ],
+   "map": {
+    "file": "courses/at-lungau.json",
+    "sha256": "9d24f2feefe005f98dc1d8748aa75d99769b79323ac7924c6b8cb2e4f5a33f39",
+    "bytes": 51396
+   },
+   "elevation": {
+    "file": "courses/at-lungau.elevation",
+    "sha256": "774b9a6215a8ff7c04bd53e5571f14738db91c049af9d2b3d4ced89d91d7c916",
+    "bytes": 179751
    }
   },
   {
