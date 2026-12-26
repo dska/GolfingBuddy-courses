@@ -1419,6 +1419,25 @@
    }
   },
   {
+   "id": "at-moarhof",
+   "name": "Golfclub Walchsee-Moarhof",
+   "country": "AT",
+   "location": [
+    47.661618,
+    12.289374
+   ],
+   "map": {
+    "file": "courses/at-moarhof.json",
+    "sha256": "34ed60d42a009377efda8593587ddd4edb6e1c6c88c7332379873c6e69cc43d6",
+    "bytes": 13479
+   },
+   "elevation": {
+    "file": "courses/at-moarhof.elevation",
+    "sha256": "97b5018bc497b41852f82078a1cfc0246e8cd992d73069c1f67bc33cc5d00fc5",
+    "bytes": 46734
+   }
+  },
+  {
    "id": "at-mondsee",
    "name": "Golfclub am Mondsee",
    "country": "AT",
@@ -2034,6 +2053,25 @@
     "file": "courses/at-wienerberg.elevation",
     "sha256": "902ed8e5965a4763146132e139d6c0885089167e73f37e9a1631eae5b9b6e298",
     "bytes": 57939
+   }
+  },
+  {
+   "id": "at-wildmoos",
+   "name": "Golfclub Seefeld-Wildmoos",
+   "country": "AT",
+   "location": [
+    47.328823,
+    11.132547
+   ],
+   "map": {
+    "file": "courses/at-wildmoos.json",
+    "sha256": "62d8c76090fcc4600ac8f20f6017dbf6e5c35d7da805f05b0993a0edf6884ffb",
+    "bytes": 39009
+   },
+   "elevation": {
+    "file": "courses/at-wildmoos.elevation",
+    "sha256": "cc5b88ff6d30d231c1ba6b377a8148ba33fd359be35228c82b8ea6c906ff89aa",
+    "bytes": 172087
    }
   },
   {
