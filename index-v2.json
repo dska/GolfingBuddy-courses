@@ -1104,6 +1104,25 @@
    }
   },
   {
+   "id": "at-koessen",
+   "name": "Kaiserwinkl Golf Kössen",
+   "country": "AT",
+   "location": [
+    47.656298,
+    12.388768
+   ],
+   "map": {
+    "file": "courses/at-koessen.json",
+    "sha256": "0b2497c7513cc87a8f1833ee62e446b200d899e3ef37a9252a84d774e9c4c4fd",
+    "bytes": 35362
+   },
+   "elevation": {
+    "file": "courses/at-koessen.elevation",
+    "sha256": "0073948888ae5486028b7908585d10e630fa4658c138738c646930ed04d5725d",
+    "bytes": 138710
+   }
+  },
+  {
    "id": "at-kremstal",
    "name": "Golf Resort Kremstal",
    "country": "AT",
@@ -1826,6 +1845,25 @@
    }
   },
   {
+   "id": "at-uderns",
+   "name": "Golfclub Zillertal-Uderns",
+   "country": "AT",
+   "location": [
+    47.318302,
+    11.85727
+   ],
+   "map": {
+    "file": "courses/at-uderns.json",
+    "sha256": "478266eea23527bf4d7ba88a1d97ec390065b0c19231f6f69c92d93510f7440b",
+    "bytes": 61267
+   },
+   "elevation": {
+    "file": "courses/at-uderns.elevation",
+    "sha256": "6c082586a1162e5819360db63b83e23b1ea651f41addd384289c32b2e7f20b7f",
+    "bytes": 248684
+   }
+  },
+  {
    "id": "at-urslautal",
    "name": "Golfclub Urslautal",
    "country": "AT",
@@ -1966,10 +2004,15 @@
     47.288403,
     12.772273
    ],
+   "venue": {
+    "id": "at-zell",
+    "name": "Golfclub Zell am See-Kaprun",
+    "courseName": "Kitzsteinhorn"
+   },
    "map": {
     "file": "courses/at-zell-kitzsteinhorn.json",
-    "sha256": "0131dff3d157fac3c06d50b429ca862da360be7373de1236c3931f80abe9beec",
-    "bytes": 65131
+    "sha256": "8cdc9af2a47c22e5f200ae3c61c64fa0a8ff7b7a29a76fb7db5f91e604057d65",
+    "bytes": 65222
    },
    "elevation": {
     "file": "courses/at-zell-kitzsteinhorn.elevation",
@@ -1985,10 +2028,15 @@
     47.287821,
     12.778794
    ],
+   "venue": {
+    "id": "at-zell",
+    "name": "Golfclub Zell am See-Kaprun",
+    "courseName": "Schmittenhöhe"
+   },
    "map": {
     "file": "courses/at-zell-schmittenhoehe.json",
-    "sha256": "a1b7f6a9adfb3e3b9d9ff584eff317f7ad3ab7d8ca14f9bb97400f25892dd989",
-    "bytes": 54242
+    "sha256": "e69de178af1fed5f5c66cfe13581f6bcaf5d445b705e5f6d63d88678138dd4ad",
+    "bytes": 54334
    },
    "elevation": {
     "file": "courses/at-zell-schmittenhoehe.elevation",
