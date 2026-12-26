@@ -857,6 +857,25 @@
    }
   },
   {
+   "id": "at-gastein",
+   "name": "Golfclub Gastein",
+   "country": "AT",
+   "location": [
+    47.132458,
+    13.133169
+   ],
+   "map": {
+    "file": "courses/at-gastein.json",
+    "sha256": "062f68361fb7ad2bdf5a3a78980770013ee70065d0f7af006d7f9109c95c6c8c",
+    "bytes": 35235
+   },
+   "elevation": {
+    "file": "courses/at-gastein.elevation",
+    "sha256": "c411826f199a80d6c6ac55096d92dcc899249c6a671401a7958c3b5ce2c7157a",
+    "bytes": 364436
+   }
+  },
+  {
    "id": "at-graz-steinfeld",
    "name": "Grazer Golfclub Thalersee (Steinfeld)",
    "country": "AT",
