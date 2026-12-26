@@ -411,6 +411,25 @@
    }
   },
   {
+   "id": "at-am-attersee",
+   "name": "Golfclub am Attersee",
+   "country": "AT",
+   "location": [
+    47.897706,
+    13.517891
+   ],
+   "map": {
+    "file": "courses/at-am-attersee.json",
+    "sha256": "9b689180fbc0938192f04cccb20c41cd10fa30bb3d523312199d154989c5adb1",
+    "bytes": 46334
+   },
+   "elevation": {
+    "file": "courses/at-am-attersee.elevation",
+    "sha256": "53a556addae8c4341568cb733236c216c9066672c563b8a0946c548117298031",
+    "bytes": 290014
+   }
+  },
+  {
    "id": "at-amstetten",
    "name": "Golfclub Amstetten-Ferschnitz",
    "country": "AT",
@@ -1886,6 +1905,25 @@
    }
   },
   {
+   "id": "at-pfarrkirchen",
+   "name": "Golfclub Pfarrkirchen im Mühlviertel",
+   "country": "AT",
+   "location": [
+    48.503248,
+    13.82918
+   ],
+   "map": {
+    "file": "courses/at-pfarrkirchen.json",
+    "sha256": "70ad3761e1ee3d8c6fb120140b678827794486da0cd6d6c423f2a51276be8ec8",
+    "bytes": 21023
+   },
+   "elevation": {
+    "file": "courses/at-pfarrkirchen.elevation",
+    "sha256": "7188d7e06476f37c78309f004377677753f020e7f4e39902646674e3a6ca40be",
+    "bytes": 67978
+   }
+  },
+  {
    "id": "at-pichlarn",
    "name": "Golf & Country Club Schloss Pichlarn",
    "country": "AT",
@@ -2407,6 +2445,25 @@
     "file": "courses/at-tatzmannsdorf.elevation",
     "sha256": "53db295da984536fac493b536325e260f7a5f17928ffd2c93ceb56550d35d636",
     "bytes": 146616
+   }
+  },
+  {
+   "id": "at-traunsee",
+   "name": "Golfclub Traunsee Almtal",
+   "country": "AT",
+   "location": [
+    47.957682,
+    13.896438
+   ],
+   "map": {
+    "file": "courses/at-traunsee.json",
+    "sha256": "1a383b5cc8d9007983b97bde18e4d9c5fa9bcb9fffab9e3dcfe111b317221171",
+    "bytes": 32114
+   },
+   "elevation": {
+    "file": "courses/at-traunsee.elevation",
+    "sha256": "144e07921b313352beab841769b2b64f0106f3200e9181a70052f93468759e98",
+    "bytes": 103414
    }
   },
   {
