@@ -1048,6 +1048,25 @@
    }
   },
   {
+   "id": "at-ischl",
+   "name": "Golfclub Salzkammergut (Bad Ischl)",
+   "country": "AT",
+   "location": [
+    47.719328,
+    13.55663
+   ],
+   "map": {
+    "file": "courses/at-ischl.json",
+    "sha256": "b1bc59d1d57b891ec668ca09ed7432dc16c288c0d2e8b1fc59cdbef58d704047",
+    "bytes": 36705
+   },
+   "elevation": {
+    "file": "courses/at-ischl.elevation",
+    "sha256": "3ea3d105802abc8082daf17e6028399927ea2f67a196bf9c6dacd8f3965efd57",
+    "bytes": 192775
+   }
+  },
+  {
    "id": "at-klessheim",
    "name": "Golf & Country Club Salzburg-Klessheim",
    "country": "AT",
@@ -1752,6 +1771,25 @@
    }
   },
   {
+   "id": "at-schladming",
+   "name": "Golfclub Schladming-Dachstein",
+   "country": "AT",
+   "location": [
+    47.408973,
+    13.745098
+   ],
+   "map": {
+    "file": "courses/at-schladming.json",
+    "sha256": "907f93b46893fd44094f4590cc59da132bddbd49474c9dce89b913cb7b2acec9",
+    "bytes": 60655
+   },
+   "elevation": {
+    "file": "courses/at-schladming.elevation",
+    "sha256": "583be91eb9e6505b3eae9a89105929ca4b3a77403887054bed0df7301f0f7242",
+    "bytes": 94340
+   }
+  },
+  {
    "id": "at-schoenborn",
    "name": "Golfclub Schloss Schönborn",
    "country": "AT",
@@ -2120,6 +2158,25 @@
     "file": "courses/at-zell-schmittenhoehe.elevation",
     "sha256": "48de85bc1f391b2e5f52755dac1d82d58f91baac2d7b8c4eef6e6772f2d32e9c",
     "bytes": 111919
+   }
+  },
+  {
+   "id": "at-zugspitz",
+   "name": "Tiroler Zugspitzgolf",
+   "country": "AT",
+   "location": [
+    47.403374,
+    10.903881
+   ],
+   "map": {
+    "file": "courses/at-zugspitz.json",
+    "sha256": "9d5de2094db2e1f9f45499d892655d08d320d3387e1aaeb0bfbd582f92820de5",
+    "bytes": 31323
+   },
+   "elevation": {
+    "file": "courses/at-zugspitz.elevation",
+    "sha256": "2733df14c5f38a3103526387f7afdec21ccb45a96131500295e7777392144cb0",
+    "bytes": 89446
    }
   },
   {
