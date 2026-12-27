@@ -1186,6 +1186,25 @@
    }
   },
   {
+   "id": "at-goldegg",
+   "name": "Golfclub Goldegg",
+   "country": "AT",
+   "location": [
+    47.310657,
+    13.094382
+   ],
+   "map": {
+    "file": "courses/at-goldegg.json",
+    "sha256": "e1e055a62ceb346908b38ad8ca5cc441f2d065cf844dd68c7ef8b167e3b511d5",
+    "bytes": 98884
+   },
+   "elevation": {
+    "file": "courses/at-goldegg.elevation",
+    "sha256": "9ac64abc044d38beebaedd844fa353dd8321d6147044aedfa03bec61267e109c",
+    "bytes": 260166
+   }
+  },
+  {
    "id": "at-golfmaxx",
    "name": "Golfclub GolfMaxX",
    "country": "AT",
@@ -1891,6 +1910,30 @@
    }
   },
   {
+   "id": "at-mieming-park",
+   "name": "Golfpark Mieminger Plateau (Parkcourse)",
+   "country": "AT",
+   "location": [
+    47.308858,
+    10.992955
+   ],
+   "venue": {
+    "id": "at-golfpark-mieming",
+    "name": "Golfpark Mieminger Plateau",
+    "courseName": "Parkcourse"
+   },
+   "map": {
+    "file": "courses/at-mieming-park.json",
+    "sha256": "c0515618547497de62d48eea05c3ae3e8e39d3e58601b7251f03628f4aa3f593",
+    "bytes": 31415
+   },
+   "elevation": {
+    "file": "courses/at-mieming-park.elevation",
+    "sha256": "e9727a42990acc1b8486fe7062fd9d87bf8a869260c9f5aa85468ecae4e17278",
+    "bytes": 29411
+   }
+  },
+  {
    "id": "at-mieming",
    "name": "Golfpark Mieminger Plateau",
    "country": "AT",
@@ -1898,10 +1941,15 @@
     47.316443,
     10.988816
    ],
+   "venue": {
+    "id": "at-golfpark-mieming",
+    "name": "Golfpark Mieminger Plateau",
+    "courseName": "Championcourse"
+   },
    "map": {
     "file": "courses/at-mieming.json",
-    "sha256": "dfbdebc6dfb16622e9811798bd2888afb741a2922638b5463286abacce6596ab",
-    "bytes": 92478
+    "sha256": "22015e320039ae792d2a6eec9baf1f41f8534d687b4304240e7ded6d648fdbff",
+    "bytes": 92581
    },
    "elevation": {
     "file": "courses/at-mieming.elevation",
@@ -2634,6 +2682,25 @@
    }
   },
   {
+   "id": "at-st-lorenzen",
+   "name": "Golfclub St. Lorenzen",
+   "country": "AT",
+   "location": [
+    47.479874,
+    15.336762
+   ],
+   "map": {
+    "file": "courses/at-st-lorenzen.json",
+    "sha256": "f873657507e9bd31ec17c5b438960a1c032e8fd08b12864d44985800762a02e5",
+    "bytes": 25714
+   },
+   "elevation": {
+    "file": "courses/at-st-lorenzen.elevation",
+    "sha256": "905677533ea15fc69e668ccadf2f7f3171e91c90f4d5019015a003bd02705641",
+    "bytes": 43828
+   }
+  },
+  {
    "id": "at-st-oswald",
    "name": "Golfclub Mühlviertel St. Oswald-Freistadt",
    "country": "AT",
@@ -3050,6 +3117,25 @@
     "file": "courses/at-wienerberg.elevation",
     "sha256": "902ed8e5965a4763146132e139d6c0885089167e73f37e9a1631eae5b9b6e298",
     "bytes": 57939
+   }
+  },
+  {
+   "id": "at-wienerwald",
+   "name": "Golfclub Wienerwald",
+   "country": "AT",
+   "location": [
+    48.105458,
+    15.932938
+   ],
+   "map": {
+    "file": "courses/at-wienerwald.json",
+    "sha256": "526a07ef06aa74fa93f27c9cf080e5e13982704f3bca160f498e92ad9b623e6d",
+    "bytes": 13672
+   },
+   "elevation": {
+    "file": "courses/at-wienerwald.elevation",
+    "sha256": "77e7d2edb53f780fc37f4cb0255eae905c9c6aea57d14052c88a0a6b77bbdbd2",
+    "bytes": 44443
    }
   },
   {
