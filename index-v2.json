@@ -544,6 +544,25 @@
    }
   },
   {
+   "id": "at-bad-gleichenberg",
+   "name": "Golfclub Bad Gleichenberg",
+   "country": "AT",
+   "location": [
+    46.899169,
+    15.885282
+   ],
+   "map": {
+    "file": "courses/at-bad-gleichenberg.json",
+    "sha256": "8749409838a947e8ca52a5c190b1781bae3c0dc7f383258602db3d3749a9b55f",
+    "bytes": 28925
+   },
+   "elevation": {
+    "file": "courses/at-bad-gleichenberg.elevation",
+    "sha256": "625c1d44d293b85697d4b3b4f94bd47d468f3bc2f25655c78e787d0e2a0ce764",
+    "bytes": 120332
+   }
+  },
+  {
    "id": "at-bad-waltersdorf",
    "name": "Golfclub Bad Waltersdorf",
    "country": "AT",
@@ -864,6 +883,25 @@
     "file": "courses/at-drachenwand.elevation",
     "sha256": "71348cd6e26308b1fea3c75d15c2ea11fa9dd2c00f9e79bc7eb51f2de24e85ae",
     "bytes": 62037
+   }
+  },
+  {
+   "id": "at-drautal",
+   "name": "Golfclub Drautal/Berg",
+   "country": "AT",
+   "location": [
+    46.736371,
+    13.129237
+   ],
+   "map": {
+    "file": "courses/at-drautal.json",
+    "sha256": "bc59fce78c78ca15aa1a8c887e52ac5dd69ef64affa1985e5dc77afde6562736",
+    "bytes": 28426
+   },
+   "elevation": {
+    "file": "courses/at-drautal.elevation",
+    "sha256": "3fb91ea599f549db57a01230d148c856b2053b2b0c926c426c0a8ef6d3f169e4",
+    "bytes": 35254
    }
   },
   {
@@ -1612,6 +1650,25 @@
     "file": "courses/at-kremstal.elevation",
     "sha256": "48c4c3aa1eae783dfeeb1d6abdf16a876778910d96d5f7e6c9834d0033b3077d",
     "bytes": 346508
+   }
+  },
+  {
+   "id": "at-laerchenhof",
+   "name": "Golf & Countryclub Lärchenhof",
+   "country": "AT",
+   "location": [
+    47.584252,
+    12.487218
+   ],
+   "map": {
+    "file": "courses/at-laerchenhof.json",
+    "sha256": "02db1cacd119c3969c8bdfc2a6d6921416110b68f080abe9b12f94f4bdc4ec6c",
+    "bytes": 39015
+   },
+   "elevation": {
+    "file": "courses/at-laerchenhof.elevation",
+    "sha256": "332f73f5289e9580d9b20b51420df657ca7e455649b715e61bf3a8d6b88ff3a9",
+    "bytes": 84883
    }
   },
   {
@@ -3079,6 +3136,25 @@
     "file": "courses/at-westendorf.elevation",
     "sha256": "d0f8428c0b7562897ba08fb02670c47262f0468d86288a38354edd2cf4e4a097",
     "bytes": 159599
+   }
+  },
+  {
+   "id": "at-weyregg",
+   "name": "Attersee Golf Club Weyregg",
+   "country": "AT",
+   "location": [
+    47.89718,
+    13.577475
+   ],
+   "map": {
+    "file": "courses/at-weyregg.json",
+    "sha256": "f67a493e04d4daae80d01f43480f0e87f0c3d6ccf2f21d4eb0dc13f124ac3090",
+    "bytes": 26195
+   },
+   "elevation": {
+    "file": "courses/at-weyregg.elevation",
+    "sha256": "e0ee4c3ce4d3f85eb031cbf1af559006fc3adafc1ed821123c2d5f91472ad8d4",
+    "bytes": 81063
    }
   },
   {
