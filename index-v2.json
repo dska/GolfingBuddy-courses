@@ -4870,6 +4870,48 @@
    }
   },
   {
+   "id": "sk-hruba-borsa",
+   "name": "Green Resort Hrubá Borša",
+   "country": "SK",
+   "location": [
+    48.17578,
+    17.498708
+   ],
+   "map": {
+    "file": "courses/sk-hruba-borsa.json",
+    "sha256": "bd4deb97175335bfd8a778560d978708fac96d15c7588c236794717fb31bb2ec",
+    "bytes": 108217
+   }
+  },
+  {
+   "id": "sk-red-oak",
+   "name": "Red Oak Golf Club",
+   "country": "SK",
+   "location": [
+    48.338119,
+    18.015212
+   ],
+   "map": {
+    "file": "courses/sk-red-oak.json",
+    "sha256": "fa00b64ca33d96170413464ca99938678433cf30e94c7b0fb13f39268dc45b0c",
+    "bytes": 61262
+   }
+  },
+  {
+   "id": "sk-sedin",
+   "name": "Sedin Golf Resort",
+   "country": "SK",
+   "location": [
+    48.113649,
+    17.57792
+   ],
+   "map": {
+    "file": "courses/sk-sedin.json",
+    "sha256": "bd3077ea28b4f0c654bdfc1c15633275aa9fbf6ca71467f5f2cc2bc2145665c1",
+    "bytes": 184066
+   }
+  },
+  {
    "id": "sk-skalica",
    "name": "Golf Resort Skalica",
    "country": "SK",
@@ -4881,6 +4923,20 @@
     "file": "courses/sk-skalica.json",
     "sha256": "fdf2080267e98c2ffe59a8f39485ee8c7c018fbd7d88cf2fabf2731e9179c263",
     "bytes": 92059
+   }
+  },
+  {
+   "id": "sk-tale",
+   "name": "Gray Bear Golf Club Tále",
+   "country": "SK",
+   "location": [
+    48.870617,
+    19.594233
+   ],
+   "map": {
+    "file": "courses/sk-tale.json",
+    "sha256": "b6901cbc146e40f8297138b585cc2a4cc96578c0097815ae137da5417e17878a",
+    "bytes": 68176
    }
   }
  ]
