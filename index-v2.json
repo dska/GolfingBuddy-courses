@@ -1100,6 +1100,54 @@
    }
   },
   {
+   "id": "at-fruehling-lake",
+   "name": "Golfclub Frühling – LakeCourse",
+   "country": "AT",
+   "location": [
+    48.033673,
+    16.550525
+   ],
+   "venue": {
+    "id": "at-fruehling",
+    "name": "Golfclub Frühling",
+    "courseName": "LakeCourse"
+   },
+   "map": {
+    "file": "courses/at-fruehling-lake.json",
+    "sha256": "e694bd8964d7f4ca40347dab02ec4b712e572d7bd1e0880b4752ce96ebf9a614",
+    "bytes": 38455
+   },
+   "elevation": {
+    "file": "courses/at-fruehling-lake.elevation",
+    "sha256": "798e71283ded3814d206e58ffaa1a61857001730437fc22e73eef903f282fe1e",
+    "bytes": 63511
+   }
+  },
+  {
+   "id": "at-fruehling-night",
+   "name": "Golfclub Frühling – NightCourse",
+   "country": "AT",
+   "location": [
+    48.036592,
+    16.54493
+   ],
+   "venue": {
+    "id": "at-fruehling",
+    "name": "Golfclub Frühling",
+    "courseName": "NightCourse"
+   },
+   "map": {
+    "file": "courses/at-fruehling-night.json",
+    "sha256": "27039481cb7a536f0ed0b1078985e6a543ebd12af741ece5730db9500acfc80a",
+    "bytes": 31395
+   },
+   "elevation": {
+    "file": "courses/at-fruehling-night.elevation",
+    "sha256": "9f4168d182d3baea455dfed3d39ab9553a1258a742999be40ecb0917496879e0",
+    "bytes": 53854
+   }
+  },
+  {
    "id": "at-gastein",
    "name": "Golfclub Gastein",
    "country": "AT",
