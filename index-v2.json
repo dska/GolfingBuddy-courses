@@ -3139,6 +3139,25 @@
    }
   },
   {
+   "id": "at-wilder-kaiser",
+   "name": "Golfclub Wilder Kaiser Ellmau",
+   "country": "AT",
+   "location": [
+    47.518902,
+    12.301544
+   ],
+   "map": {
+    "file": "courses/at-wilder-kaiser.json",
+    "sha256": "0282fd4412be11374db075cb91d0cfc4258f7b34bb88c5c0bad3f48365cfd545",
+    "bytes": 187882
+   },
+   "elevation": {
+    "file": "courses/at-wilder-kaiser.elevation",
+    "sha256": "3ae1c4102d7da83144caf0df34840c7b9b4d3865f881c2f8f8aa39822887939d",
+    "bytes": 164015
+   }
+  },
+  {
    "id": "at-wildmoos",
    "name": "Golfclub Seefeld-Wildmoos",
    "country": "AT",
