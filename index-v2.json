@@ -3951,6 +3951,25 @@
    }
   },
   {
+   "id": "cz-semily",
+   "name": "Golf Club Semily",
+   "country": "CZ",
+   "location": [
+    50.598452,
+    15.357197
+   ],
+   "map": {
+    "file": "courses/cz-semily.json",
+    "sha256": "701d9315a7cc87f7f982816c69978d25a1026a34cae79889829fe8135e1a1cf3",
+    "bytes": 24986
+   },
+   "elevation": {
+    "file": "courses/cz-semily.elevation",
+    "sha256": "ba5582091252e32a07befbf4a9783eeaa3c96c19f89a4730c5a8119045997138",
+    "bytes": 39496
+   }
+  },
+  {
    "id": "cz-silherovice",
    "name": "Park Golf Club Ostrava – Šilheřovice",
    "country": "CZ",
