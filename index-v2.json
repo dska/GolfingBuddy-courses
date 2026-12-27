@@ -2781,6 +2781,25 @@
    }
   },
   {
+   "id": "cz-bechyne",
+   "name": "Golf Bechyně",
+   "country": "CZ",
+   "location": [
+    49.290213,
+    14.562767
+   ],
+   "map": {
+    "file": "courses/cz-bechyne.json",
+    "sha256": "803bd78336d01762c6e1c13661ba9363b1eda3ca6f1ce94efd37afd23f0735d4",
+    "bytes": 37884
+   },
+   "elevation": {
+    "file": "courses/cz-bechyne.elevation",
+    "sha256": "bcd36dc2dbed449625fb1722a84332041054a9e83742b2149c354c38ec24a3f3",
+    "bytes": 92668
+   }
+  },
+  {
    "id": "cz-benatky",
    "name": "Golf Resort Paradise Benátky nad Jizerou",
    "country": "CZ",
@@ -3114,6 +3133,25 @@
    }
   },
   {
+   "id": "cz-haje",
+   "name": "Golf Club Háje",
+   "country": "CZ",
+   "location": [
+    50.180815,
+    12.881479
+   ],
+   "map": {
+    "file": "courses/cz-haje.json",
+    "sha256": "5236b24888cc481357f1bd55c614a6f7afb5d785388d23b3377ecebe5cd0c77f",
+    "bytes": 79271
+   },
+   "elevation": {
+    "file": "courses/cz-haje.elevation",
+    "sha256": "d2b83359bc2455ed10a77c7b400728d7e007b252d919298ca930dff80e2afeb0",
+    "bytes": 59124
+   }
+  },
+  {
    "id": "cz-hluboka",
    "name": "Golf Club Hluboká nad Vltavou",
    "country": "CZ",
@@ -3263,6 +3301,25 @@
     "file": "courses/cz-kacov.elevation",
     "sha256": "3f51a1caa084342542df68559f8ff6b85667bcc2809df791b1a90536acd3992e",
     "bytes": 406199
+   }
+  },
+  {
+   "id": "cz-karlovy-vary-hipodrom",
+   "name": "Golf & Racing Club Karlovy Vary – Hipodrom",
+   "country": "CZ",
+   "location": [
+    50.222547,
+    12.834769
+   ],
+   "map": {
+    "file": "courses/cz-karlovy-vary-hipodrom.json",
+    "sha256": "0dcd08726134a822b96e7933be6e60cdb451032fbb3c47ed18fe4b1b99404daf",
+    "bytes": 96286
+   },
+   "elevation": {
+    "file": "courses/cz-karlovy-vary-hipodrom.elevation",
+    "sha256": "70ddfad6f6490b0a5b736ec581c7ace109ed00fe1b4b6f20f43a52207f44e2b6",
+    "bytes": 80697
    }
   },
   {
@@ -3609,6 +3666,25 @@
    }
   },
   {
+   "id": "cz-most",
+   "name": "I. Golf Club Most",
+   "country": "CZ",
+   "location": [
+    50.475749,
+    13.65315
+   ],
+   "map": {
+    "file": "courses/cz-most.json",
+    "sha256": "f661c546e5f34864ce619ae3d2cff583fb6304646557cbf21c485b7340d6d06b",
+    "bytes": 21119
+   },
+   "elevation": {
+    "file": "courses/cz-most.elevation",
+    "sha256": "c8bf8bb748fbb2d30c6224d68b65f5938c00a3119daa8358fd4a0d48abc94834",
+    "bytes": 54632
+   }
+  },
+  {
    "id": "cz-mstetice",
    "name": "Golf & Country Club Mstětice",
    "country": "CZ",
@@ -3666,6 +3742,25 @@
    }
   },
   {
+   "id": "cz-osycina",
+   "name": "Golf Klub Osyčina",
+   "country": "CZ",
+   "location": [
+    49.999202,
+    16.131225
+   ],
+   "map": {
+    "file": "courses/cz-osycina.json",
+    "sha256": "914058a05e7c79acd0224ca44db8ad29dd54cc29d12717de83d9b25f8b12b796",
+    "bytes": 17090
+   },
+   "elevation": {
+    "file": "courses/cz-osycina.elevation",
+    "sha256": "d74a36c7ebde02f5d5831fda0c21b52a052c1c3542f76f0c8481b77cbc263b90",
+    "bytes": 33251
+   }
+  },
+  {
    "id": "cz-pisek-kestrany",
    "name": "Golf Resort Písek (Kestřany)",
    "country": "CZ",
@@ -3720,6 +3815,25 @@
     "file": "courses/cz-podebrady.elevation",
     "sha256": "4938e136af565aa0d371877ec28bb2849e8e87da1713ccbae519781d02063a38",
     "bytes": 131132
+   }
+  },
+  {
+   "id": "cz-prosecne",
+   "name": "Golf & Country Club Prosečné",
+   "country": "CZ",
+   "location": [
+    50.571633,
+    15.68234
+   ],
+   "map": {
+    "file": "courses/cz-prosecne.json",
+    "sha256": "fcd4be9d6ccd7bf26afe7f02e9eb1c7e0b82e7c1056b6902cf859059d74c280f",
+    "bytes": 27171
+   },
+   "elevation": {
+    "file": "courses/cz-prosecne.elevation",
+    "sha256": "a913eb4f9b93478936ada7a1bfe23ab4f0be898f6c47d7abf4118c0c1e18ee4c",
+    "bytes": 69953
    }
   },
   {
@@ -3948,6 +4062,25 @@
     "file": "courses/cz-teplice.elevation",
     "sha256": "800b5962e00e37008afcfb1172dc408bcde7ffc6ebb6b56f445095992f4e3f6b",
     "bytes": 51463
+   }
+  },
+  {
+   "id": "cz-terezin",
+   "name": "Golf Kotlina Terezín",
+   "country": "CZ",
+   "location": [
+    50.5178,
+    14.146373
+   ],
+   "map": {
+    "file": "courses/cz-terezin.json",
+    "sha256": "ba7f15873f9bdc538e5910f9448467aeb88884b05cfca6772f0d9d2eb0902ac7",
+    "bytes": 42933
+   },
+   "elevation": {
+    "file": "courses/cz-terezin.elevation",
+    "sha256": "f5cda9bf4ef70379c73993ffbc2ba3d0cb2f8b8bf7ecaee5b297543b611fcc4b",
+    "bytes": 70908
    }
   },
   {
