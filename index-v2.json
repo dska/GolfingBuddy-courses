@@ -1172,6 +1172,25 @@
    }
   },
   {
+   "id": "at-hainburg",
+   "name": "Golfclub Hainburg",
+   "country": "AT",
+   "location": [
+    48.154876,
+    16.96791
+   ],
+   "map": {
+    "file": "courses/at-hainburg.json",
+    "sha256": "91b795f51e3d6ff69aaebcfdbe5b2a7ed575d5467a2c3ac7e6f120836f712959",
+    "bytes": 64611
+   },
+   "elevation": {
+    "file": "courses/at-hainburg.elevation",
+    "sha256": "89ba8656be9912029f80c57b3b0221840838de578a22ffaa7acddf48265fea3e",
+    "bytes": 128180
+   }
+  },
+  {
    "id": "at-hohetauern",
    "name": "Golfclub Nationalpark Hohe Tauern",
    "country": "AT",
@@ -1359,6 +1378,25 @@
     "file": "courses/at-kremstal.elevation",
     "sha256": "48c4c3aa1eae783dfeeb1d6abdf16a876778910d96d5f7e6c9834d0033b3077d",
     "bytes": 346508
+   }
+  },
+  {
+   "id": "at-lankowitz",
+   "name": "Golfclub Erzherzog Johann Maria Lankowitz",
+   "country": "AT",
+   "location": [
+    47.058669,
+    15.054112
+   ],
+   "map": {
+    "file": "courses/at-lankowitz.json",
+    "sha256": "14b1937c578a8fec2b453449314c1b99294513d2aab1b576c103548426c063fc",
+    "bytes": 57439
+   },
+   "elevation": {
+    "file": "courses/at-lankowitz.elevation",
+    "sha256": "a251cb8877282419867548c2ab0032b96371fc5242ed554207929f1815676eec",
+    "bytes": 103134
    }
   },
   {
@@ -2502,6 +2540,25 @@
     "file": "courses/at-traunsee.elevation",
     "sha256": "144e07921b313352beab841769b2b64f0106f3200e9181a70052f93468759e98",
     "bytes": 103414
+   }
+  },
+  {
+   "id": "at-trofaiach",
+   "name": "Golfclub Reiting Trofaiach",
+   "country": "AT",
+   "location": [
+    47.422784,
+    14.960863
+   ],
+   "map": {
+    "file": "courses/at-trofaiach.json",
+    "sha256": "e3e49046675d429c426075ccb8b60e3f19956def23ae5de7b84b88f55920d8c2",
+    "bytes": 81893
+   },
+   "elevation": {
+    "file": "courses/at-trofaiach.elevation",
+    "sha256": "f26d31253806d182c3ae7f1422b5527fbc030fd0aec69e72b452336e25fc9a8f",
+    "bytes": 223020
    }
   },
   {
