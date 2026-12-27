@@ -4813,6 +4813,25 @@
    }
   },
   {
+   "id": "it-rendena",
+   "name": "Golf Club Rendena",
+   "country": "IT",
+   "location": [
+    46.125138,
+    10.75969
+   ],
+   "map": {
+    "file": "courses/it-rendena.json",
+    "sha256": "65f752f84cc6c46039786c3307d9a42a6272c0aceeb788849a29e5758cf3a2b3",
+    "bytes": 54451
+   },
+   "elevation": {
+    "file": "courses/it-rendena.elevation",
+    "sha256": "467d0ccb8614a1e476bc1e4f4966e45afc66b91da2a0bb9a07db20e916f7a669",
+    "bytes": 94821
+   }
+  },
+  {
    "id": "sk-skalica",
    "name": "Golf Resort Skalica",
    "country": "SK",
