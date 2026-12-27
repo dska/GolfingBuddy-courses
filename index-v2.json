@@ -1253,6 +1253,25 @@
    }
   },
   {
+   "id": "at-grazer-murauen",
+   "name": "Golfclub Grazer MurAuen",
+   "country": "AT",
+   "location": [
+    47.012437,
+    15.469468
+   ],
+   "map": {
+    "file": "courses/at-grazer-murauen.json",
+    "sha256": "04a57394bf1cf6aa724a651270447fa058d4d914fed81a9dab73673cd2ca1357",
+    "bytes": 53703
+   },
+   "elevation": {
+    "file": "courses/at-grazer-murauen.elevation",
+    "sha256": "9fc78520b316d62602bb3004e264a09bcdb35700e1b3d337f3fe2309c1c2d5a3",
+    "bytes": 32782
+   }
+  },
+  {
    "id": "at-guntramsdorf",
    "name": "Golfclub Guntramsdorf",
    "country": "AT",
@@ -1336,6 +1355,54 @@
     "file": "courses/at-hainburg.elevation",
     "sha256": "89ba8656be9912029f80c57b3b0221840838de578a22ffaa7acddf48265fea3e",
     "bytes": 128180
+   }
+  },
+  {
+   "id": "at-haugschlag-waldviertel",
+   "name": "Golfresort Haugschlag – Waldviertel",
+   "country": "AT",
+   "location": [
+    48.995437,
+    15.048877
+   ],
+   "venue": {
+    "id": "at-golfresort-haugschlag",
+    "name": "Golfresort Haugschlag",
+    "courseName": "Waldviertel"
+   },
+   "map": {
+    "file": "courses/at-haugschlag-waldviertel.json",
+    "sha256": "60e2e0fe5ae82fa2a11cc77c9cf4196747520902c3aa28d775d1e032c4f8b7f2",
+    "bytes": 114773
+   },
+   "elevation": {
+    "file": "courses/at-haugschlag-waldviertel.elevation",
+    "sha256": "c16a4ffaf8a8abb54e99f879a480ff438f34804e9f3d6850ba5c027541fd20ce",
+    "bytes": 215255
+   }
+  },
+  {
+   "id": "at-haugschlag",
+   "name": "Golfresort Haugschlag – Haugschlag",
+   "country": "AT",
+   "location": [
+    49.002461,
+    15.054559
+   ],
+   "venue": {
+    "id": "at-golfresort-haugschlag",
+    "name": "Golfresort Haugschlag",
+    "courseName": "Haugschlag"
+   },
+   "map": {
+    "file": "courses/at-haugschlag.json",
+    "sha256": "adc47021eaca0beff4c2292c693b6f219a5024be556a007037a291513d9ac602",
+    "bytes": 101175
+   },
+   "elevation": {
+    "file": "courses/at-haugschlag.elevation",
+    "sha256": "bb0b0cb787ed83f2f7fa35fe7edb28e9e9c62dff396569d12ff6b2f16c7147c7",
+    "bytes": 223295
    }
   },
   {
@@ -2300,6 +2367,30 @@
    }
   },
   {
+   "id": "at-roemergolf-kornbichl",
+   "name": "Römergolf (Kornbichl Kurs)",
+   "country": "AT",
+   "location": [
+    47.860208,
+    13.187613
+   ],
+   "venue": {
+    "id": "at-gc-roemergolf",
+    "name": "Golfclub Römergolf",
+    "courseName": "Kornbichl Kurs"
+   },
+   "map": {
+    "file": "courses/at-roemergolf-kornbichl.json",
+    "sha256": "55cbf9c423e922907ba68ab87fce4c467c1ee9ea2283e2a06c01c5ce138a5d6f",
+    "bytes": 26859
+   },
+   "elevation": {
+    "file": "courses/at-roemergolf-kornbichl.elevation",
+    "sha256": "6f442b1f952602c9ade6705c3ccdc7e971977d2c042bcb11c90b63c4c9e7f41c",
+    "bytes": 38495
+   }
+  },
+  {
    "id": "at-roemergolf",
    "name": "Römergolf (Panorama Kurs)",
    "country": "AT",
@@ -2307,10 +2398,15 @@
     47.865496,
     13.197194
    ],
+   "venue": {
+    "id": "at-gc-roemergolf",
+    "name": "Golfclub Römergolf",
+    "courseName": "Panorama Kurs"
+   },
    "map": {
     "file": "courses/at-roemergolf.json",
-    "sha256": "2414f6ad748081c379d3d309702ebbc9adc5f1a6b623326a07da7b4bac478ce5",
-    "bytes": 45384
+    "sha256": "37a8641c0841ebdc789dcec925c5a662dc47cd6cd81c5cb05b5fa2914afc4c1a",
+    "bytes": 45476
    },
    "elevation": {
     "file": "courses/at-roemergolf.elevation",
@@ -2497,6 +2593,25 @@
     "file": "courses/at-seltenheim.elevation",
     "sha256": "ec1cdaec52eeb430cace1435596f8483051bbcc36b867033bb7784fed3f2751a",
     "bytes": 121170
+   }
+  },
+  {
+   "id": "at-semmering",
+   "name": "Golfclub Semmering",
+   "country": "AT",
+   "location": [
+    47.643581,
+    15.813434
+   ],
+   "map": {
+    "file": "courses/at-semmering.json",
+    "sha256": "681de8e693e320baa8bc61f431a44fba5479ab2332722cefe48745cd588ced82",
+    "bytes": 15903
+   },
+   "elevation": {
+    "file": "courses/at-semmering.elevation",
+    "sha256": "cc58a8163a953c98ecc7f94464e107914b72f5613f1485d70b4f4c0a2f20cfbc",
+    "bytes": 25294
    }
   },
   {
