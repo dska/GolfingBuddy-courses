@@ -1505,6 +1505,25 @@
    }
   },
   {
+   "id": "at-luftenberg",
+   "name": "Linzer Golfclub Luftenberg",
+   "country": "AT",
+   "location": [
+    48.272349,
+    14.418124
+   ],
+   "map": {
+    "file": "courses/at-luftenberg.json",
+    "sha256": "558600c998ef114cece327bd06ecd2729dc27d00f08ca721a85a19b0a9049996",
+    "bytes": 80677
+   },
+   "elevation": {
+    "file": "courses/at-luftenberg.elevation",
+    "sha256": "2c22ead159915121301f51caf256d343acb9a8ab0c1536d7fce4505a12350e99",
+    "bytes": 96694
+   }
+  },
+  {
    "id": "at-lungau",
    "name": "Golfclub Lungau/Katschberg",
    "country": "AT",
@@ -1845,6 +1864,25 @@
     "file": "courses/at-murstaetten.elevation",
     "sha256": "61519de082c48c609c6b8b6c2737c9ebdfb58d1c5bc63fc9af505a92c714569f",
     "bytes": 132260
+   }
+  },
+  {
+   "id": "at-murtal",
+   "name": "Golfclub Murtal",
+   "country": "AT",
+   "location": [
+    47.226916,
+    14.784138
+   ],
+   "map": {
+    "file": "courses/at-murtal.json",
+    "sha256": "03861b6dd25119d1bb8435a5546b5a88798fce9887aa528a279ccd5ae805b2d3",
+    "bytes": 82264
+   },
+   "elevation": {
+    "file": "courses/at-murtal.elevation",
+    "sha256": "0d27edd2af0435a627fad3878cd87705b463c8a6659988196ee170bda6aba046",
+    "bytes": 120212
    }
   },
   {
@@ -2654,6 +2692,25 @@
     "file": "courses/at-wildmoos.elevation",
     "sha256": "cc5b88ff6d30d231c1ba6b377a8148ba33fd359be35228c82b8ea6c906ff89aa",
     "bytes": 172087
+   }
+  },
+  {
+   "id": "at-windischgarsten",
+   "name": "Golfclub Dilly Windischgarsten",
+   "country": "AT",
+   "location": [
+    47.711482,
+    14.349598
+   ],
+   "map": {
+    "file": "courses/at-windischgarsten.json",
+    "sha256": "ed575cf4a41882260796be7d1ea6285a37b674dae571640bd928f95a623eb8d5",
+    "bytes": 68472
+   },
+   "elevation": {
+    "file": "courses/at-windischgarsten.elevation",
+    "sha256": "070c3638267bc476f4ba25cca0f9a6d1a30c71cde937f37fbe006a18bc581647",
+    "bytes": 283055
    }
   },
   {
