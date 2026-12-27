@@ -658,6 +658,25 @@
    }
   },
   {
+   "id": "at-brandlhof",
+   "name": "Golfclub Gut Brandlhof",
+   "country": "AT",
+   "location": [
+    47.484397,
+    12.823348
+   ],
+   "map": {
+    "file": "courses/at-brandlhof.json",
+    "sha256": "14bd2407fb56c25126668eb1e1f80ef67ee540914ae9f3e6ca70fd32f8ae6dac",
+    "bytes": 96392
+   },
+   "elevation": {
+    "file": "courses/at-brandlhof.elevation",
+    "sha256": "755ab4033518c44ffc829fc68399218b6087652a9307c7a5b31d60f546e5a975",
+    "bytes": 353151
+   }
+  },
+  {
    "id": "at-bregenzerwald",
    "name": "Golfpark Bregenzerwald (Riefensberg-Sulzberg)",
    "country": "AT",
@@ -1164,6 +1183,25 @@
     "file": "courses/at-gastein.elevation",
     "sha256": "2720bae74c65a48fec257bafe91bbb5f56f8507caa5a0f7203b3657e7b6a2227",
     "bytes": 364436
+   }
+  },
+  {
+   "id": "at-golfmaxx",
+   "name": "Golfclub GolfMaxX",
+   "country": "AT",
+   "location": [
+    48.325422,
+    16.337649
+   ],
+   "map": {
+    "file": "courses/at-golfmaxx.json",
+    "sha256": "d955eee796f067c42ccb1eccd919f6c73bdfa8ec55346d260911199f5c0ed4d1",
+    "bytes": 26748
+   },
+   "elevation": {
+    "file": "courses/at-golfmaxx.elevation",
+    "sha256": "00bf4056d5258bc1e38d1b9329f57562aa2d30c812df905d738873bebddbf008",
+    "bytes": 35791
    }
   },
   {
@@ -1862,6 +1900,25 @@
    }
   },
   {
+   "id": "at-montafon",
+   "name": "Golfclub Montafon",
+   "country": "AT",
+   "location": [
+    47.065637,
+    9.92616
+   ],
+   "map": {
+    "file": "courses/at-montafon.json",
+    "sha256": "68dabe4b214adbb5f4ee3dcccea50cbd07e7033ad01b010ad7cbb10d0744d235",
+    "bytes": 29586
+   },
+   "elevation": {
+    "file": "courses/at-montafon.elevation",
+    "sha256": "dcc0eb7ca80ecdc6ef03c3bb70a6e9537996fc869ea3c474fa3810fa5b5ec9df",
+    "bytes": 81831
+   }
+  },
+  {
    "id": "at-montfort",
    "name": "Golfclub Montfort Rankweil",
    "country": "AT",
@@ -2386,6 +2443,25 @@
    }
   },
   {
+   "id": "at-schwechat",
+   "name": "Golfclub Schwechat",
+   "country": "AT",
+   "location": [
+    48.129013,
+    16.495748
+   ],
+   "map": {
+    "file": "courses/at-schwechat.json",
+    "sha256": "46d27d1ee00afb4b667db8906a91b8a2138b507e761f84edbe9ceee2ecbabd56",
+    "bytes": 47404
+   },
+   "elevation": {
+    "file": "courses/at-schwechat.elevation",
+    "sha256": "358d67f8f57a93a80f0c8a67c89ee323c907555b576e5f84e3c5615448586318",
+    "bytes": 69654
+   }
+  },
+  {
    "id": "at-seefeld",
    "name": "Golfclub Seefeld-Reith",
    "country": "AT",
@@ -2669,6 +2745,25 @@
     "file": "courses/at-trofaiach.elevation",
     "sha256": "f26d31253806d182c3ae7f1422b5527fbc030fd0aec69e72b452336e25fc9a8f",
     "bytes": 223020
+   }
+  },
+  {
+   "id": "at-tuttendoerfl",
+   "name": "Golfclub Tuttendörfl",
+   "country": "AT",
+   "location": [
+    48.325418,
+    16.343807
+   ],
+   "map": {
+    "file": "courses/at-tuttendoerfl.json",
+    "sha256": "f1258db56c312f9fadc2bdbd6b42581897db3f67a94959c44ee68e4b4aa94653",
+    "bytes": 48473
+   },
+   "elevation": {
+    "file": "courses/at-tuttendoerfl.elevation",
+    "sha256": "617d0e1e52f5d6d82bff8800135e20e812b6d5608de2a9f5a507fd5aee22aae0",
+    "bytes": 49813
    }
   },
   {
