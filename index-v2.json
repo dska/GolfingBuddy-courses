@@ -905,6 +905,25 @@
    }
   },
   {
+   "id": "at-drosendorf",
+   "name": "Golfclub Thayatal-Drosendorf",
+   "country": "AT",
+   "location": [
+    48.874198,
+    15.597779
+   ],
+   "map": {
+    "file": "courses/at-drosendorf.json",
+    "sha256": "ce5abb0cb2c28b94dcca69bf15d60a3ebcb34dfb9020755d509e86df162e2e38",
+    "bytes": 47426
+   },
+   "elevation": {
+    "file": "courses/at-drosendorf.elevation",
+    "sha256": "fab2c2b2139c53d57f502e01a339a3c4cbc0ef155c6b1c12b10142c56a42e7dd",
+    "bytes": 52091
+   }
+  },
+  {
    "id": "at-ebreichsdorf",
    "name": "Golfclub Schloss Ebreichsdorf",
    "country": "AT",
@@ -2431,6 +2450,25 @@
     "file": "courses/at-radstadt.elevation",
     "sha256": "31823d05a898b960ac8aa55f0746f608e3fbf383918b62396d2847db547d3569",
     "bytes": 139575
+   }
+  },
+  {
+   "id": "at-richardhof",
+   "name": "City and Country Club Richardhof",
+   "country": "AT",
+   "location": [
+    48.056324,
+    16.273193
+   ],
+   "map": {
+    "file": "courses/at-richardhof.json",
+    "sha256": "6b87939f323aa78faf13c39fc37854379a59c0999ff0f65191b2cfe8562a313f",
+    "bytes": 24900
+   },
+   "elevation": {
+    "file": "courses/at-richardhof.elevation",
+    "sha256": "52ba455005bf06bfc72e63e10795807844d83360659c2f6802a97f63511cf978",
+    "bytes": 56626
    }
   },
   {
