@@ -392,6 +392,25 @@
    }
   },
   {
+   "id": "at-alpendorf",
+   "name": "OPEN GOLF St. Johann Alpendorf",
+   "country": "AT",
+   "location": [
+    47.381636,
+    13.217063
+   ],
+   "map": {
+    "file": "courses/at-alpendorf.json",
+    "sha256": "2f9f1bbf74c8b1e830b9c2ee756c67f0df71b3a032e2a23d25b9bba5395eef69",
+    "bytes": 46753
+   },
+   "elevation": {
+    "file": "courses/at-alpendorf.elevation",
+    "sha256": "53af5c07d379e1ef512844a38b01ead4b3c19a7cf6d966c3965fcb62f6c08a23",
+    "bytes": 81359
+   }
+  },
+  {
    "id": "at-altentann",
    "name": "Golf & Country Club Gut Altentann",
    "country": "AT",
@@ -560,6 +579,25 @@
     "file": "courses/at-bkk.elevation",
     "sha256": "cdd9e8ebbc137978fcaf9277f6107a1935e9157ca3d9bf363f727c998328c456",
     "bytes": 255032
+   }
+  },
+  {
+   "id": "at-bludenz-braz",
+   "name": "Golfclub Bludenz-Braz",
+   "country": "AT",
+   "location": [
+    47.151484,
+    9.883209
+   ],
+   "map": {
+    "file": "courses/at-bludenz-braz.json",
+    "sha256": "d3a0fd03347d0c3ecfb92f76e022922d4df2158a75a72746005a5a4a4ea2078a",
+    "bytes": 55811
+   },
+   "elevation": {
+    "file": "courses/at-bludenz-braz.elevation",
+    "sha256": "bbd4c55e5e232746c59023d407f0383882f222d469eefb86c0fb0219cdfbda7d",
+    "bytes": 101829
    }
   },
   {
@@ -1035,6 +1073,30 @@
     "file": "courses/at-freiberg.elevation",
     "sha256": "78059eeed9b98698e79baff3a4e9ea9e0c9c493d362fac21aaeb2d1860fee7e3",
     "bytes": 268535
+   }
+  },
+  {
+   "id": "at-fruehling-day",
+   "name": "Golfclub Frühling – DayCourse",
+   "country": "AT",
+   "location": [
+    48.036332,
+    16.542939
+   ],
+   "venue": {
+    "id": "at-fruehling",
+    "name": "Golfclub Frühling",
+    "courseName": "DayCourse"
+   },
+   "map": {
+    "file": "courses/at-fruehling-day.json",
+    "sha256": "86f6646f03909c415aa177c4c2bd0c05f30a9a9a0a25e7f6661e9d391774dff1",
+    "bytes": 88826
+   },
+   "elevation": {
+    "file": "courses/at-fruehling-day.elevation",
+    "sha256": "4e97e50d50b891daca93ae95d2a0825d3160e8c04f931dafdfb9a2aa21047dfe",
+    "bytes": 146470
    }
   },
   {
