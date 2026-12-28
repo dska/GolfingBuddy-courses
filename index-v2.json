@@ -4889,6 +4889,25 @@
    }
   },
   {
+   "id": "sk-black-river",
+   "name": "Black River Golf Resort Bernolákovo",
+   "country": "SK",
+   "location": [
+    48.199801,
+    17.282363
+   ],
+   "map": {
+    "file": "courses/sk-black-river.json",
+    "sha256": "415c41710985356c153cfbd24f8711e8105b7c1eb4a67545c7349a632249d845",
+    "bytes": 85677
+   },
+   "elevation": {
+    "file": "courses/sk-black-river.elevation",
+    "sha256": "d5cfdeb9946ccb437828848aaac6be276092fb61a6ba7c013f5a63a734e8f750",
+    "bytes": 161988
+   }
+  },
+  {
    "id": "sk-black-stork",
    "name": "Black Stork Golf Resort",
    "country": "SK",
@@ -4905,6 +4924,25 @@
     "file": "courses/sk-black-stork.elevation",
     "sha256": "9c3c20188d79f1c26b4da9b8d5d53e994bdbaf874a8d29058f52116802c13164",
     "bytes": 318432
+   }
+  },
+  {
+   "id": "sk-bojnice",
+   "name": "Golf Club Scotland Bojnice",
+   "country": "SK",
+   "location": [
+    48.725828,
+    18.636194
+   ],
+   "map": {
+    "file": "courses/sk-bojnice.json",
+    "sha256": "e0d29055bee53e8358c72b58213cdd45e15a0603db0afd217125bcd79a5328f3",
+    "bytes": 13148
+   },
+   "elevation": {
+    "file": "courses/sk-bojnice.elevation",
+    "sha256": "d1b20b36f08d6476267530d5768061684ff9e34601ee572a266d940f41e230e8",
+    "bytes": 41980
    }
   },
   {
@@ -4943,6 +4981,25 @@
     "file": "courses/sk-mala-ida.elevation",
     "sha256": "abb288d35c9f998ac0af547029e617e2a9ddd673bce5024e374919e3fcb83d03",
     "bytes": 58540
+   }
+  },
+  {
+   "id": "sk-piestany",
+   "name": "Piešťany Golf Club",
+   "country": "SK",
+   "location": [
+    48.596537,
+    17.847974
+   ],
+   "map": {
+    "file": "courses/sk-piestany.json",
+    "sha256": "876b2ac3f35d7b628c1c20f12b1cea39748d90b2d1632f2b4e5e604b6f252cdb",
+    "bytes": 21665
+   },
+   "elevation": {
+    "file": "courses/sk-piestany.elevation",
+    "sha256": "60254ec7c2a8cb0b28212cfde63151e0cfae861a3ba15924d132ed5f191e7ef3",
+    "bytes": 29755
    }
   },
   {
@@ -5038,6 +5095,25 @@
     "file": "courses/sk-tale.elevation",
     "sha256": "3760164ce29d75355a9b169481383fa1a10d0bc815c7391bdc45f4dbc2273ab0",
     "bytes": 135875
+   }
+  },
+  {
+   "id": "sk-trencin",
+   "name": "Pinkbay Trenčín",
+   "country": "SK",
+   "location": [
+    48.883249,
+    18.018266
+   ],
+   "map": {
+    "file": "courses/sk-trencin.json",
+    "sha256": "3d29eff3c7022227df5379413b358cc0d58080a047891109f9058a791a38d4d0",
+    "bytes": 31274
+   },
+   "elevation": {
+    "file": "courses/sk-trencin.elevation",
+    "sha256": "46e6c0e42f2a1262ae8dd56a7cb7efbcb0599a60745d7782f78ec07c6dd93d6b",
+    "bytes": 44628
    }
   },
   {
