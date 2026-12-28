@@ -4908,6 +4908,25 @@
    }
   },
   {
+   "id": "de-bayerwald-poppenreut",
+   "name": "Golf- und Landclub Bayerwald Poppenreut",
+   "country": "DE",
+   "location": [
+    48.741286,
+    13.667035
+   ],
+   "map": {
+    "file": "courses/de-bayerwald-poppenreut.json",
+    "sha256": "d6e67f1bfc3469c9bd13da5c8100e3d3e96feee2bcfe15c9c6dc9b3c9937180a",
+    "bytes": 43272
+   },
+   "elevation": {
+    "file": "courses/de-bayerwald-poppenreut.elevation",
+    "sha256": "d891d8f71f68ff8ff17a75deaa06fcc57310e0026cca105cc95fa4344922b3b6",
+    "bytes": 235249
+   }
+  },
+  {
    "id": "de-berchtesgadener-land",
    "name": "Golfclub Berchtesgadener Land",
    "country": "DE",
@@ -4924,6 +4943,63 @@
     "file": "courses/de-berchtesgadener-land.elevation",
     "sha256": "1c8e40fbaf7940ee82c5d99715d20147d23ddd14a9faed5537b52ce651e753ca",
     "bytes": 147105
+   }
+  },
+  {
+   "id": "de-deggendorf",
+   "name": "Deggendorfer Golfclub",
+   "country": "DE",
+   "location": [
+    48.879209,
+    13.083708
+   ],
+   "map": {
+    "file": "courses/de-deggendorf.json",
+    "sha256": "fac25b9cef020c898e47152e20f8cfe48bbdfd8d5d8516c88a724ec81e8967c2",
+    "bytes": 51449
+   },
+   "elevation": {
+    "file": "courses/de-deggendorf.elevation",
+    "sha256": "af3fdde018f75440d9059f89e2135d2f461de4950f06a441ab3cd16164045df1",
+    "bytes": 119784
+   }
+  },
+  {
+   "id": "de-griesbach-beckenbauer",
+   "name": "Bad Griesbach Beckenbauer Golf Course",
+   "country": "DE",
+   "location": [
+    48.410924,
+    13.197355
+   ],
+   "map": {
+    "file": "courses/de-griesbach-beckenbauer.json",
+    "sha256": "c1af4a0bdf258182c524d64b1e962f5abbc9a17b00de256632ee4800fec35a6e",
+    "bytes": 111295
+   },
+   "elevation": {
+    "file": "courses/de-griesbach-beckenbauer.elevation",
+    "sha256": "ee4e5f80d49423634f87a99b496063b54ddda60b5b67ad216d3bd357cd0742b4",
+    "bytes": 153742
+   }
+  },
+  {
+   "id": "de-ruhpolding",
+   "name": "Golfclub Ruhpolding",
+   "country": "DE",
+   "location": [
+    47.750028,
+    12.669404
+   ],
+   "map": {
+    "file": "courses/de-ruhpolding.json",
+    "sha256": "cd9e2db5ac0e164b719b7a01684510cf7c0f5773b22e48bccc35cad80e596aa7",
+    "bytes": 65226
+   },
+   "elevation": {
+    "file": "courses/de-ruhpolding.elevation",
+    "sha256": "ce4478d8eeab7dd72d39b7a3e32fd0d88cf647c042acabac902dcb19e427908b",
+    "bytes": 208369
    }
   },
   {
