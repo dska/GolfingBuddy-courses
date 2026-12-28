@@ -4881,6 +4881,11 @@
     "file": "courses/sk-alpinka.json",
     "sha256": "d6cdb9db37192d7b94b135562022c0f6c5658777016c50fe8e12414754171f6d",
     "bytes": 26076
+   },
+   "elevation": {
+    "file": "courses/sk-alpinka.elevation",
+    "sha256": "49b23c347de93605da796dd3ad0125afb7192660656d287cd1f7eafef1e17c75",
+    "bytes": 103500
    }
   },
   {
@@ -4895,6 +4900,11 @@
     "file": "courses/sk-black-stork.json",
     "sha256": "fcfadaefa5f95f95567427b25095de84cc1529dcb91a74909597f744a5a61689",
     "bytes": 128775
+   },
+   "elevation": {
+    "file": "courses/sk-black-stork.elevation",
+    "sha256": "9c3c20188d79f1c26b4da9b8d5d53e994bdbaf874a8d29058f52116802c13164",
+    "bytes": 318432
    }
   },
   {
@@ -4909,6 +4919,11 @@
     "file": "courses/sk-hruba-borsa.json",
     "sha256": "bd4deb97175335bfd8a778560d978708fac96d15c7588c236794717fb31bb2ec",
     "bytes": 108217
+   },
+   "elevation": {
+    "file": "courses/sk-hruba-borsa.elevation",
+    "sha256": "a5ebc5ff0c73911a271f1de6e8afed4b6eab4cd243f17ebf8195a234d37ac991",
+    "bytes": 170845
    }
   },
   {
@@ -4923,6 +4938,11 @@
     "file": "courses/sk-mala-ida.json",
     "sha256": "93c02080c14e9ef80e34680372d435bb6f67fe49e2ae35a67ac783ae89b56220",
     "bytes": 42191
+   },
+   "elevation": {
+    "file": "courses/sk-mala-ida.elevation",
+    "sha256": "abb288d35c9f998ac0af547029e617e2a9ddd673bce5024e374919e3fcb83d03",
+    "bytes": 58540
    }
   },
   {
@@ -4937,6 +4957,11 @@
     "file": "courses/sk-red-oak.json",
     "sha256": "fa00b64ca33d96170413464ca99938678433cf30e94c7b0fb13f39268dc45b0c",
     "bytes": 61262
+   },
+   "elevation": {
+    "file": "courses/sk-red-oak.elevation",
+    "sha256": "8562a7b5c135c91cf707efcf66e6233f7eb3df480abe137322ba6be5d8c043d4",
+    "bytes": 249703
    }
   },
   {
@@ -4951,6 +4976,11 @@
     "file": "courses/sk-royal-valley.json",
     "sha256": "fac79a133cd3d10262423b71af68f3fb3fb140834952f9c71bd5d954d751d560",
     "bytes": 42714
+   },
+   "elevation": {
+    "file": "courses/sk-royal-valley.elevation",
+    "sha256": "a276b4c08f98f23afb41347945ce7fd2cf24452753418bd70df1f011b2ef60fc",
+    "bytes": 51183
    }
   },
   {
@@ -4965,6 +4995,11 @@
     "file": "courses/sk-sedin.json",
     "sha256": "bd3077ea28b4f0c654bdfc1c15633275aa9fbf6ca71467f5f2cc2bc2145665c1",
     "bytes": 184066
+   },
+   "elevation": {
+    "file": "courses/sk-sedin.elevation",
+    "sha256": "eae17f1bcdd298607f779db7b8661f247e87c682f61589f317d79a5c00af1e6d",
+    "bytes": 156820
    }
   },
   {
@@ -4979,6 +5014,11 @@
     "file": "courses/sk-skalica.json",
     "sha256": "fdf2080267e98c2ffe59a8f39485ee8c7c018fbd7d88cf2fabf2731e9179c263",
     "bytes": 92059
+   },
+   "elevation": {
+    "file": "courses/sk-skalica.elevation",
+    "sha256": "98fb6e0b4cb49f054cc40abce0a027c8be89f14efbaba31ef1d4f4b34191b7c1",
+    "bytes": 289333
    }
   },
   {
@@ -4993,6 +5033,11 @@
     "file": "courses/sk-tale.json",
     "sha256": "b6901cbc146e40f8297138b585cc2a4cc96578c0097815ae137da5417e17878a",
     "bytes": 68176
+   },
+   "elevation": {
+    "file": "courses/sk-tale.elevation",
+    "sha256": "3760164ce29d75355a9b169481383fa1a10d0bc815c7391bdc45f4dbc2273ab0",
+    "bytes": 135875
    }
   },
   {
@@ -5007,6 +5052,11 @@
     "file": "courses/sk-tri-duby.json",
     "sha256": "74e5defadd25aec52194892277a4fec7cac696264538784e259d634aee799459",
     "bytes": 40711
+   },
+   "elevation": {
+    "file": "courses/sk-tri-duby.elevation",
+    "sha256": "4920852d232649def22b12b2006188f6c18d2de62b8e9d48ed7bb589dba3214b",
+    "bytes": 73852
    }
   }
  ]
