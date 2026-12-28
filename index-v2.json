@@ -4889,6 +4889,44 @@
    }
   },
   {
+   "id": "de-bad-fuessing-kirchham",
+   "name": "Thermengolf Bad Füssing-Kirchham",
+   "country": "DE",
+   "location": [
+    48.341734,
+    13.285172
+   ],
+   "map": {
+    "file": "courses/de-bad-fuessing-kirchham.json",
+    "sha256": "e5e973ed4f13acb6e8a6a092b76f3c5baa8e4f88c9fe403def83a332ecf9d616",
+    "bytes": 45017
+   },
+   "elevation": {
+    "file": "courses/de-bad-fuessing-kirchham.elevation",
+    "sha256": "84d386f2a3952ce4ad72ae4cc010a63929e43634c7da7c49645a40294f335bd3",
+    "bytes": 232346
+   }
+  },
+  {
+   "id": "de-berchtesgadener-land",
+   "name": "Golfclub Berchtesgadener Land",
+   "country": "DE",
+   "location": [
+    47.844967,
+    12.911264
+   ],
+   "map": {
+    "file": "courses/de-berchtesgadener-land.json",
+    "sha256": "9ead3d4968ef5f6d6d032e1d1085e26d52f592410436df5636a95764db74c34a",
+    "bytes": 88044
+   },
+   "elevation": {
+    "file": "courses/de-berchtesgadener-land.elevation",
+    "sha256": "1c8e40fbaf7940ee82c5d99715d20147d23ddd14a9faed5537b52ce651e753ca",
+    "bytes": 147105
+   }
+  },
+  {
    "id": "hu-sonnengolf",
    "name": "Sonnengolf Lutzmannsburg-Zsira",
    "country": "HU",
