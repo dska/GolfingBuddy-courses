@@ -5134,6 +5134,25 @@
     "sha256": "4920852d232649def22b12b2006188f6c18d2de62b8e9d48ed7bb589dba3214b",
     "bytes": 73852
    }
+  },
+  {
+   "id": "sk-white-eurovalley",
+   "name": "White Eurovalley Golf Resort",
+   "country": "SK",
+   "location": [
+    48.404249,
+    17.027924
+   ],
+   "map": {
+    "file": "courses/sk-white-eurovalley.json",
+    "sha256": "493d3bc3c637a261bb56566a430080d42dff3862c5e785cd7c98c4863f7fc8e2",
+    "bytes": 83561
+   },
+   "elevation": {
+    "file": "courses/sk-white-eurovalley.elevation",
+    "sha256": "6d66320e15f10523a8ee530e890dfea8706295e524ccefe6b03c50c48f4dd9aa",
+    "bytes": 123740
+   }
   }
  ]
 }
