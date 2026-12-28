@@ -1539,6 +1539,25 @@
    }
   },
   {
+   "id": "at-kaltenhausen",
+   "name": "Golfclub Pischelsdorf-Kaltenhausen",
+   "country": "AT",
+   "location": [
+    48.127015,
+    13.116888
+   ],
+   "map": {
+    "file": "courses/at-kaltenhausen.json",
+    "sha256": "bd820a3a266f32b1ac2b2d8a14daab9a7e9a3b5ce1c1922d6528e3c470a234a3",
+    "bytes": 69464
+   },
+   "elevation": {
+    "file": "courses/at-kaltenhausen.elevation",
+    "sha256": "4dd7d4e0a36cfde877fe8126e95b23f62fa4a3f1e2a946cb90aae49bce74dee6",
+    "bytes": 96887
+   }
+  },
+  {
    "id": "at-kitzbuehel",
    "name": "Golfclub Kitzbühel (Kaps)",
    "country": "AT",
@@ -2450,6 +2469,25 @@
     "file": "courses/at-radstadt.elevation",
     "sha256": "31823d05a898b960ac8aa55f0746f608e3fbf383918b62396d2847db547d3569",
     "bytes": 139575
+   }
+  },
+  {
+   "id": "at-reit-im-winkl",
+   "name": "Golfclub Reit im Winkl-Kössen",
+   "country": "AT",
+   "location": [
+    47.673714,
+    12.447046
+   ],
+   "map": {
+    "file": "courses/at-reit-im-winkl.json",
+    "sha256": "47e7717466ab7227a55f1f6c3addc73b5837bae016d30cd41544aeee4afbe2f3",
+    "bytes": 68508
+   },
+   "elevation": {
+    "file": "courses/at-reit-im-winkl.elevation",
+    "sha256": "fefcdec45f9e37c3029610c3d7d576a43523e1a77eb206c484715d6fbd0dd6a6",
+    "bytes": 237209
    }
   },
   {
@@ -4848,6 +4886,20 @@
     "file": "courses/cz-zbraslav.elevation",
     "sha256": "cefffdbe10de851c6080261dbe3a6a304f1f181efbca00eff651b47a492b328c",
     "bytes": 200853
+   }
+  },
+  {
+   "id": "hu-sonnengolf",
+   "name": "Sonnengolf Lutzmannsburg-Zsira",
+   "country": "HU",
+   "location": [
+    47.458003,
+    16.665189
+   ],
+   "map": {
+    "file": "courses/hu-sonnengolf.json",
+    "sha256": "d2b3ee910ce0bfa0720543c31013492167dee9ad94130f6d63db5aab02a05b24",
+    "bytes": 51725
    }
   },
   {
