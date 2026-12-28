@@ -4870,6 +4870,34 @@
    }
   },
   {
+   "id": "sk-alpinka",
+   "name": "Golf Alpinka Košice",
+   "country": "SK",
+   "location": [
+    48.769669,
+    21.171862
+   ],
+   "map": {
+    "file": "courses/sk-alpinka.json",
+    "sha256": "d6cdb9db37192d7b94b135562022c0f6c5658777016c50fe8e12414754171f6d",
+    "bytes": 26076
+   }
+  },
+  {
+   "id": "sk-black-stork",
+   "name": "Black Stork Golf Resort",
+   "country": "SK",
+   "location": [
+    49.14073,
+    20.337766
+   ],
+   "map": {
+    "file": "courses/sk-black-stork.json",
+    "sha256": "fcfadaefa5f95f95567427b25095de84cc1529dcb91a74909597f744a5a61689",
+    "bytes": 128775
+   }
+  },
+  {
    "id": "sk-hruba-borsa",
    "name": "Green Resort Hrubá Borša",
    "country": "SK",
@@ -4884,6 +4912,20 @@
    }
   },
   {
+   "id": "sk-mala-ida",
+   "name": "Red Fox Golf Club Malá Ida",
+   "country": "SK",
+   "location": [
+    48.663892,
+    21.172345
+   ],
+   "map": {
+    "file": "courses/sk-mala-ida.json",
+    "sha256": "93c02080c14e9ef80e34680372d435bb6f67fe49e2ae35a67ac783ae89b56220",
+    "bytes": 42191
+   }
+  },
+  {
    "id": "sk-red-oak",
    "name": "Red Oak Golf Club",
    "country": "SK",
@@ -4895,6 +4937,20 @@
     "file": "courses/sk-red-oak.json",
     "sha256": "fa00b64ca33d96170413464ca99938678433cf30e94c7b0fb13f39268dc45b0c",
     "bytes": 61262
+   }
+  },
+  {
+   "id": "sk-royal-valley",
+   "name": "Royal Valley Golf Club",
+   "country": "SK",
+   "location": [
+    49.142232,
+    20.386975
+   ],
+   "map": {
+    "file": "courses/sk-royal-valley.json",
+    "sha256": "fac79a133cd3d10262423b71af68f3fb3fb140834952f9c71bd5d954d751d560",
+    "bytes": 42714
    }
   },
   {
@@ -4937,6 +4993,20 @@
     "file": "courses/sk-tale.json",
     "sha256": "b6901cbc146e40f8297138b585cc2a4cc96578c0097815ae137da5417e17878a",
     "bytes": 68176
+   }
+  },
+  {
+   "id": "sk-tri-duby",
+   "name": "Tri Duby Golf Resort",
+   "country": "SK",
+   "location": [
+    48.636873,
+    19.146123
+   ],
+   "map": {
+    "file": "courses/sk-tri-duby.json",
+    "sha256": "74e5defadd25aec52194892277a4fec7cac696264538784e259d634aee799459",
+    "bytes": 40711
    }
   }
  ]
