@@ -5269,6 +5269,25 @@
    }
   },
   {
+   "id": "es-la-zagaleta-old",
+   "name": "La Zagaleta – Old Course",
+   "country": "ES",
+   "location": [
+    36.532265,
+    -5.028886
+   ],
+   "map": {
+    "file": "courses/es-la-zagaleta-old.json",
+    "sha256": "060e98e8cc7dc36967652f095d5a059c48ed0169690a9b06469a889c82f40557",
+    "bytes": 126098
+   },
+   "elevation": {
+    "file": "courses/es-la-zagaleta-old.elevation",
+    "sha256": "9489992b7bee4dc5ed7b4c224ffd90921aa724bf5dc096142d91dd7efdee60ed",
+    "bytes": 204012
+   }
+  },
+  {
    "id": "es-las-brisas",
    "name": "Real Club de Golf Las Brisas",
    "country": "ES",
@@ -5285,6 +5304,25 @@
     "file": "courses/es-las-brisas.elevation",
     "sha256": "311adc165bdef6e25ae4e4759c28f3b755a138e7b1b206c05fb3f6ba7974932f",
     "bytes": 197929
+   }
+  },
+  {
+   "id": "es-lauro",
+   "name": "Lauro Golf",
+   "country": "ES",
+   "location": [
+    36.651817,
+    -4.62749
+   ],
+   "map": {
+    "file": "courses/es-lauro.json",
+    "sha256": "fc5ddb70aaf1f5668fbb12475dbdee021ff76a3b763f2dcdd0d343f3970f956e",
+    "bytes": 144713
+   },
+   "elevation": {
+    "file": "courses/es-lauro.elevation",
+    "sha256": "7ef47c4da9294abf2b2ff421ecf5a5ca4bf5ee24b17d87653aac7eb3dce72d0f",
+    "bytes": 236891
    }
   },
   {
@@ -5342,6 +5380,54 @@
     "file": "courses/es-marbella-club.elevation",
     "sha256": "26b65ef266927b16d236a76c8356d6fd23f4b74ff29a9e8ce89b36d755daa4bd",
     "bytes": 179068
+   }
+  },
+  {
+   "id": "es-mijas-los-lagos",
+   "name": "Mijas Golf – Los Lagos",
+   "country": "ES",
+   "location": [
+    36.549489,
+    -4.663607
+   ],
+   "venue": {
+    "id": "es-mijas-golf",
+    "name": "Mijas Golf",
+    "courseName": "Los Lagos"
+   },
+   "map": {
+    "file": "courses/es-mijas-los-lagos.json",
+    "sha256": "674c4f02efadab31ea81bcc83265f517fece69dd76c6feaef137e9fd0f5b5096",
+    "bytes": 77508
+   },
+   "elevation": {
+    "file": "courses/es-mijas-los-lagos.elevation",
+    "sha256": "04a2403a3eaba4bcd1b77e4bb9fee59ca65dec6100601e4a0fa40306e21cd33a",
+    "bytes": 129319
+   }
+  },
+  {
+   "id": "es-mijas-los-olivos",
+   "name": "Mijas Golf – Los Olivos",
+   "country": "ES",
+   "location": [
+    36.551782,
+    -4.673232
+   ],
+   "venue": {
+    "id": "es-mijas-golf",
+    "name": "Mijas Golf",
+    "courseName": "Los Olivos"
+   },
+   "map": {
+    "file": "courses/es-mijas-los-olivos.json",
+    "sha256": "ba926457a7c585500124858306362ff5e96b889ace217f30ab82dc5eef93f186",
+    "bytes": 67548
+   },
+   "elevation": {
+    "file": "courses/es-mijas-los-olivos.elevation",
+    "sha256": "106048a8bf8772ed6fe27122e7c7f392cd0cc7d82a62e2df908c3813fc128b50",
+    "bytes": 125440
    }
   },
   {
@@ -5437,6 +5523,25 @@
     "file": "courses/es-santana.elevation",
     "sha256": "26738818f84a7584ab00689b6fd5b84c45058696351e6cb700abd27bfc60dba4",
     "bytes": 166868
+   }
+  },
+  {
+   "id": "es-sotogrande",
+   "name": "Real Club de Golf Sotogrande",
+   "country": "ES",
+   "location": [
+    36.280293,
+    -5.292951
+   ],
+   "map": {
+    "file": "courses/es-sotogrande.json",
+    "sha256": "1ed6318f869fd15b3104853f669eda70d211ffc1d4b23efe304ed10f0e4b2053",
+    "bytes": 121738
+   },
+   "elevation": {
+    "file": "courses/es-sotogrande.elevation",
+    "sha256": "9c3fd7083a7e9e93b58f8b05f0d505a9877976bcbaf15e7952cb0cb080e72adf",
+    "bytes": 187908
    }
   },
   {
