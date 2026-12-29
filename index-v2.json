@@ -5136,6 +5136,25 @@
    }
   },
   {
+   "id": "es-el-paraiso",
+   "name": "El Paraíso Golf Club",
+   "country": "ES",
+   "location": [
+    36.476702,
+    -5.033645
+   ],
+   "map": {
+    "file": "courses/es-el-paraiso.json",
+    "sha256": "8de30dbdc982b4011a57b4635439ae0143a81e50bc3849fb4a2ac4e71b361d29",
+    "bytes": 82500
+   },
+   "elevation": {
+    "file": "courses/es-el-paraiso.elevation",
+    "sha256": "4bdc418f3f205e70209389eb78622aec5ecb1a96ca17600965c5fca46199e58c",
+    "bytes": 187452
+   }
+  },
+  {
    "id": "es-la-cala-asia",
    "name": "La Cala Resort – Campo Asia",
    "country": "ES",
@@ -5231,6 +5250,25 @@
    }
   },
   {
+   "id": "es-los-arqueros",
+   "name": "Los Arqueros Golf & Country Club",
+   "country": "ES",
+   "location": [
+    36.513308,
+    -5.013933
+   ],
+   "map": {
+    "file": "courses/es-los-arqueros.json",
+    "sha256": "9f5da9b078b1b9496ce9e2d9e3420d418292d06ac74b7f215fe4c54e44faae45",
+    "bytes": 103050
+   },
+   "elevation": {
+    "file": "courses/es-los-arqueros.elevation",
+    "sha256": "46262bfee4e220fb00d62348cb71ef4f9820867174a111083a38b7ec4f85c197",
+    "bytes": 156225
+   }
+  },
+  {
    "id": "es-los-naranjos",
    "name": "Los Naranjos Golf Club",
    "country": "ES",
@@ -5247,6 +5285,25 @@
     "file": "courses/es-los-naranjos.elevation",
     "sha256": "aca4ab766071e1c73c6f89cc79f56dbd00a74d26cacc6fc7088bc1092cd38930",
     "bytes": 312919
+   }
+  },
+  {
+   "id": "es-marbella-club",
+   "name": "Marbella Club Golf Resort",
+   "country": "ES",
+   "location": [
+    36.498287,
+    -5.056731
+   ],
+   "map": {
+    "file": "courses/es-marbella-club.json",
+    "sha256": "980a4b202a8432066e790e1ed2188c67a39716cecab6674c906019ce946c3934",
+    "bytes": 50098
+   },
+   "elevation": {
+    "file": "courses/es-marbella-club.elevation",
+    "sha256": "26b65ef266927b16d236a76c8356d6fd23f4b74ff29a9e8ce89b36d755daa4bd",
+    "bytes": 179068
    }
   },
   {
@@ -5269,6 +5326,25 @@
    }
   },
   {
+   "id": "es-santa-clara-marbella",
+   "name": "Santa Clara Golf Marbella",
+   "country": "ES",
+   "location": [
+    36.510671,
+    -4.824817
+   ],
+   "map": {
+    "file": "courses/es-santa-clara-marbella.json",
+    "sha256": "6ef37d8df06052faab20585c78da1ca5712f96a502107d8da620490116113325",
+    "bytes": 93927
+   },
+   "elevation": {
+    "file": "courses/es-santa-clara-marbella.elevation",
+    "sha256": "b2b2b38d709f74f314b730b58957bc0ced867a33e10028fee17c84b898067fa0",
+    "bytes": 121213
+   }
+  },
+  {
    "id": "es-santana",
    "name": "Santana Golf & Country Club",
    "country": "ES",
@@ -5285,6 +5361,25 @@
     "file": "courses/es-santana.elevation",
     "sha256": "26738818f84a7584ab00689b6fd5b84c45058696351e6cb700abd27bfc60dba4",
     "bytes": 166868
+   }
+  },
+  {
+   "id": "es-valderrama",
+   "name": "Real Club Valderrama",
+   "country": "ES",
+   "location": [
+    36.285608,
+    -5.329813
+   ],
+   "map": {
+    "file": "courses/es-valderrama.json",
+    "sha256": "311f835487933e4749593f54e76f50ea1abd0f5cae020c964dd28cad2254f733",
+    "bytes": 180560
+   },
+   "elevation": {
+    "file": "courses/es-valderrama.elevation",
+    "sha256": "843914a4c158ecc9e6dcbc84d20285c8bf58a637c49d76d1dd28b844defa7404",
+    "bytes": 175508
    }
   },
   {
