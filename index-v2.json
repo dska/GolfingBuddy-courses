@@ -5098,6 +5098,25 @@
    }
   },
   {
+   "id": "es-alhaurin",
+   "name": "Alhaurín Golf",
+   "country": "ES",
+   "location": [
+    36.608813,
+    -4.706154
+   ],
+   "map": {
+    "file": "courses/es-alhaurin.json",
+    "sha256": "00a509c5a6e576afcc5347271be43977d3df5f71a048c99379f6898611c412c6",
+    "bytes": 68789
+   },
+   "elevation": {
+    "file": "courses/es-alhaurin.elevation",
+    "sha256": "2b601e7e0183d5625f3e8e217efba8f71d126567dbd4c37357465c93281d0e32",
+    "bytes": 152124
+   }
+  },
+  {
    "id": "es-aloha",
    "name": "Aloha Golf Club",
    "country": "ES",
@@ -5136,6 +5155,63 @@
    }
   },
   {
+   "id": "es-la-canada",
+   "name": "Club de Golf La Cañada",
+   "country": "ES",
+   "location": [
+    36.294245,
+    -5.311637
+   ],
+   "map": {
+    "file": "courses/es-la-canada.json",
+    "sha256": "ff930405315b70e52c9c829e1559c02dc90458d4704c4ffdbf36df6d8c59da42",
+    "bytes": 90683
+   },
+   "elevation": {
+    "file": "courses/es-la-canada.elevation",
+    "sha256": "d7fa74b76e4928018240e60590b7ad33f87aa91f4bd43551ce3d4b01d36a0c30",
+    "bytes": 125985
+   }
+  },
+  {
+   "id": "es-la-reserva",
+   "name": "La Reserva Club Sotogrande",
+   "country": "ES",
+   "location": [
+    36.293379,
+    -5.329009
+   ],
+   "map": {
+    "file": "courses/es-la-reserva.json",
+    "sha256": "de8e07ad33335fef06188d2352e2ffb8a205925e65e33a37ac7a8dee9f37d1be",
+    "bytes": 115173
+   },
+   "elevation": {
+    "file": "courses/es-la-reserva.elevation",
+    "sha256": "975cf03885ea4455cc8adcc0c398b98324448a2f7f0e687ca0b3e3cf53edb3c6",
+    "bytes": 190504
+   }
+  },
+  {
+   "id": "es-la-zagaleta-new",
+   "name": "La Zagaleta – New Course (Los Barrancos)",
+   "country": "ES",
+   "location": [
+    36.543141,
+    -5.035336
+   ],
+   "map": {
+    "file": "courses/es-la-zagaleta-new.json",
+    "sha256": "ef9bbb30472ff7c99015e40a4876fe23113fc4d78a17053be0f3ec53309596d3",
+    "bytes": 110664
+   },
+   "elevation": {
+    "file": "courses/es-la-zagaleta-new.elevation",
+    "sha256": "bc8405ee09069e5ca21e0023a1ac9ed5728ca9c46599ada6a8ef536db163b18a",
+    "bytes": 170265
+   }
+  },
+  {
    "id": "es-las-brisas",
    "name": "Real Club de Golf Las Brisas",
    "country": "ES",
@@ -5171,6 +5247,25 @@
     "file": "courses/es-los-naranjos.elevation",
     "sha256": "aca4ab766071e1c73c6f89cc79f56dbd00a74d26cacc6fc7088bc1092cd38930",
     "bytes": 312919
+   }
+  },
+  {
+   "id": "es-parador-malaga",
+   "name": "Parador de Málaga Golf",
+   "country": "ES",
+   "location": [
+    36.65488,
+    -4.472201
+   ],
+   "map": {
+    "file": "courses/es-parador-malaga.json",
+    "sha256": "f552217a0ac2286530183cd9a406c0cc124d572f4c935521594c5c1cf48b0df6",
+    "bytes": 101866
+   },
+   "elevation": {
+    "file": "courses/es-parador-malaga.elevation",
+    "sha256": "3cf2face125dcef5bf819faf1a74bc03446d8162e2fe07f0209afc7ba0b379c5",
+    "bytes": 109363
    }
   },
   {
