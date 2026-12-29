@@ -5136,6 +5136,25 @@
    }
   },
   {
+   "id": "es-el-chaparral",
+   "name": "El Chaparral Golf Club",
+   "country": "ES",
+   "location": [
+    36.513664,
+    -4.662091
+   ],
+   "map": {
+    "file": "courses/es-el-chaparral.json",
+    "sha256": "7d9370d1d49145ee2a37554ddc6017655b94a0b529cf1d10f14a3c4251961883",
+    "bytes": 68642
+   },
+   "elevation": {
+    "file": "courses/es-el-chaparral.elevation",
+    "sha256": "6190e755b35449289982b64b5c73f7c93e80df25b400b556a9243e466f5156df",
+    "bytes": 201542
+   }
+  },
+  {
    "id": "es-el-paraiso",
    "name": "El Paraíso Golf Club",
    "country": "ES",
@@ -5152,6 +5171,25 @@
     "file": "courses/es-el-paraiso.elevation",
     "sha256": "4bdc418f3f205e70209389eb78622aec5ecb1a96ca17600965c5fca46199e58c",
     "bytes": 187452
+   }
+  },
+  {
+   "id": "es-flamingos",
+   "name": "Flamingos Golf (Villa Padierna)",
+   "country": "ES",
+   "location": [
+    36.47484,
+    -5.055054
+   ],
+   "map": {
+    "file": "courses/es-flamingos.json",
+    "sha256": "04bee956ca0b9f9d1645f263cea64971cae09de1ca34ffaedc9166a6cd79f6c4",
+    "bytes": 85459
+   },
+   "elevation": {
+    "file": "courses/es-flamingos.elevation",
+    "sha256": "c28b9f7319a5d5af1895ebcc549579c01be197cc8bc8d18f0dfd3579189f894f",
+    "bytes": 88065
    }
   },
   {
@@ -5307,6 +5345,25 @@
    }
   },
   {
+   "id": "es-miraflores",
+   "name": "Miraflores Golf Club",
+   "country": "ES",
+   "location": [
+    36.501394,
+    -4.705476
+   ],
+   "map": {
+    "file": "courses/es-miraflores.json",
+    "sha256": "ce5eb803f24fed2e43d37d88e24a40d9f622078e0004fcdea01a9e0c1f2d1ceb",
+    "bytes": 69020
+   },
+   "elevation": {
+    "file": "courses/es-miraflores.elevation",
+    "sha256": "8794849222b1722764f1320b0bcfcf2b2c1d83d75eae015f585bfaf3234927a2",
+    "bytes": 139432
+   }
+  },
+  {
    "id": "es-parador-malaga",
    "name": "Parador de Málaga Golf",
    "country": "ES",
@@ -5323,6 +5380,25 @@
     "file": "courses/es-parador-malaga.elevation",
     "sha256": "3cf2face125dcef5bf819faf1a74bc03446d8162e2fe07f0209afc7ba0b379c5",
     "bytes": 109363
+   }
+  },
+  {
+   "id": "es-rio-real",
+   "name": "Río Real Golf",
+   "country": "ES",
+   "location": [
+    36.509858,
+    -4.84364
+   ],
+   "map": {
+    "file": "courses/es-rio-real.json",
+    "sha256": "3be909386e4e04fcab9b9836dcbd027bcbb240821e4b5eff670331013a5e3dd2",
+    "bytes": 108535
+   },
+   "elevation": {
+    "file": "courses/es-rio-real.elevation",
+    "sha256": "086c97a4234e25c977ca53ef7c820ef8ca31106cb1bf98c97ab3a78723d962ef",
+    "bytes": 80049
    }
   },
   {
@@ -5361,6 +5437,25 @@
     "file": "courses/es-santana.elevation",
     "sha256": "26738818f84a7584ab00689b6fd5b84c45058696351e6cb700abd27bfc60dba4",
     "bytes": 166868
+   }
+  },
+  {
+   "id": "es-torrequebrada",
+   "name": "Golf Torrequebrada",
+   "country": "ES",
+   "location": [
+    36.586878,
+    -4.550154
+   ],
+   "map": {
+    "file": "courses/es-torrequebrada.json",
+    "sha256": "ade3d289d1fa654fbc474cbc984bbc44b221ca1aaafa21539d39f2bdcd7a5304",
+    "bytes": 108113
+   },
+   "elevation": {
+    "file": "courses/es-torrequebrada.elevation",
+    "sha256": "d5cafe7fee7469bf58b148e2e0bb65831e45849811c4733b9fa9133763540d69",
+    "bytes": 147948
    }
   },
   {
