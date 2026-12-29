@@ -5098,6 +5098,101 @@
    }
   },
   {
+   "id": "es-aloha",
+   "name": "Aloha Golf Club",
+   "country": "ES",
+   "location": [
+    36.511013,
+    -4.960125
+   ],
+   "map": {
+    "file": "courses/es-aloha.json",
+    "sha256": "22142756937336b392afcacb0ed9ddbcf28a0a4e5ffd2bcbbe7475a2158ea8bf",
+    "bytes": 96001
+   },
+   "elevation": {
+    "file": "courses/es-aloha.elevation",
+    "sha256": "aedc848fdc060c77086875d51bb5593bcfa2f10dd3db4a5104379262e2dcdc26",
+    "bytes": 172941
+   }
+  },
+  {
+   "id": "es-la-cala-asia",
+   "name": "La Cala Resort – Campo Asia",
+   "country": "ES",
+   "location": [
+    36.539337,
+    -4.716928
+   ],
+   "map": {
+    "file": "courses/es-la-cala-asia.json",
+    "sha256": "a2c3f61c704febdd4a7ece537aa818e42b937b73080109e915c983afc8b3a72a",
+    "bytes": 71816
+   },
+   "elevation": {
+    "file": "courses/es-la-cala-asia.elevation",
+    "sha256": "ae6711afb89994d4072900965d5ef53bd2427fad163aa5cd6c84524fd35df79a",
+    "bytes": 114019
+   }
+  },
+  {
+   "id": "es-las-brisas",
+   "name": "Real Club de Golf Las Brisas",
+   "country": "ES",
+   "location": [
+    36.506512,
+    -4.969093
+   ],
+   "map": {
+    "file": "courses/es-las-brisas.json",
+    "sha256": "d7df991a4fa04bd7c4bd86068fe81f6afd20b3511b52e54eb7300d2d9b09640e",
+    "bytes": 201314
+   },
+   "elevation": {
+    "file": "courses/es-las-brisas.elevation",
+    "sha256": "311adc165bdef6e25ae4e4759c28f3b755a138e7b1b206c05fb3f6ba7974932f",
+    "bytes": 197929
+   }
+  },
+  {
+   "id": "es-los-naranjos",
+   "name": "Los Naranjos Golf Club",
+   "country": "ES",
+   "location": [
+    36.511008,
+    -4.97956
+   ],
+   "map": {
+    "file": "courses/es-los-naranjos.json",
+    "sha256": "9feaecc61a03f6ec699b4c9556343f060694a1613b04b81b9f49ace08949905d",
+    "bytes": 75501
+   },
+   "elevation": {
+    "file": "courses/es-los-naranjos.elevation",
+    "sha256": "aca4ab766071e1c73c6f89cc79f56dbd00a74d26cacc6fc7088bc1092cd38930",
+    "bytes": 312919
+   }
+  },
+  {
+   "id": "es-santana",
+   "name": "Santana Golf & Country Club",
+   "country": "ES",
+   "location": [
+    36.544419,
+    -4.696725
+   ],
+   "map": {
+    "file": "courses/es-santana.json",
+    "sha256": "ae0891d0e029db728813c33201edeea4be8348e9c8a047779190eef6af2bd744",
+    "bytes": 96856
+   },
+   "elevation": {
+    "file": "courses/es-santana.elevation",
+    "sha256": "26738818f84a7584ab00689b6fd5b84c45058696351e6cb700abd27bfc60dba4",
+    "bytes": 166868
+   }
+  },
+  {
    "id": "hu-sonnengolf",
    "name": "Sonnengolf Lutzmannsburg-Zsira",
    "country": "HU",
