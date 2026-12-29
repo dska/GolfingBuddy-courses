@@ -4946,6 +4946,25 @@
    }
   },
   {
+   "id": "de-chieming",
+   "name": "Golfclub Chieming",
+   "country": "DE",
+   "location": [
+    47.934424,
+    12.554136
+   ],
+   "map": {
+    "file": "courses/de-chieming.json",
+    "sha256": "fe4b8ff0396abfbbd90f15cde3e224a9e1e2182d5b41243c5d17d04f9ffbd976",
+    "bytes": 70382
+   },
+   "elevation": {
+    "file": "courses/de-chieming.elevation",
+    "sha256": "bbc9c85c80f070e0cced54099356cbe8268dde957d02325407705c55eb1aa8ce",
+    "bytes": 255788
+   }
+  },
+  {
    "id": "de-deggendorf",
    "name": "Deggendorfer Golfclub",
    "country": "DE",
@@ -4981,6 +5000,82 @@
     "file": "courses/de-griesbach-beckenbauer.elevation",
     "sha256": "ee4e5f80d49423634f87a99b496063b54ddda60b5b67ad216d3bd357cd0742b4",
     "bytes": 153742
+   }
+  },
+  {
+   "id": "de-landshut",
+   "name": "Golfclub Landshut",
+   "country": "DE",
+   "location": [
+    48.595683,
+    12.072393
+   ],
+   "map": {
+    "file": "courses/de-landshut.json",
+    "sha256": "2384f35d4c84034b9de0b8218bcefe47f6784cb7b9ef13280e338e2e58582eb5",
+    "bytes": 48868
+   },
+   "elevation": {
+    "file": "courses/de-landshut.elevation",
+    "sha256": "7aafea4f85cb15d66108dd2b507e0d75d53dab9472b0598eadf0be06d234e905",
+    "bytes": 306390
+   }
+  },
+  {
+   "id": "de-oberpfaelzer-wald",
+   "name": "Golf- und Landclub Oberpfälzer Wald",
+   "country": "DE",
+   "location": [
+    49.35992,
+    12.267063
+   ],
+   "map": {
+    "file": "courses/de-oberpfaelzer-wald.json",
+    "sha256": "fae83a86dc273fcfab56816130920df4f646eaebe2c77b94a85d842a49ee2012",
+    "bytes": 83632
+   },
+   "elevation": {
+    "file": "courses/de-oberpfaelzer-wald.elevation",
+    "sha256": "875c41a0055c69d7d29dec52c5a4f50119167fe8cf5fa30d30d5878e7855dc04",
+    "bytes": 115873
+   }
+  },
+  {
+   "id": "de-panorama-fuerstenzell",
+   "name": "Panorama Golf Fürstenzell",
+   "country": "DE",
+   "location": [
+    48.543062,
+    13.342077
+   ],
+   "map": {
+    "file": "courses/de-panorama-fuerstenzell.json",
+    "sha256": "069c6a26134738ab38962f2b5e7ed3e1dea3cb7c9bd18a32a8569ca62ba73599",
+    "bytes": 76389
+   },
+   "elevation": {
+    "file": "courses/de-panorama-fuerstenzell.elevation",
+    "sha256": "785278eb73215cecf9b5cc16a76d059d9e00e32f7fa4b13ccb9024d0b681e7b0",
+    "bytes": 186615
+   }
+  },
+  {
+   "id": "de-pfaffing",
+   "name": "Golfclub Pfaffing Wasserburger Land",
+   "country": "DE",
+   "location": [
+    48.046955,
+    12.101085
+   ],
+   "map": {
+    "file": "courses/de-pfaffing.json",
+    "sha256": "ea7da167b0361e16047231df5caebf182257721ad3ece0b39abc4da3e3eb8491",
+    "bytes": 83060
+   },
+   "elevation": {
+    "file": "courses/de-pfaffing.elevation",
+    "sha256": "7961a93f3b27408fe26d92a23ee3a6151a9f029df84cd483cbcdf542c65164fa",
+    "bytes": 150763
    }
   },
   {
