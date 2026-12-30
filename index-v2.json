@@ -5098,6 +5098,30 @@
    }
   },
   {
+   "id": "es-alferini",
+   "name": "Villa Padierna – Alferini Golf",
+   "country": "ES",
+   "location": [
+    36.4921,
+    -5.047747
+   ],
+   "venue": {
+    "id": "es-villa-padierna",
+    "name": "Villa Padierna Golf Club",
+    "courseName": "Alferini"
+   },
+   "map": {
+    "file": "courses/es-alferini.json",
+    "sha256": "758463321eb758c95ceaefddab5999bb8b3b5546c1e0bc0071cffb70385dc1af",
+    "bytes": 65251
+   },
+   "elevation": {
+    "file": "courses/es-alferini.elevation",
+    "sha256": "78221135cfe291ff32cb9448b418307bb5fb02b36d9250372f1b823eec9a2780",
+    "bytes": 249865
+   }
+  },
+  {
    "id": "es-alhaurin",
    "name": "Alhaurín Golf",
    "country": "ES",
@@ -5133,6 +5157,25 @@
     "file": "courses/es-aloha.elevation",
     "sha256": "aedc848fdc060c77086875d51bb5593bcfa2f10dd3db4a5104379262e2dcdc26",
     "bytes": 172941
+   }
+  },
+  {
+   "id": "es-cabopino",
+   "name": "Cabopino Golf Marbella",
+   "country": "ES",
+   "location": [
+    36.494555,
+    -4.741283
+   ],
+   "map": {
+    "file": "courses/es-cabopino.json",
+    "sha256": "3eb6000cf0b3fda579ec98c470f00cd90a8f9ef7ca14cc32dd688d172ec22785",
+    "bytes": 74091
+   },
+   "elevation": {
+    "file": "courses/es-cabopino.elevation",
+    "sha256": "1271b5f4925851a94ca604a93cb031f14c272209197a72d06dfb21eff4f2bdfe",
+    "bytes": 157721
    }
   },
   {
@@ -5174,6 +5217,25 @@
    }
   },
   {
+   "id": "es-finca-cortesin",
+   "name": "Finca Cortesín",
+   "country": "ES",
+   "location": [
+    36.39975,
+    -5.225537
+   ],
+   "map": {
+    "file": "courses/es-finca-cortesin.json",
+    "sha256": "f1e67a72c499a34709921e2cc3b3e42a0899936056c84345dbe79739be3a0e5e",
+    "bytes": 161352
+   },
+   "elevation": {
+    "file": "courses/es-finca-cortesin.elevation",
+    "sha256": "230b84b080443d2e229b3bc18bd4ed49eac2fab787fa7b81f69f52c457731920",
+    "bytes": 196820
+   }
+  },
+  {
    "id": "es-flamingos",
    "name": "Flamingos Golf (Villa Padierna)",
    "country": "ES",
@@ -5181,15 +5243,39 @@
     36.47484,
     -5.055054
    ],
+   "venue": {
+    "id": "es-villa-padierna",
+    "name": "Villa Padierna Golf Club",
+    "courseName": "Flamingos"
+   },
    "map": {
     "file": "courses/es-flamingos.json",
-    "sha256": "04bee956ca0b9f9d1645f263cea64971cae09de1ca34ffaedc9166a6cd79f6c4",
-    "bytes": 85459
+    "sha256": "635e8f8d9f2a19c5efde14736de3ef2e57bbed52ae25019bdd95653a51c5b73b",
+    "bytes": 85554
    },
    "elevation": {
     "file": "courses/es-flamingos.elevation",
     "sha256": "c28b9f7319a5d5af1895ebcc549579c01be197cc8bc8d18f0dfd3579189f894f",
     "bytes": 88065
+   }
+  },
+  {
+   "id": "es-guadalhorce",
+   "name": "Real Guadalhorce Club de Golf",
+   "country": "ES",
+   "location": [
+    36.699573,
+    -4.530216
+   ],
+   "map": {
+    "file": "courses/es-guadalhorce.json",
+    "sha256": "cfdcc052fd91c9844d34da0f29766401b65dbbf1815a01545bab24c14c6ac2c2",
+    "bytes": 94658
+   },
+   "elevation": {
+    "file": "courses/es-guadalhorce.elevation",
+    "sha256": "38f279e1e341758702390b50efa391c0c5820b4542ea35ad590bea7de8942ca1",
+    "bytes": 112320
    }
   },
   {
@@ -5504,6 +5590,25 @@
     "file": "courses/es-santa-clara-marbella.elevation",
     "sha256": "b2b2b38d709f74f314b730b58957bc0ced867a33e10028fee17c84b898067fa0",
     "bytes": 121213
+   }
+  },
+  {
+   "id": "es-santa-maria-marbella",
+   "name": "Santa María Golf & Country Club",
+   "country": "ES",
+   "location": [
+    36.51026,
+    -4.769298
+   ],
+   "map": {
+    "file": "courses/es-santa-maria-marbella.json",
+    "sha256": "f01a6769eea4bc17546ced4ad6bd652ef61cbb265f3cf91ef01b91cfebec596f",
+    "bytes": 76276
+   },
+   "elevation": {
+    "file": "courses/es-santa-maria-marbella.elevation",
+    "sha256": "0632887403184326259b9548d980e5cb9d7ebb4873c006e8ae5d7e9074bb2130",
+    "bytes": 231580
    }
   },
   {
