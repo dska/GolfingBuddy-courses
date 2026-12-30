@@ -5160,6 +5160,25 @@
    }
   },
   {
+   "id": "es-anoreta",
+   "name": "Añoreta Golf",
+   "country": "ES",
+   "location": [
+    36.724768,
+    -4.242695
+   ],
+   "map": {
+    "file": "courses/es-anoreta.json",
+    "sha256": "e65a827f6c8cbfa851450bf471b570ffdac536b3530e2af29ec9bc319111ebb1",
+    "bytes": 58660
+   },
+   "elevation": {
+    "file": "courses/es-anoreta.elevation",
+    "sha256": "83ec01c41dc8ad5ba928700383a92bd0300cd343af4b2ef69a76cfc8e96efa12",
+    "bytes": 219756
+   }
+  },
+  {
    "id": "es-atalaya-new",
    "name": "Atalaya Golf – New Course",
    "country": "ES",
@@ -5243,6 +5262,25 @@
     "file": "courses/es-calanova.elevation",
     "sha256": "b1059233dc6cdc7964074499151e33c8b390ca63f32cab6bb498a5b15fce6457",
     "bytes": 155073
+   }
+  },
+  {
+   "id": "es-dona-julia",
+   "name": "Doña Julia Golf Club",
+   "country": "ES",
+   "location": [
+    36.385927,
+    -5.230565
+   ],
+   "map": {
+    "file": "courses/es-dona-julia.json",
+    "sha256": "ebb80df4a597fb49fe81f8275fc9bebe6b82bfab0522a2cf9719a709d6dc8afa",
+    "bytes": 54440
+   },
+   "elevation": {
+    "file": "courses/es-dona-julia.elevation",
+    "sha256": "ebada3f0bb5483028d73d3445aee315d97daf8b2213393075dd322330f08359e",
+    "bytes": 375580
    }
   },
   {
@@ -5501,6 +5539,54 @@
     "file": "courses/es-la-canada.elevation",
     "sha256": "d7fa74b76e4928018240e60590b7ad33f87aa91f4bd43551ce3d4b01d36a0c30",
     "bytes": 125985
+   }
+  },
+  {
+   "id": "es-la-hacienda-heathland",
+   "name": "La Hacienda Links Golf Resort – Heathland Course",
+   "country": "ES",
+   "location": [
+    36.245173,
+    -5.33006
+   ],
+   "venue": {
+    "id": "es-la-hacienda",
+    "name": "La Hacienda Links Golf Resort",
+    "courseName": "Heathland Course"
+   },
+   "map": {
+    "file": "courses/es-la-hacienda-heathland.json",
+    "sha256": "29253be2c5d7cc4baa420556cb65f4a802ffd906b866154f42e7cf00961bdc09",
+    "bytes": 134972
+   },
+   "elevation": {
+    "file": "courses/es-la-hacienda-heathland.elevation",
+    "sha256": "8f1337e1d72706c4ff89f38150dfc026e37647a34c87e9ef8ce05d85c2cb7b16",
+    "bytes": 191028
+   }
+  },
+  {
+   "id": "es-la-hacienda-links",
+   "name": "La Hacienda Links Golf Resort – Links Course",
+   "country": "ES",
+   "location": [
+    36.243728,
+    -5.31146
+   ],
+   "venue": {
+    "id": "es-la-hacienda",
+    "name": "La Hacienda Links Golf Resort",
+    "courseName": "Links Course"
+   },
+   "map": {
+    "file": "courses/es-la-hacienda-links.json",
+    "sha256": "7493564fb8fa2df309f5a99d598391dadb727176c7e914783b11e7df58617940",
+    "bytes": 66640
+   },
+   "elevation": {
+    "file": "courses/es-la-hacienda-links.elevation",
+    "sha256": "ae32b390eae7f200290a4e626c53ec0bff9b8bfc828d4962113e5041df81d3e2",
+    "bytes": 229356
    }
   },
   {
@@ -5872,6 +5958,25 @@
     "file": "courses/es-sotogrande.elevation",
     "sha256": "9c3fd7083a7e9e93b58f8b05f0d505a9877976bcbaf15e7952cb0cb080e72adf",
     "bytes": 187908
+   }
+  },
+  {
+   "id": "es-the-alto-club",
+   "name": "The Alto Club Golf & Academy",
+   "country": "ES",
+   "location": [
+    36.27178,
+    -5.347356
+   ],
+   "map": {
+    "file": "courses/es-the-alto-club.json",
+    "sha256": "42be6a2e57fb4da733e3ec15b89583470736ab1cee00bcbb5a9f53befed4c0ce",
+    "bytes": 107206
+   },
+   "elevation": {
+    "file": "courses/es-the-alto-club.elevation",
+    "sha256": "4d83c4c2796c3187eb0f657da783f756414987c3165261fd664e9ff4c2f0bcba",
+    "bytes": 208060
    }
   },
   {
