@@ -6051,6 +6051,25 @@
    }
   },
   {
+   "id": "pl-modry-las",
+   "name": "Modry Las Golf Club",
+   "country": "PL",
+   "location": [
+    53.135377,
+    15.484206
+   ],
+   "map": {
+    "file": "courses/pl-modry-las.json",
+    "sha256": "4ada7bc2b223c1a7d024e017ac99d4dfaa4c38e8f98c1aee9bd48fa068d98858",
+    "bytes": 105030
+   },
+   "elevation": {
+    "file": "courses/pl-modry-las.elevation",
+    "sha256": "dc43c6eb6bce2810cd42bfdb7d895f4a201e54dc38ff7fa24f01cb88f443f7b6",
+    "bytes": 421340
+   }
+  },
+  {
    "id": "sk-alpinka",
    "name": "Golf Alpinka Košice",
    "country": "SK",
