@@ -5160,6 +5160,54 @@
    }
   },
   {
+   "id": "es-atalaya-new",
+   "name": "Atalaya Golf – New Course",
+   "country": "ES",
+   "location": [
+    36.489883,
+    -5.027527
+   ],
+   "venue": {
+    "id": "es-atalaya",
+    "name": "Atalaya Golf & Country Club",
+    "courseName": "New Course"
+   },
+   "map": {
+    "file": "courses/es-atalaya-new.json",
+    "sha256": "89feb52211b3e20092549695d888b991d3d9b55b49222d40b7066ed5d5a24bdd",
+    "bytes": 49460
+   },
+   "elevation": {
+    "file": "courses/es-atalaya-new.elevation",
+    "sha256": "893c8ee04431f1c944f6ae3b5051c4664ec53cc01cadc576aea21da128bc3347",
+    "bytes": 113189
+   }
+  },
+  {
+   "id": "es-atalaya-old",
+   "name": "Atalaya Golf – Old Course",
+   "country": "ES",
+   "location": [
+    36.484843,
+    -5.020746
+   ],
+   "venue": {
+    "id": "es-atalaya",
+    "name": "Atalaya Golf & Country Club",
+    "courseName": "Old Course"
+   },
+   "map": {
+    "file": "courses/es-atalaya-old.json",
+    "sha256": "276964686b6841acba4208ede5c0992e250485c94339702f9ff10961fb8ec388",
+    "bytes": 63068
+   },
+   "elevation": {
+    "file": "courses/es-atalaya-old.elevation",
+    "sha256": "d0da865eab379a371cd8fa63f211246fb678761ed04ea1be81926e874a17e4f9",
+    "bytes": 168869
+   }
+  },
+  {
    "id": "es-cabopino",
    "name": "Cabopino Golf Marbella",
    "country": "ES",
@@ -5295,6 +5343,54 @@
     "file": "courses/es-guadalhorce.elevation",
     "sha256": "38f279e1e341758702390b50efa391c0c5820b4542ea35ad590bea7de8942ca1",
     "bytes": 112320
+   }
+  },
+  {
+   "id": "es-guadalmina-norte",
+   "name": "Guadalmina Golf – Campo Norte",
+   "country": "ES",
+   "location": [
+    36.480786,
+    -5.002023
+   ],
+   "venue": {
+    "id": "es-guadalmina",
+    "name": "Real Club de Golf Guadalmina",
+    "courseName": "Campo Norte"
+   },
+   "map": {
+    "file": "courses/es-guadalmina-norte.json",
+    "sha256": "c23e6592ae288921ea30e06bac6b73f2665b03a682e31669ff626877446b4dc1",
+    "bytes": 70146
+   },
+   "elevation": {
+    "file": "courses/es-guadalmina-norte.elevation",
+    "sha256": "e476efb3cad7ea2e5ca63ef5f2df8af03b12f648d6aa0cacaa5d4bfec0661ad6",
+    "bytes": 280249
+   }
+  },
+  {
+   "id": "es-guadalmina-sur",
+   "name": "Guadalmina Golf – Campo Sur",
+   "country": "ES",
+   "location": [
+    36.470556,
+    -5.006306
+   ],
+   "venue": {
+    "id": "es-guadalmina",
+    "name": "Real Club de Golf Guadalmina",
+    "courseName": "Campo Sur"
+   },
+   "map": {
+    "file": "courses/es-guadalmina-sur.json",
+    "sha256": "0c82c725f80c9e285e99db04d0c4ef84974de68bfa830ea66f0b8fab18fa76ed",
+    "bytes": 112145
+   },
+   "elevation": {
+    "file": "courses/es-guadalmina-sur.elevation",
+    "sha256": "c225ef16cb89425cd2d0cda72899728b0dc84a74b4fdce05de51f61f42d476f9",
+    "bytes": 174373
    }
   },
   {
@@ -5681,6 +5777,25 @@
     "file": "courses/es-rio-real.elevation",
     "sha256": "086c97a4234e25c977ca53ef7c820ef8ca31106cb1bf98c97ab3a78723d962ef",
     "bytes": 80049
+   }
+  },
+  {
+   "id": "es-san-roque-old",
+   "name": "The San Roque Club – Old Course",
+   "country": "ES",
+   "location": [
+    36.267503,
+    -5.337716
+   ],
+   "map": {
+    "file": "courses/es-san-roque-old.json",
+    "sha256": "b495644f6ebdfabe7a4d28460d83a3f98e0101775edeba863194cb88bba5b0e0",
+    "bytes": 57593
+   },
+   "elevation": {
+    "file": "courses/es-san-roque-old.elevation",
+    "sha256": "8d591b346982b65ee0ffed9139d3a4b258a501b4e073ab562fe152596be50ffb",
+    "bytes": 161049
    }
   },
   {
