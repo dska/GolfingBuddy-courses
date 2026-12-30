@@ -5179,6 +5179,25 @@
    }
   },
   {
+   "id": "es-calanova",
+   "name": "Calanova Golf Club",
+   "country": "ES",
+   "location": [
+    36.51234,
+    -4.704499
+   ],
+   "map": {
+    "file": "courses/es-calanova.json",
+    "sha256": "b2384db33df48c6a16364f1cd7e892f831fbb4b0f464f02f2d3a51c9c254399b",
+    "bytes": 70003
+   },
+   "elevation": {
+    "file": "courses/es-calanova.elevation",
+    "sha256": "b1059233dc6cdc7964074499151e33c8b390ca63f32cab6bb498a5b15fce6457",
+    "bytes": 155073
+   }
+  },
+  {
    "id": "es-el-chaparral",
    "name": "El Chaparral Golf Club",
    "country": "ES",
@@ -5279,6 +5298,49 @@
    }
   },
   {
+   "id": "es-higueron-marbella",
+   "name": "Higuerón Marbella Golf Resort",
+   "country": "ES",
+   "location": [
+    36.512205,
+    -4.812223
+   ],
+   "map": {
+    "file": "courses/es-higueron-marbella.json",
+    "sha256": "75dabcbffb8d0af7efa627ef0688d786f8d977c827926a8e5923cedf06788e9c",
+    "bytes": 68007
+   },
+   "elevation": {
+    "file": "courses/es-higueron-marbella.elevation",
+    "sha256": "839eef2304b09546ca4009b5120611d8f3caf4964a4ff391db9fcb6047929fa1",
+    "bytes": 147623
+   }
+  },
+  {
+   "id": "es-la-cala-america",
+   "name": "La Cala Resort – Campo América",
+   "country": "ES",
+   "location": [
+    36.540657,
+    -4.727776
+   ],
+   "venue": {
+    "id": "es-la-cala",
+    "name": "La Cala Resort",
+    "courseName": "Campo América"
+   },
+   "map": {
+    "file": "courses/es-la-cala-america.json",
+    "sha256": "fba8ff20081cb36ea4d55a18c673a54e05c884cd8be9ab2684c016d3da16e855",
+    "bytes": 81387
+   },
+   "elevation": {
+    "file": "courses/es-la-cala-america.elevation",
+    "sha256": "6c286779bb514fe0c84a613c42aa89505710dfa1af941af272595fba2f2a8ba6",
+    "bytes": 139709
+   }
+  },
+  {
    "id": "es-la-cala-asia",
    "name": "La Cala Resort – Campo Asia",
    "country": "ES",
@@ -5286,15 +5348,44 @@
     36.539337,
     -4.716928
    ],
+   "venue": {
+    "id": "es-la-cala",
+    "name": "La Cala Resort",
+    "courseName": "Campo Asia"
+   },
    "map": {
     "file": "courses/es-la-cala-asia.json",
-    "sha256": "a2c3f61c704febdd4a7ece537aa818e42b937b73080109e915c983afc8b3a72a",
-    "bytes": 71816
+    "sha256": "01d6c3851169cfdf8a05e61d72e7510a699703005dec374cfd6b4acf05f0c360",
+    "bytes": 71894
    },
    "elevation": {
     "file": "courses/es-la-cala-asia.elevation",
     "sha256": "ae6711afb89994d4072900965d5ef53bd2427fad163aa5cd6c84524fd35df79a",
     "bytes": 114019
+   }
+  },
+  {
+   "id": "es-la-cala-europa",
+   "name": "La Cala Resort – Campo Europa",
+   "country": "ES",
+   "location": [
+    36.546072,
+    -4.72452
+   ],
+   "venue": {
+    "id": "es-la-cala",
+    "name": "La Cala Resort",
+    "courseName": "Campo Europa"
+   },
+   "map": {
+    "file": "courses/es-la-cala-europa.json",
+    "sha256": "f30ef08e94cf5f346b50ffc4d765866816dae46886c86843cad07baec367fca7",
+    "bytes": 75950
+   },
+   "elevation": {
+    "file": "courses/es-la-cala-europa.elevation",
+    "sha256": "cc08c6fc8a03a95fe4e844cd570436699e6ca32f99362b9e6eb97bf6d7589800",
+    "bytes": 144252
    }
   },
   {
@@ -5314,6 +5405,25 @@
     "file": "courses/es-la-canada.elevation",
     "sha256": "d7fa74b76e4928018240e60590b7ad33f87aa91f4bd43551ce3d4b01d36a0c30",
     "bytes": 125985
+   }
+  },
+  {
+   "id": "es-la-quinta",
+   "name": "La Quinta Golf & Country Club",
+   "country": "ES",
+   "location": [
+    36.514758,
+    -4.996612
+   ],
+   "map": {
+    "file": "courses/es-la-quinta.json",
+    "sha256": "53bfe9ba360b6cbefbd03460b4af2c90362cb82ab34e6ef84c4973f7ab0ea6e7",
+    "bytes": 126024
+   },
+   "elevation": {
+    "file": "courses/es-la-quinta.elevation",
+    "sha256": "9f351a97af9ae246fda5cdc862852f59173f5702a6af7d26f73fa4118d178783",
+    "bytes": 290813
    }
   },
   {
