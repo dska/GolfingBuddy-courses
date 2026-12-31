@@ -6353,6 +6353,115 @@
     "sha256": "6d66320e15f10523a8ee530e890dfea8706295e524ccefe6b03c50c48f4dd9aa",
     "bytes": 123740
    }
+  },
+  {
+   "id": "tr-cullinan-aspendos",
+   "name": "Cullinan Links Golf Club – Aspendos Course",
+   "country": "TR",
+   "location": [
+    36.862931,
+    30.971337
+   ],
+   "venue": {
+    "id": "tr-cullinan",
+    "name": "Cullinan Links Golf Club",
+    "courseName": "Aspendos Course"
+   },
+   "map": {
+    "file": "courses/tr-cullinan-aspendos.json",
+    "sha256": "9f6f7641acc923f084df6bf67b067074e905b30cf8459157e8dddf46b19192f5",
+    "bytes": 83516
+   }
+  },
+  {
+   "id": "tr-cullinan-olympos",
+   "name": "Cullinan Links Golf Club – Olympos Course",
+   "country": "TR",
+   "location": [
+    36.862488,
+    30.971899
+   ],
+   "venue": {
+    "id": "tr-cullinan",
+    "name": "Cullinan Links Golf Club",
+    "courseName": "Olympos Course"
+   },
+   "map": {
+    "file": "courses/tr-cullinan-olympos.json",
+    "sha256": "1666b7434eec87dfb9e5d77240573687e698024d81b4aa8dda5c4112115da08f",
+    "bytes": 83463
+   }
+  },
+  {
+   "id": "tr-gloria-new",
+   "name": "Gloria Golf Club – New Course",
+   "country": "TR",
+   "location": [
+    36.849905,
+    31.089228
+   ],
+   "venue": {
+    "id": "tr-gloria",
+    "name": "Gloria Golf Club",
+    "courseName": "New Course"
+   },
+   "map": {
+    "file": "courses/tr-gloria-new.json",
+    "sha256": "13ad233eb74a5d4ce24dd26eb222d50f24c6dd1861c85a225df522dc7fc2142e",
+    "bytes": 64709
+   }
+  },
+  {
+   "id": "tr-gloria-old",
+   "name": "Gloria Golf Club – Old Course",
+   "country": "TR",
+   "location": [
+    36.846193,
+    31.103108
+   ],
+   "venue": {
+    "id": "tr-gloria",
+    "name": "Gloria Golf Club",
+    "courseName": "Old Course"
+   },
+   "map": {
+    "file": "courses/tr-gloria-old.json",
+    "sha256": "f72ca17792300090dded507f1dbcd379de63f40c4ddd3d94214c5b94a71fa4de",
+    "bytes": 77154
+   }
+  },
+  {
+   "id": "tr-gloria-verde",
+   "name": "Gloria Golf Club – Verde Course",
+   "country": "TR",
+   "location": [
+    36.847949,
+    31.09561
+   ],
+   "venue": {
+    "id": "tr-gloria",
+    "name": "Gloria Golf Club",
+    "courseName": "Verde Course"
+   },
+   "map": {
+    "file": "courses/tr-gloria-verde.json",
+    "sha256": "5e7a225c9839811ffb4817cdbef960db17e137db4500ba7d28af549d962c9f1b",
+    "bytes": 30614
+   }
+  },
+  {
+   "id": "tr-lykia-links",
+   "name": "Lykia Links Antalya",
+   "country": "TR",
+   "location": [
+    36.830575,
+    31.196423
+   ],
+   "map": {
+    "file": "courses/tr-lykia-links.json",
+    "sha256": "f1b6705fb5cffc1b6b7257dc50f477b6bbe7fd401320d55f6a453cdb266163f8",
+    "bytes": 148313
+   }
   }
  ]
 }
