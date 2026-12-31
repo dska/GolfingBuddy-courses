@@ -6662,6 +6662,20 @@
     "sha256": "f1b6705fb5cffc1b6b7257dc50f477b6bbe7fd401320d55f6a453cdb266163f8",
     "bytes": 148313
    }
+  },
+  {
+   "id": "tr-montgomerie-maxx-royal",
+   "name": "Montgomerie Maxx Royal Golf Club",
+   "country": "TR",
+   "location": [
+    36.855608,
+    31.063427
+   ],
+   "map": {
+    "file": "courses/tr-montgomerie-maxx-royal.json",
+    "sha256": "f16532eb03dd7f2c3fac32f52c2542577a1ece8982abb025e23d99eb68168144",
+    "bytes": 75187
+   }
   }
  ]
 }
