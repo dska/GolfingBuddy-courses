@@ -4946,6 +4946,25 @@
    }
   },
   {
+   "id": "de-bergkramerhof",
+   "name": "Golfclub Bergkramerhof",
+   "country": "DE",
+   "location": [
+    47.911619,
+    11.406625
+   ],
+   "map": {
+    "file": "courses/de-bergkramerhof.json",
+    "sha256": "aecb326bd7295f57ba36424e1deb96581a2e49ee12400561643ec7594c381f3d",
+    "bytes": 51442
+   },
+   "elevation": {
+    "file": "courses/de-bergkramerhof.elevation",
+    "sha256": "7efc84dba9818e0ca81be70bdf25904484cb0d375a1f6f0782450bfef610640e",
+    "bytes": 207142
+   }
+  },
+  {
    "id": "de-chieming",
    "name": "Golfclub Chieming",
    "country": "DE",
@@ -5000,6 +5019,54 @@
     "file": "courses/de-eichenried.elevation",
     "sha256": "d6974fc6abd7df9940d616b2086730c9ca3e181164a990884e2d0c8c82469da0",
     "bytes": 233040
+   }
+  },
+  {
+   "id": "de-eschenhof",
+   "name": "Golfplatz Eschenhof",
+   "country": "DE",
+   "location": [
+    48.219649,
+    11.405817
+   ],
+   "venue": {
+    "id": "de-muenchner-golf-eschenried",
+    "name": "Münchner Golf Eschenried",
+    "courseName": "Eschenhof"
+   },
+   "map": {
+    "file": "courses/de-eschenhof.json",
+    "sha256": "6f1677ac8c6839806954a9145a7f8497c98e49ac8710033b39b4d5f09c5ce7f6",
+    "bytes": 35588
+   },
+   "elevation": {
+    "file": "courses/de-eschenhof.elevation",
+    "sha256": "fa53e97c58a091dadc500f5d858b5a91af17aecd025a0afe432ed13d1f929b3c",
+    "bytes": 146154
+   }
+  },
+  {
+   "id": "de-eschenried",
+   "name": "Golfplatz Eschenried",
+   "country": "DE",
+   "location": [
+    48.213562,
+    11.420413
+   ],
+   "venue": {
+    "id": "de-muenchner-golf-eschenried",
+    "name": "Münchner Golf Eschenried",
+    "courseName": "Eschenried"
+   },
+   "map": {
+    "file": "courses/de-eschenried.json",
+    "sha256": "5f5b57bcf55da643d8dcddfdada05a2638dc095c44c85baabf02f4552e33e4ba",
+    "bytes": 32052
+   },
+   "elevation": {
+    "file": "courses/de-eschenried.elevation",
+    "sha256": "099a9d07a396a69f8cbc0d4dec576c2e0508d2b7ebb5a5e2a8e70789cb7b8631",
+    "bytes": 156271
    }
   },
   {
@@ -5079,6 +5146,25 @@
    }
   },
   {
+   "id": "de-muenchen-strasslach",
+   "name": "Münchener Golf Club Straßlach",
+   "country": "DE",
+   "location": [
+    47.98609,
+    11.502959
+   ],
+   "map": {
+    "file": "courses/de-muenchen-strasslach.json",
+    "sha256": "b36f14fbd364a17e28f669f66aec41b7029f29a8696ad1ec7d5541d004e7b7fe",
+    "bytes": 178377
+   },
+   "elevation": {
+    "file": "courses/de-muenchen-strasslach.elevation",
+    "sha256": "2077bfdab43e4e31b4f26dd2e5a386b23c2df967bde9240a67e7c90d7a5660cf",
+    "bytes": 249321
+   }
+  },
+  {
    "id": "de-oberpfaelzer-wald",
    "name": "Golf- und Landclub Oberpfälzer Wald",
    "country": "DE",
@@ -5152,6 +5238,25 @@
     "file": "courses/de-ruhpolding.elevation",
     "sha256": "ce4478d8eeab7dd72d39b7a3e32fd0d88cf647c042acabac902dcb19e427908b",
     "bytes": 208369
+   }
+  },
+  {
+   "id": "de-schloss-egmating",
+   "name": "Golfclub Schloss Egmating",
+   "country": "DE",
+   "location": [
+    47.999928,
+    11.804773
+   ],
+   "map": {
+    "file": "courses/de-schloss-egmating.json",
+    "sha256": "e459c1e6a5d8e7aabdd2ef04775cd9629daefe7dfcd95b4e11382ea461ad6813",
+    "bytes": 144333
+   },
+   "elevation": {
+    "file": "courses/de-schloss-egmating.elevation",
+    "sha256": "132f4685e8297d7144673105a253719345a74973e31cee1ce38e4707daa9839d",
+    "bytes": 124168
    }
   },
   {
