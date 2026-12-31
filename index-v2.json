@@ -5003,6 +5003,25 @@
    }
   },
   {
+   "id": "de-ebersberg",
+   "name": "Golf-Club Ebersberg",
+   "country": "DE",
+   "location": [
+    48.111849,
+    12.021987
+   ],
+   "map": {
+    "file": "courses/de-ebersberg.json",
+    "sha256": "063a713b66045add78abe7736b119a07fb74ada2d455f9a19dc0de8c9bc74cdd",
+    "bytes": 58538
+   },
+   "elevation": {
+    "file": "courses/de-ebersberg.elevation",
+    "sha256": "33863e8673b8e77638b1fb19efe10e403933cde030a17373beda6fb62cf0bd0e",
+    "bytes": 250934
+   }
+  },
+  {
    "id": "de-eichenried",
    "name": "Golfclub München Eichenried",
    "country": "DE",
@@ -5067,6 +5086,25 @@
     "file": "courses/de-eschenried.elevation",
     "sha256": "099a9d07a396a69f8cbc0d4dec576c2e0508d2b7ebb5a5e2a8e70789cb7b8631",
     "bytes": 156271
+   }
+  },
+  {
+   "id": "de-gaeuboden",
+   "name": "Golfclub Gäuboden",
+   "country": "DE",
+   "location": [
+    48.86541,
+    12.666517
+   ],
+   "map": {
+    "file": "courses/de-gaeuboden.json",
+    "sha256": "6c37c26a2959151ed789c328222021986c27709d6090fcc1900ab0b1095843a9",
+    "bytes": 75714
+   },
+   "elevation": {
+    "file": "courses/de-gaeuboden.elevation",
+    "sha256": "cd764bd436eb400ea86044741a6f433d7ad5732021ef853e22f02f0043550500",
+    "bytes": 159817
    }
   },
   {
@@ -5184,6 +5222,25 @@
    }
   },
   {
+   "id": "de-olching",
+   "name": "Golfclub Olching",
+   "country": "DE",
+   "location": [
+    48.21994,
+    11.346342
+   ],
+   "map": {
+    "file": "courses/de-olching.json",
+    "sha256": "b77c7ef3e813d98fdde0824cc9e18c9f0f5e7ab5768d3b280a8603fe1085eb74",
+    "bytes": 89230
+   },
+   "elevation": {
+    "file": "courses/de-olching.elevation",
+    "sha256": "9ce6ccedc57fe0e465d44570bf03fbd7bec91214fecbcc2e821516afd20f0f6b",
+    "bytes": 169161
+   }
+  },
+  {
    "id": "de-panorama-fuerstenzell",
    "name": "Panorama Golf Fürstenzell",
    "country": "DE",
@@ -5295,6 +5352,44 @@
     "file": "courses/de-schloss-maxlrain.elevation",
     "sha256": "212ce66e090ec0c18b79b8b6492951458ef7fb70fb79a201ed0b6213db29d918",
     "bytes": 236242
+   }
+  },
+  {
+   "id": "de-st-eurach",
+   "name": "St. Eurach Land- und Golfclub",
+   "country": "DE",
+   "location": [
+    47.787541,
+    11.342369
+   ],
+   "map": {
+    "file": "courses/de-st-eurach.json",
+    "sha256": "0582195efd023e1c7d6e5d3cf84a2e4de7f857023f840453265a07508dcbdd1a",
+    "bytes": 49972
+   },
+   "elevation": {
+    "file": "courses/de-st-eurach.elevation",
+    "sha256": "f0ad708981f45974578796ef65de4e98eb19eca68b6f81ed3137777eef0f949e",
+    "bytes": 227377
+   }
+  },
+  {
+   "id": "de-tegernbach",
+   "name": "Golfanlage Tegernbach",
+   "country": "DE",
+   "location": [
+    48.269402,
+    11.083406
+   ],
+   "map": {
+    "file": "courses/de-tegernbach.json",
+    "sha256": "e40604fe066b66ca4abd4c053847b5b7ce3fc0b88be1a9010ea4169f08d519f2",
+    "bytes": 82008
+   },
+   "elevation": {
+    "file": "courses/de-tegernbach.elevation",
+    "sha256": "3f63de4d05ac71dbe10fe52dad055803d86e9511a380bb86ec709c5ca598f55a",
+    "bytes": 106641
    }
   },
   {
