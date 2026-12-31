@@ -4984,6 +4984,44 @@
    }
   },
   {
+   "id": "de-eichenried",
+   "name": "Golfclub München Eichenried",
+   "country": "DE",
+   "location": [
+    48.270261,
+    11.769598
+   ],
+   "map": {
+    "file": "courses/de-eichenried.json",
+    "sha256": "c3e18c4ad81917a1908363acc38551ff8db4e503ba42780beb4b78d8168db74a",
+    "bytes": 134732
+   },
+   "elevation": {
+    "file": "courses/de-eichenried.elevation",
+    "sha256": "d6974fc6abd7df9940d616b2086730c9ca3e181164a990884e2d0c8c82469da0",
+    "bytes": 233040
+   }
+  },
+  {
+   "id": "de-garmisch-partenkirchen",
+   "name": "Golfclub Garmisch-Partenkirchen",
+   "country": "DE",
+   "location": [
+    47.551012,
+    11.146504
+   ],
+   "map": {
+    "file": "courses/de-garmisch-partenkirchen.json",
+    "sha256": "6e95684dbffe2e8c91fc8da413269eae3fbd5aea2b947760d982e23317ce0d91",
+    "bytes": 108693
+   },
+   "elevation": {
+    "file": "courses/de-garmisch-partenkirchen.elevation",
+    "sha256": "e03fa488e7a18933ded2c75c92b7ac1c199479d0c6d86aeba5abe7482cd096fb",
+    "bytes": 160441
+   }
+  },
+  {
    "id": "de-griesbach-beckenbauer",
    "name": "Bad Griesbach Beckenbauer Golf Course",
    "country": "DE",
@@ -5000,6 +5038,25 @@
     "file": "courses/de-griesbach-beckenbauer.elevation",
     "sha256": "ee4e5f80d49423634f87a99b496063b54ddda60b5b67ad216d3bd357cd0742b4",
     "bytes": 153742
+   }
+  },
+  {
+   "id": "de-gut-haeusern",
+   "name": "Golfpark Gut Häusern",
+   "country": "DE",
+   "location": [
+    48.349189,
+    11.420622
+   ],
+   "map": {
+    "file": "courses/de-gut-haeusern.json",
+    "sha256": "680851d6615ba77b0c0816bc2c6e19e5a41fe4174e973597b421f57e240e981a",
+    "bytes": 109479
+   },
+   "elevation": {
+    "file": "courses/de-gut-haeusern.elevation",
+    "sha256": "c2c43664e497d3f287140e11b2feb0d725cd0677229422f70639d7df590cc006",
+    "bytes": 258286
    }
   },
   {
@@ -5095,6 +5152,44 @@
     "file": "courses/de-ruhpolding.elevation",
     "sha256": "ce4478d8eeab7dd72d39b7a3e32fd0d88cf647c042acabac902dcb19e427908b",
     "bytes": 208369
+   }
+  },
+  {
+   "id": "de-schloss-guttenburg",
+   "name": "Golfclub Schloss Guttenburg",
+   "country": "DE",
+   "location": [
+    48.195127,
+    12.469095
+   ],
+   "map": {
+    "file": "courses/de-schloss-guttenburg.json",
+    "sha256": "d8b256f9fc2be976f908a62e833cc9234971bd6fce01b2191d0ebe1855413429",
+    "bytes": 58902
+   },
+   "elevation": {
+    "file": "courses/de-schloss-guttenburg.elevation",
+    "sha256": "1007bb319440b1baab46d70e1f2e25e09351e00af9a383a2b02099b5c503a671",
+    "bytes": 207862
+   }
+  },
+  {
+   "id": "de-schloss-maxlrain",
+   "name": "Golfclub Schloss Maxlrain",
+   "country": "DE",
+   "location": [
+    47.898745,
+    11.995705
+   ],
+   "map": {
+    "file": "courses/de-schloss-maxlrain.json",
+    "sha256": "77265a829a5a42cbb9df84eab1cfb2ec96fbb9e1793f20847da97423dd408d7f",
+    "bytes": 79912
+   },
+   "elevation": {
+    "file": "courses/de-schloss-maxlrain.elevation",
+    "sha256": "212ce66e090ec0c18b79b8b6492951458ef7fb70fb79a201ed0b6213db29d918",
+    "bytes": 236242
    }
   },
   {
